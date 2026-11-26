@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.1",
+  "id": "vegetable-pasta",
+  "recipe_number": 1,
+  "version": 1,
+  "names": {
+    "bn": "ভেজিটেবল পাস্তা",
+    "en": "Vegetable Pasta"
+  },
+  "categories": [
+    "snacks"
+  ],
+  "type_filters": [],
+  "cuisine_id": "fusion",
+  "description": {
+    "bn": "বাটার ও বেল পেপারসহ বিভিন্ন সবজি দিয়ে তৈরি অত্যন্ত সুস্বাদু ও ঝরঝরে ভেজিটেবল পাস্তা।",
+    "en": null
+  },
+  "servings": {
+    "base_servings": null,
+    "servings_display": null
+  },
+  "ingredient_groups": [],
+  "ingredients": [
+    {
+      "id": "pasta",
+      "ingredient_id": null,
+      "name": {
+        "bn": "পাস্তা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "যেকোনো ব্র্যান্ডের পাস্তা",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 2,
+      "min": null,
+      "max": null,
+      "unit_id": "cup",
+      "quantity_note": {
+        "bn": "(শুকনো অবস্থায়)",
+        "en": null
+      },
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "capsicum",
+      "ingredient_id": null,
+      "name": {
+        "bn": "লাল, হলুদ ও সবুজ ক্যাপসিকাম (বেল পেপারস)",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "পছন্দমত আকারে কাটা",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "cup",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "onion",
+      "ingredient_id": null,
+      "name": {
+        "bn": "পেঁয়াজ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "চারফালা আকারে কেটে পাপড়ি আলাদা করে নিতে হবে।",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 3,
+      "min": null,
+      "max": null,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "carrot",
+      "ingredient_id": null,
+      "name": {
+        "bn": "গাজর",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "পছন্দমতো আকারে কাটা(সকল সবজির সাথে মিলে রেখে ঐ সাইজের কাটা)",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 0.5,
+      "min": null,
+      "max": null,
+      "unit_id": "cup",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "garlic",
+      "ingredient_id": null,
+      "name": {
+        "bn": "রসুন",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "একদম মিহি বা বারিক করে কুচি করা",
+        "en": null
+      },
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "বড় হলে ২ কোয়া, দেশি হলে ৫-৬ কোয়া",
+        "en": null
+      },
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "green-chili",
+      "ingredient_id": null,
+      "name": {
+        "bn": "কাঁচামরিচ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "কুচি",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 2,
+      "min": null,
+      "max": null,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "butter",
+      "ingredient_id": null,
+      "name": {
+        "bn": "বাটার",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "তেলের পরিবর্তে বাটার ব্যবহার উপযোগী",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 2,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "black-pepper",
+      "ingredient_id": null,
+      "name": {
+        "bn": "গোলমরিচের গুঁড়ো",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "pinch",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "sugar",
+      "ingredient_id": null,
+      "name": {
+        "bn": "চিনি",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 0.5,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "packet-spice",
+      "ingredient_id": null,
+      "name": {
+        "bn": "টেস্টি সল্ট",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "পাস্তার প্যাকেটের ভেতরে থাকা মসলা",
+        "en": null
+      },
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "প্যাকেটের মসলা",
+        "en": null
+      },
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
+      "id": "salt",
+      "ingredient_id": null,
+      "name": {
+        "bn": "লবণ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "to_taste",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "স্বাদমতো",
+        "en": null
+      },
+      "group_id": null,
+      "scaling_rule": "none"
+    }
+  ],
+  "equipment": {
+    "cookware": {
+      "bn": "প্যান",
+      "en": null
+    },
+    "tools": {
+      "bn": "যেকোন হাতল",
+      "en": null
+    },
+    "special_tools": {
+      "bn": "স্ট্রেইনার",
+      "en": null
+    }
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "title": {
+        "bn": "পাস্তা সেদ্ধ করা ও সংরক্ষণ টিপস",
+        "en": null
+      },
+      "instruction": {
+        "bn": "প্রথমে একটি পাত্রে পর্যাপ্ত পরিমাণে পানি নিয়ে তাতে সামান্য লবণ দিন। পানি ফুটে উঠলে পাস্তাগুলো ঢেলে দিয়ে প্রায় ৯০% পর্যন্ত সেদ্ধ করে নিন। পাস্তা সেদ্ধ হয়ে গেলে নামিয়ে পানি ঝরিয়ে নিন এবং সাধারণ তাপমাত্রার পানি বা ফ্রিজের ঠান্ডা পানি দিয়ে ভালোভাবে ধুয়ে পরিষ্কার করে আলাদা রেখে দিন।",
+        "en": null
+      },
+      "duration": null,
+      "heat_note": null,
+      "note": null,
+      "ingredient_uses": [
+        {
+          "ingredient_id": "pasta",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "salt",
+          "portion_note": {
+            "bn": "সেদ্ধ করার পানিতে সামান্য",
+            "en": null
+          }
+        }
+      ]
+    },
+    {
+      "step_number": 2,
+      "title": {
+        "bn": "সবজি সটে করা",
+        "en": null
+      },
+      "instruction": {
+        "bn": "এবার একটি প্যানে বাটার দিয়ে গরম করে নিন। বাটার গলে গরম হয়ে গেলে এর মধ্যে মিহি কুচি করে রাখা রসুন দিয়ে হালকা সটে করুন। এরপর কেটে রাখা সবজিগুলো (ক্যাপসিকাম, গাজর, পেঁয়াজ) ও কাঁচামরিচ দিয়ে দিন। সাথে স্বাদমতো সামান্য লবণ, প্যাকেটের অর্ধেকটা টেস্টি সল্ট এবং এক চিমটি গোলমরিচের গুঁড়ো ছিটিয়ে ভালোভাবে সটে করুন।",
+        "en": null
+      },
+      "duration": null,
+      "heat_note": null,
+      "note": null,
+      "ingredient_uses": [
+        {
+          "ingredient_id": "butter",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "garlic",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "capsicum",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "carrot",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "onion",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "green-chili",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "salt",
+          "portion_note": {
+            "bn": "স্বাদমতো",
+            "en": null
+          }
+        },
+        {
+          "ingredient_id": "packet-spice",
+          "portion_note": {
+            "bn": "অর্ধেক",
+            "en": null
+          }
+        },
+        {
+          "ingredient_id": "black-pepper",
+          "portion_note": null
+        }
+      ]
+    },
+    {
+      "step_number": 3,
+      "title": {
+        "bn": "পাস্তা মেশানো ও ফিনিশিং",
+        "en": null
+      },
+      "instruction": {
+        "bn": "সবজিগুলো হালকা নরম ও ক্রাঞ্চি হয়ে এলে আগে থেকে সেদ্ধ করে রাখা পাস্তাগুলো প্যানে ঢেলে দিন। ওপর থেকে প্যাকেটের বাকি টেস্টি সল্ট, হাফ চা চামচ চিনি এবং প্রয়োজন হলে সামান্য লবণ ছিটিয়ে দিন। সবকিছু একসাথে ভালোভাবে নেড়েচেড়ে আরও ২ থেকে ৩ মিনিট রান্না করুন।",
+        "en": null
+      },
+      "duration": {
+        "min": 2,
+        "max": 3,
+        "unit": "minutes"
+      },
+      "heat_note": null,
+      "note": null,
+      "ingredient_uses": [
+        {
+          "ingredient_id": "pasta",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "packet-spice",
+          "portion_note": {
+            "bn": "বাকি অর্ধেক",
+            "en": null
+          }
+        },
+        {
+          "ingredient_id": "sugar",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "salt",
+          "portion_note": {
+            "bn": "প্রয়োজন হলে",
+            "en": null
+          }
+        }
+      ]
+    },
+    {
+      "step_number": 4,
+      "title": {
+        "bn": "পরিবেশন",
+        "en": null
+      },
+      "instruction": {
+        "bn": "চুলা থেকে নামিয়ে গরম গরম পরিবেশন করুন।",
+        "en": null
+      },
+      "duration": null,
+      "heat_note": null,
+      "note": null,
+      "ingredient_uses": []
+    }
+  ],
+  "cooking_time": {
+    "type": "not_provided",
+    "min": null,
+    "max": null,
+    "unit": null,
+    "notes": {
+      "bn": "পাস্তার ধরন অনুযায়ী। চুলার ধরন: যেকোন। হিটের মাত্রা: Medium / প্রয়োজন অনুযায়ী।",
+      "en": null
+    }
+  },
+  "serving": {
+    "instructions": {
+      "bn": "গরম গরম পরিবেশন করুন।",
+      "en": null
+    },
+    "temperature": "hot",
+    "pairing": []
+  },
+  "tips": [
+    {
+      "bn": "পাস্তা কখনোই শুধু পানি ঝরিয়ে (স্ট্রেইন করে) রেখে দেবেন না, এতে পাস্তা জমাট বেঁধে যায়। নামানোর সাথে সাথেই ঠান্ডা পানি দিয়ে ধুয়ে পরিষ্কার করে নিতে হবে।",
+      "en": null
+    },
+    {
+      "bn": "সবজিগুলো একেবারে নরম করে গলিয়ে ফেলবেন না; হালকা একটু ক্রাঞ্চি ভাব থাকতে হবে।",
+      "en": null
+    }
+  ],
+  "notes": [
+    {
+      "bn": "এটা একদম সহজ। এতে কোন সস বা কেচাপ ব্যবহার হয় নি।",
+      "en": null
+    }
+  ],
+  "allergen_info": null,
+  "dietary_tags": null,
+  "media": [],
+  "cover_media_id": null,
+  "internal": {
+    "origin": "human",
+    "source_type": "not_stated",
+    "source_reference": null,
+    "rights_status": "not_stated",
+    "review_status": "not_reviewed",
+    "testing_status": "not_stated",
+    "publication_status": "draft",
+    "en_translation_status": "not_translated"
+  }
+}
