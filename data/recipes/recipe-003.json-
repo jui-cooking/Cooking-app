@@ -1,0 +1,718 @@
+{
+  "schema_version": "1.1",
+  "id": "recipe-003",
+  "recipe_number": 3,
+  "version": 1,
+  "names": {
+    "bn": "ট্রেডিশনাল গরুর মাংস ভুনা",
+    "en": null
+  },
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "type_filters": [],
+  "cuisine_id": "bangladeshi",
+  "description": {
+    "bn": "হাড়, চর্বি ও নাড়িভুঁড়িসহ ১ কেজি গরুর মাংস দিয়ে তৈরি ঐতিহ্যবাহী ভুনা।",
+    "en": null
+  },
+  "servings": {
+    "base_servings": null,
+    "servings_display": {
+      "bn": "৬–৮ জন",
+      "en": null
+    }
+  },
+  "ingredient_groups": [
+    {
+      "id": "beef",
+      "name": {
+        "bn": "গরুর মাংস",
+        "en": null
+      }
+    },
+    {
+      "id": "main_spices",
+      "name": {
+        "bn": "মূল মশলা ও তেল",
+        "en": null
+      }
+    },
+    {
+      "id": "whole_spices",
+      "name": {
+        "bn": "গোটা মশলা",
+        "en": null
+      }
+    },
+    {
+      "id": "optional_spices",
+      "name": {
+        "bn": "ঐচ্ছিক মশলা",
+        "en": null
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "beef",
+      "ingredient_id": null,
+      "name": {
+        "bn": "গরুর মাংস",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "হাড়, চর্বি ও নাড়িভুঁড়িসহ; মাঝারি টুকরা",
+        "en": null
+      },
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "kg",
+      "quantity_note": null,
+      "group_id": "beef",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "chopped_onion",
+      "ingredient_id": null,
+      "name": {
+        "bn": "পেঁয়াজ কুচি",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "cup",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "ginger_paste",
+      "ingredient_id": null,
+      "name": {
+        "bn": "আদা বাটা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 2.5,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "garlic_paste",
+      "ingredient_id": null,
+      "name": {
+        "bn": "রসুন বাটা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 4,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "cumin_paste",
+      "ingredient_id": null,
+      "name": {
+        "bn": "জিরা বাটা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 2.5,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "coriander_powder",
+      "ingredient_id": null,
+      "name": {
+        "bn": "ধনিয়া গুঁড়া",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 2,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "turmeric_powder",
+      "ingredient_id": null,
+      "name": {
+        "bn": "হলুদ গুঁড়া",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "approximate",
+      "value": 1.5,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": {
+        "bn": "প্রায়",
+        "en": null
+      },
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "dry_chili_powder",
+      "ingredient_id": null,
+      "name": {
+        "bn": "শুকনা মরিচের গুঁড়া",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "range",
+      "value": null,
+      "min": 2,
+      "max": 5,
+      "unit_id": "tsp",
+      "quantity_note": {
+        "bn": "ঝালের পছন্দ অনুযায়ী",
+        "en": null
+      },
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "salt",
+      "ingredient_id": null,
+      "name": {
+        "bn": "লবণ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "to_taste",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "স্বাদমতো",
+        "en": null
+      },
+      "group_id": "main_spices",
+      "scaling_rule": "none"
+    },
+    {
+      "id": "cooking_oil",
+      "ingredient_id": null,
+      "name": {
+        "bn": "রান্নার তেল",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "cup",
+      "quantity_note": null,
+      "group_id": "main_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "cinnamon",
+      "ingredient_id": null,
+      "name": {
+        "bn": "দারুচিনি",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "কাঠি",
+        "en": null
+      },
+      "quantity_type": "range",
+      "value": null,
+      "min": 3,
+      "max": 4,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "green_cardamom",
+      "ingredient_id": null,
+      "name": {
+        "bn": "সবুজ এলাচ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "range",
+      "value": null,
+      "min": 7,
+      "max": 8,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "black_cardamom",
+      "ingredient_id": null,
+      "name": {
+        "bn": "কালো এলাচ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 2,
+      "min": null,
+      "max": null,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "cloves",
+      "ingredient_id": null,
+      "name": {
+        "bn": "লবঙ্গ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "range",
+      "value": null,
+      "min": 6,
+      "max": 7,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "black_pepper",
+      "ingredient_id": null,
+      "name": {
+        "bn": "গোলমরিচ",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "range",
+      "value": null,
+      "min": 10,
+      "max": 15,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "bay_leaf",
+      "ingredient_id": null,
+      "name": {
+        "bn": "তেজপাতা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 3,
+      "min": null,
+      "max": null,
+      "unit_id": "piece",
+      "quantity_note": null,
+      "group_id": "whole_spices",
+      "scaling_rule": "manual"
+    },
+    {
+      "id": "star_anise",
+      "ingredient_id": null,
+      "name": {
+        "bn": "স্টার অ্যানিস",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "অর্ধেক পিস",
+        "en": null
+      },
+      "group_id": "whole_spices",
+      "scaling_rule": "none"
+    },
+    {
+      "id": "mace",
+      "ingredient_id": null,
+      "name": {
+        "bn": "জয়ত্রী",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "এক চিমটি, অল্প",
+        "en": null
+      },
+      "group_id": "whole_spices",
+      "scaling_rule": "none"
+    },
+    {
+      "id": "nutmeg",
+      "ingredient_id": null,
+      "name": {
+        "bn": "জায়ফল",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "এক চিমটির একটি অংশ",
+        "en": null
+      },
+      "group_id": "whole_spices",
+      "scaling_rule": "none"
+    },
+    {
+      "id": "whole_cumin",
+      "ingredient_id": null,
+      "name": {
+        "bn": "আস্ত জিরা",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "ইচ্ছামতো বা প্রয়োজনমতো; ঐচ্ছিক",
+        "en": null
+      },
+      "group_id": "optional_spices",
+      "scaling_rule": "none"
+    },
+    {
+      "id": "roasted_cumin_coriander_powder",
+      "ingredient_id": null,
+      "name": {
+        "bn": "ভাজা জিরা ও ধনিয়া গুঁড়া",
+        "en": null
+      },
+      "preparation_id": null,
+      "preparation": {
+        "bn": "গুঁড়া",
+        "en": null
+      },
+      "quantity_type": "text",
+      "value": null,
+      "min": null,
+      "max": null,
+      "unit_id": null,
+      "quantity_note": {
+        "bn": "পরিমাণ উল্লেখ নেই; ঐচ্ছিক",
+        "en": null
+      },
+      "group_id": "optional_spices",
+      "scaling_rule": "none"
+    }
+  ],
+  "equipment": {
+    "cookware": {
+      "bn": "যেকোনো হাঁড়ি",
+      "en": null
+    },
+    "tools": {
+      "bn": "খুন্তি",
+      "en": null
+    },
+    "special_tools": {
+      "bn": "ঢাকনা",
+      "en": null
+    }
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "title": {
+        "bn": "মশলা কষানো",
+        "en": null
+      },
+      "instruction": {
+        "bn": "তেল গরম করে পেঁয়াজ কুচি দিন। চাইলে আস্ত জিরা দিয়ে ভাজুন। পেঁয়াজ হালকা বাদামি বা সোনালি হলে আদা বাটা, জিরা বাটা, রসুন বাটা, ধনিয়া গুঁড়া, হলুদ গুঁড়া, শুকনা মরিচের গুঁড়া, সব গোটা মশলা ও লবণ দিন। অল্প পানি দিয়ে ৫–৬ মিনিট কষান, যতক্ষণ না তেল উপরে উঠে আসে।",
+        "en": null
+      },
+      "duration": {
+        "min": 5,
+        "max": 6,
+        "unit": "minutes"
+      },
+      "heat_note": {
+        "bn": "মাঝারি থেকে মাঝারি-উচ্চ আঁচ",
+        "en": null
+      },
+      "note": {
+        "bn": "মশলা বেশি মনে হলে পরিমাণ কমিয়ে নিতে পারেন। বাংলাদেশি রান্নায় তেল ও মশলার পরিমাণ তুলনামূলক বেশি হতে পারে।",
+        "en": null
+      },
+      "ingredient_uses": [
+        {
+          "ingredient_id": "cooking_oil",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "chopped_onion",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "whole_cumin",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "ginger_paste",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "cumin_paste",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "garlic_paste",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "coriander_powder",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "turmeric_powder",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "dry_chili_powder",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "cinnamon",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "green_cardamom",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "black_cardamom",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "cloves",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "bay_leaf",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "star_anise",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "mace",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "nutmeg",
+          "portion_note": null
+        },
+        {
+          "ingredient_id": "salt",
+          "portion_note": null
+        }
+      ]
+    },
+    {
+      "step_number": 2,
+      "title": {
+        "bn": "মাংস কষানো ও সেদ্ধ করা",
+        "en": null
+      },
+      "instruction": {
+        "bn": "ধুয়ে রাখা গরুর মাংস দিয়ে মাঝারি থেকে মাঝারি-উচ্চ আঁচে পানি না দিয়ে কষান, যতক্ষণ না মাংসের নিজস্ব পানি শুকিয়ে যায়। এরপর ১ কাপ পানি দিয়ে রান্না চালিয়ে যান। পানি শুকিয়ে গেলে আবার ১ কাপ পানি দিন। এভাবে পানি শুকালে ১ কাপ করে পানি দিয়ে কষাতে থাকুন, যতক্ষণ না মাংস প্রায় ৯৫% সেদ্ধ হয়।",
+        "en": null
+      },
+      "duration": null,
+      "heat_note": {
+        "bn": "মাঝারি থেকে মাঝারি-উচ্চ আঁচ",
+        "en": null
+      },
+      "note": {
+        "bn": "পানির পরিমাণ নির্দিষ্ট নয়। মাংস সেদ্ধ হতে যতটুকু প্রয়োজন, পানি শুকিয়ে গেলে প্রতিবার ১ কাপ করে পানি দিন।",
+        "en": null
+      },
+      "ingredient_uses": [
+        {
+          "ingredient_id": "beef",
+          "portion_note": null
+        }
+      ]
+    },
+    {
+      "step_number": 3,
+      "title": {
+        "bn": "শেষে মশলা দিয়ে নামানো",
+        "en": null
+      },
+      "instruction": {
+        "bn": "মাংস সেদ্ধ হয়ে গেলে এবং ঝোল পছন্দমতো থাকলে ঐচ্ছিক ভাজা জিরা ও ধনিয়া গুঁড়া ছিটিয়ে নাড়ুন। এরপর চুলা থেকে নামিয়ে নিন।",
+        "en": null
+      },
+      "duration": null,
+      "heat_note": {
+        "bn": "প্রয়োজন অনুযায়ী আঁচ সামঞ্জস্য করুন",
+        "en": null
+      },
+      "note": {
+        "bn": "ঐতিহ্যবাহী এই রেসিপিতে সাধারণত কাঁচা মরিচ দেওয়া হয় না।",
+        "en": null
+      },
+      "ingredient_uses": [
+        {
+          "ingredient_id": "roasted_cumin_coriander_powder",
+          "portion_note": null
+        }
+      ]
+    }
+  ],
+  "cooking_time": {
+    "type": "range",
+    "min": 50,
+    "max": 55,
+    "unit": "minutes",
+    "notes": {
+      "bn": "মোট রান্নার সময় আনুমানিক ৫০–৫৫ মিনিট। হাঁড়ি, আঁচ, মাংসের গুণমান ও পরিমাণ অনুযায়ী সময় পরিবর্তিত হতে পারে।",
+      "en": null
+    }
+  },
+  "serving": {
+    "instructions": null,
+    "temperature": "hot",
+    "pairing": [
+      {
+        "bn": "ভাত",
+        "en": null
+      },
+      {
+        "bn": "রুটি",
+        "en": null
+      },
+      {
+        "bn": "পরোটা",
+        "en": null
+      },
+      {
+        "bn": "পোলাও",
+        "en": null
+      },
+      {
+        "bn": "বিরিয়ানি",
+        "en": null
+      },
+      {
+        "bn": "খিচুড়ি",
+        "en": null
+      },
+      {
+        "bn": "চাপাতি",
+        "en": null
+      },
+      {
+        "bn": "নান",
+        "en": null
+      }
+    ]
+  },
+  "tips": [
+    {
+      "bn": "রান্নার পাত্র, চুলা ও সুবিধা অনুযায়ী তেল ও মশলার পরিমাণ সামঞ্জস্য করা যায়।",
+      "en": null
+    }
+  ],
+  "notes": [
+    {
+      "bn": "সার্ভিংস ৬–৮ জন হিসেবে উল্লেখ করা হয়েছে; নির্দিষ্ট base servings নির্ধারিত নয়।",
+      "en": null
+    },
+    {
+      "bn": "মোট পানির পরিমাণ নির্দিষ্ট নয়।",
+      "en": null
+    }
+  ],
+  "allergen_info": null,
+  "dietary_tags": null,
+  "media": [],
+  "cover_media_id": null,
+  "internal": {
+    "origin": "human",
+    "source_type": "traditional",
+    "source_reference": null,
+    "rights_status": "not_stated",
+    "review_status": "not_reviewed",
+    "testing_status": "not_stated",
+    "publication_status": "draft",
+    "en_translation_status": "not_translated"
+  }
+}
