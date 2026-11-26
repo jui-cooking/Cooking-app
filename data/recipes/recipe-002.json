@@ -1,0 +1,622 @@
+{
+"schema_version": "1.1",
+"id": "recipe-002",
+"recipe_number": 2,
+"version": 1,
+"names": {
+"bn": "দেশি মুরগি ভুনা",
+"en": null
+},
+"categories": [
+"lunch",
+"dinner"
+],
+"type_filters": [],
+"cuisine_id": "bangladeshi",
+"description": {
+"bn": "দেশি মুরগির মাংসের ঐতিহ্যবাহী ভুনা রেসিপি। চামড়াসহ বা চামড়া ছাড়িয়ে ধাপে ধাপে কষিয়ে এই রান্না করা হয়।",
+"en": null
+},
+"servings": {
+"base_servings": null,
+"servings_display": {
+"bn": "৪-৬ জন",
+"en": null
+}
+},
+"ingredient_groups": [
+{
+"id": "spice",
+"name": {
+"bn": "গরম মসলা ও ফোরন",
+"en": null
+}
+},
+{
+"id": "finish",
+"name": {
+"bn": "শেষের মসলা",
+"en": null
+}
+}
+],
+"ingredients": [
+{
+"id": "chicken",
+"ingredient_id": null,
+"name": {
+"bn": "দেশি মুরগি",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "বড় সাইজ, চামড়াসহ বা চামড়া ছাড়া কাটা",
+"en": null
+},
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "onion",
+"ingredient_id": null,
+"name": {
+"bn": "পেঁয়াজ",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "কুচি",
+"en": null
+},
+"quantity_type": "exact",
+"value": 3,
+"min": null,
+"max": null,
+"unit_id": "piece",
+"quantity_note": {
+"bn": "মাঝারি সাইজ",
+"en": null
+},
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "onion-paste",
+"ingredient_id": null,
+"name": {
+"bn": "পেঁয়াজ",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "বাটা",
+"en": null
+},
+"quantity_type": "exact",
+"value": 3,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "ginger-paste",
+"ingredient_id": null,
+"name": {
+"bn": "আদা",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "বাটা",
+"en": null
+},
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "garlic-paste",
+"ingredient_id": null,
+"name": {
+"bn": "রসুন",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "বাটা",
+"en": null
+},
+"quantity_type": "exact",
+"value": 2,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "cumin-paste",
+"ingredient_id": null,
+"name": {
+"bn": "জিরা",
+"en": null
+},
+"preparation_id": null,
+"preparation": {
+"bn": "বাটা",
+"en": null
+},
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "coriander-powder",
+"ingredient_id": null,
+"name": {
+"bn": "ধনিয়ার গুঁড়ো",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "turmeric-powder",
+"ingredient_id": null,
+"name": {
+"bn": "হলুদের গুঁড়ো",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "red-chili",
+"ingredient_id": null,
+"name": {
+"bn": "লাল মরিচ গুঁড়ো",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "range",
+"value": null,
+"min": 2,
+"max": 3,
+"unit_id": "tsp",
+"quantity_note": {
+"bn": "ঝালের পছন্দ অনুযায়ী",
+"en": null
+},
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "salt",
+"ingredient_id": null,
+"name": {
+"bn": "লবণ",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "to_taste",
+"value": null,
+"min": null,
+"max": null,
+"unit_id": null,
+"quantity_note": {
+"bn": "স্বাদমতো",
+"en": null
+},
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "oil",
+"ingredient_id": null,
+"name": {
+"bn": "রান্নার তেল",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 4,
+"min": null,
+"max": null,
+"unit_id": "tbsp",
+"quantity_note": null,
+"group_id": null,
+"scaling_rule": "none"
+},
+{
+"id": "cinnamon",
+"ingredient_id": null,
+"name": {
+"bn": "দারুচিনি স্টিক",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "range",
+"value": null,
+"min": 2,
+"max": 3,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "cardamom",
+"ingredient_id": null,
+"name": {
+"bn": "সাদা এলাচ",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "range",
+"value": null,
+"min": 5,
+"max": 6,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "black-cardamom",
+"ingredient_id": null,
+"name": {
+"bn": "বড় এলাচ",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "clove",
+"ingredient_id": null,
+"name": {
+"bn": "লবঙ্গ",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "range",
+"value": null,
+"min": 3,
+"max": 4,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "pepper",
+"ingredient_id": null,
+"name": {
+"bn": "গোলমরিচ",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "range",
+"value": null,
+"min": 5,
+"max": 6,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "bay-leaf",
+"ingredient_id": null,
+"name": {
+"bn": "তেজপাতা",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 2,
+"min": null,
+"max": null,
+"unit_id": "piece",
+"quantity_note": null,
+"group_id": "spice",
+"scaling_rule": "none"
+},
+{
+"id": "roasted-cumin",
+"ingredient_id": null,
+"name": {
+"bn": "ভাজা জিরার গুঁড়ো",
+"en": null
+},
+"preparation_id": null,
+"preparation": null,
+"quantity_type": "exact",
+"value": 1,
+"min": null,
+"max": null,
+"unit_id": "tsp",
+"quantity_note": null,
+"group_id": "finish",
+"scaling_rule": "none"
+}
+],
+"equipment": {
+"cookware": {
+"bn": "কড়াই (যেকোন রান্নার পাত্র ব্যবহার করা যাবে)",
+"en": null
+},
+"tools": null,
+"special_tools": {
+"bn": "কড়াই এর ঢাকনা, খুন্তি (যেকোন হাতল)",
+"en": null
+}
+},
+"steps": [
+{
+"step_number": 1,
+"title": {
+"bn": "পেঁয়াজ ও মসলা কষানো",
+"en": null
+},
+"instruction": {
+"bn": "কড়াইতে ৪ টেবিল চামচ তেল গরম করে তাতে পেঁয়াজ কুচি দিয়ে হালকা ব্রাউন বা সোনালী রঙ করে ভেজে নিন। পেঁয়াজ ভাজা হলে একে একে পেঁয়াজ বাটা, আদা বাটা, রসুন বাটা, জিরা বাটা, ধনিয়ার গুঁড়ো, হলুদের গুঁড়ো, লাল মরিচের গুঁড়ো, লবণ এবং প্রস্তুত করা সব গরম মসলা দিয়ে দিন। এরপর অল্প একটু পানি দিয়ে মসলাটি ৩ থেকে ৪ মিনিট ভালোভাবে কষিয়ে নিন। মসলার উপরে তেল ভেসে উঠলে বুঝবেন কষানো হয়ে গেছে।",
+"en": null
+},
+"duration": {
+"min": 3,
+"max": 4,
+"unit": "minutes"
+},
+"heat_note": null,
+"note": null,
+"ingredient_uses": [
+{
+"ingredient_id": "oil",
+"portion_note": null
+},
+{
+"ingredient_id": "onion",
+"portion_note": null
+},
+{
+"ingredient_id": "onion-paste",
+"portion_note": null
+},
+{
+"ingredient_id": "ginger-paste",
+"portion_note": null
+},
+{
+"ingredient_id": "garlic-paste",
+"portion_note": null
+},
+{
+"ingredient_id": "cumin-paste",
+"portion_note": null
+},
+{
+"ingredient_id": "coriander-powder",
+"portion_note": null
+},
+{
+"ingredient_id": "turmeric-powder",
+"portion_note": null
+},
+{
+"ingredient_id": "red-chili",
+"portion_note": null
+},
+{
+"ingredient_id": "salt",
+"portion_note": null
+},
+{
+"ingredient_id": "cinnamon",
+"portion_note": null
+},
+{
+"ingredient_id": "cardamom",
+"portion_note": null
+},
+{
+"ingredient_id": "black-cardamom",
+"portion_note": null
+},
+{
+"ingredient_id": "clove",
+"portion_note": null
+},
+{
+"ingredient_id": "pepper",
+"portion_note": null
+},
+{
+"ingredient_id": "bay-leaf",
+"portion_note": null
+}
+]
+},
+{
+"step_number": 2,
+"title": {
+"bn": "মাংস কষানোর সিক্রেট",
+"en": null
+},
+"instruction": {
+"bn": "মসলার মধ্যে কেটে ও ধুয়ে পরিষ্কার করে রাখা দেশি মুরগির মাংসগুলো দিয়ে দিন। এ পর্যায়ে কোনো পানি ছাড়াই শুধু মুরগির মাংস ভালোভাবে ঢেকে কষাতে থাকুন, যতক্ষণ না পানি একদম শুকিয়ে আসে। মাংসের পানি শুকিয়ে গেলে সামান্য আরও একটু পানি দিয়ে দ্বিতীয়বার ভালোভাবে কষিয়ে নিন।",
+"en": null
+},
+"duration": null,
+"heat_note": null,
+"note": null,
+"ingredient_uses": [
+{
+"ingredient_id": "chicken",
+"portion_note": null
+}
+]
+},
+{
+"step_number": 3,
+"title": {
+"bn": "ঝোল ও রান্না সম্পন্ন করা",
+"en": null
+},
+"instruction": {
+"bn": "মাংস ভালোভাবে কষানো হয়ে যখন ৮০%-৮৫% সেদ্ধ হয়ে আসবে, তখন এতে ঝোলের পানি দিন। ঝোলের পানি দেওয়ার পর ৫ থেকে ৭ মিনিট মাঝারি আঁচে রান্না করুন।",
+"en": null
+},
+"duration": {
+"min": 5,
+"max": 7,
+"unit": "minutes"
+},
+"heat_note": null,
+"note": null,
+"ingredient_uses": [
+{
+"ingredient_id": "chicken",
+"portion_note": null
+}
+]
+},
+{
+"step_number": 4,
+"title": {
+"bn": "শেষের জাদুকরী ছোঁয়া",
+"en": null
+},
+"instruction": {
+"bn": "রান্না প্রায় শেষ হওয়ার ১ থেকে ১.৫ মিনিট আগে ওপর থেকে ১ চা চামচ ভাজা জিরার গুঁড়ো ছড়িয়ে দিন। জিরার গুঁড়ো দিয়ে ১ মিনিট চুলার ওপর রেখে নামিয়ে নিন।",
+"en": null
+},
+"duration": null,
+"heat_note": null,
+"note": null,
+"ingredient_uses": [
+{
+"ingredient_id": "roasted-cumin",
+"portion_note": null
+}
+]
+}
+],
+"cooking_time": {
+"type": "approximate",
+"min": 30,
+"max": 35,
+"unit": "minutes",
+"notes": {
+"bn": "হিটের মাত্রা: Medium / Medium High / প্রয়োজন অনুযায়ী। দেশি জাতের মুরগী বিশেষ করে বড় সাইজের মুরগি সেদ্ধ হতে ফার্মের অন্যান্য মুরগির তুলনায় বেশি সময় লাগবে।",
+"en": null
+}
+},
+"serving": {
+"instructions": {
+"bn": "গরম গরম পরিবেশন করুন।",
+"en": null
+},
+"temperature": "hot",
+"pairing": [
+{
+"bn": "ভাত",
+"en": null
+},
+{
+"bn": "রুটি",
+"en": null
+},
+{
+"bn": "পরোটা",
+"en": null
+},
+{
+"bn": "নান",
+"en": null
+},
+{
+"bn": "খিচুড়ি পোলাও",
+"en": null
+}
+]
+},
+"tips": [
+{
+"bn": "দেশি মুরগি সেদ্ধ হতে ফার্মের মুরগির চেয়ে বেশি সময় নেয়। তাই মাংস পারফেক্ট ও নরম হওয়ার জন্য এভাবে একটু সময় নিয়ে এবং দুই ধাপে পানি ছাড়াই ভালোভাবে কষিয়ে নেওয়া জরুরি।",
+"en": null
+}
+],
+"notes": [
+{
+"bn": "দেশি মুরগির চামড়া খেতে মজা ও এর চামড়ার নীচে তেল থাকে। তাই চামড়া না ফেলে মাংসের সাথে রাখা উচিত।",
+"en": null
+}
+],
+"allergen_info": null,
+"dietary_tags": null,
+"media": [],
+"cover_media_id": null,
+"internal": {
+"origin": "human",
+"source_type": "not_stated",
+"source_reference": null,
+"rights_status": "not_stated",
+"review_status": "not_reviewed",
+"testing_status": "not_stated",
+"publication_status": "draft",
+"en_translation_status": "not_translated"
+}
+}
