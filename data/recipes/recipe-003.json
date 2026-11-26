@@ -14,7 +14,7 @@
   "type_filters": [],
   "cuisine_id": "bangladeshi",
   "description": {
-    "bn": "হাড়, চর্বি ও নাড়িভুঁড়িসহ ১ কেজি গরুর মাংস দিয়ে তৈরি ঐতিহ্যবাহী ভুনা।",
+    "bn": "হাড় ও চর্বিসহ ১ কেজি গরুর মাংস দিয়ে তৈরি ঐতিহ্যবাহী ভুনা।",
     "en": null
   },
   "servings": {
@@ -64,7 +64,7 @@
       },
       "preparation_id": null,
       "preparation": {
-        "bn": "হাড়, চর্বি ও নাড়িভুঁড়িসহ; মাঝারি টুকরা",
+        "bn": "হাড় ও চর্বিসহ; মাঝারি টুকরা",
         "en": null
       },
       "quantity_type": "exact",
@@ -469,17 +469,14 @@
   ],
   "equipment": {
     "cookware": {
-      "bn": "যেকোনো হাঁড়ি",
+      "bn": "যেকোনো হাঁড়ি ও ঢাকনা",
       "en": null
     },
     "tools": {
       "bn": "খুন্তি",
       "en": null
     },
-    "special_tools": {
-      "bn": "ঢাকনা",
-      "en": null
-    }
+    "special_tools": null
   },
   "steps": [
     {
