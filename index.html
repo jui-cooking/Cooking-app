@@ -69,10 +69,10 @@ main{max-width:700px;margin:auto;padding:18px 15px}
   <h2 class="section-title" id="categoriesTitle">Explore Recipes</h2>
   <div class="categories" id="categoryButtons">
     <button type="button" class="category active" data-category="all" data-en="All Recipes" data-bn="সব রেসিপি" onclick="selectCategory('all')">All Recipes</button>
-    <button type="button" class="category" data-category="breakfast" data-en="🍳 Breakfast" data-bn="🍳 নাশতা" onclick="selectCategory('breakfast')">🍳 Breakfast</button>
-    <button type="button" class="category" data-category="lunch" data-en="🍛 Lunch" data-bn="🍛 দুপুরের খাবার" onclick="selectCategory('lunch')">🍛 Lunch</button>
-    <button type="button" class="category" data-category="dinner" data-en="🍲 Dinner" data-bn="🍲 রাতের খাবার" onclick="selectCategory('dinner')">🍲 Dinner</button>
-    <button type="button" class="category" data-category="snacks" data-en="🍰 Snacks" data-bn="🍰 হালকা খাবার" onclick="selectCategory('snacks')">🍰 Snacks</button>
+    <button type="button" class="category" data-category="breakfast" data-en="Breakfast" data-bn="নাশতা" onclick="selectCategory('breakfast')">Breakfast</button>
+    <button type="button" class="category" data-category="lunch" data-en="Lunch" data-bn="দুপুরের খাবার" onclick="selectCategory('lunch')">Lunch</button>
+    <button type="button" class="category" data-category="dinner" data-en="Dinner" data-bn="রাতের খাবার" onclick="selectCategory('dinner')">Dinner</button>
+    <button type="button" class="category" data-category="snacks" data-en="Snacks" data-bn="হালকা খাবার" onclick="selectCategory('snacks')">Snacks</button>
   </div>
   <h2 class="section-title" id="popularTitle">Popular Recipes</h2>
   <p id="loadError" class="hidden"></p>
@@ -96,7 +96,7 @@ main{max-width:700px;margin:auto;padding:18px 15px}
 let currentLanguage="en",selectedCategory="all",recipes=[],openId=null,loadFailed=[];
 const BASE="data/recipes/";
 const $=id=>document.getElementById(id);
-const EMOJI={"vegetable-pasta":"🍝","recipe-002":"🍗","recipe-003":"🥘"};
+const RECIPE_EMOJI="🍽️";
 const UNITS={tsp:{en:"tsp",bn:"চা চামচ"},tbsp:{en:"tbsp",bn:"টেবিল চামচ"},cup:{en:"cup",bn:"কাপ"},piece:{en:"pcs",bn:"টি"},pinch:{en:"pinch",bn:"চিমটি"},kg:{en:"kg",bn:"কেজি"},seconds:{en:"seconds",bn:"সেকেন্ড"},minutes:{en:"minutes",bn:"মিনিট"},hours:{en:"hours",bn:"ঘণ্টা"}};
 const translations={
  en:{
@@ -144,7 +144,8 @@ function timeText(ct){
 }
 function durText(d){return d?range(d.min,d.max)+" "+unitName(d.unit):"";}
 function catLabel(c){const b=document.querySelector('.category[data-category="'+c+'"]');return b?b.getAttribute("data-"+currentLanguage):c;}
-function searchText(r){return [both(r.names),both(r.description)].concat(r.ingredients.map(i=>both(i.name))).join(" ").toLocaleLowerCase();}
+function catNames(c){const b=document.querySelector('.category[data-category="'+c+'"]');return c.replace(/[-_]/g," ")+(b?" "+b.getAttribute("data-en")+" "+b.getAttribute("data-bn"):"");}
+function searchText(r){return [both(r.names),both(r.description)].concat(r.ingredients.map(i=>both(i.name)),r.categories.concat(r.type_filters||[]).map(catNames)).join(" ").toLocaleLowerCase();}
 function add(parent,tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e;}
 /* ---------- loading ---------- */
 async function loadRecipes(){
@@ -177,7 +178,7 @@ function renderCards(){
  recipes.forEach(r=>{
   const a=add(box,"article","","recipe-card");
   a.dataset.category=r.categories.join(" ");a.dataset.search=r._search;
-  add(a,"div",EMOJI[r.id]||"🍽️","recipe-visual");
+  add(a,"div",RECIPE_EMOJI,"recipe-visual");
   if(r.categories.length)add(a,"span",r.categories.map(catLabel).join(" · "),"badge");
   add(a,"h3",loc(r.names));
   add(a,"p",loc(r.description),"description");
@@ -191,7 +192,7 @@ function infoBox(parent,label,value){const d=add(parent,"div","","info-box");d.a
 function renderDetail(){
  const r=recipes.find(x=>x.id===openId);if(!r)return;
  const t=translations[currentLanguage];
- $("detailVisual").textContent=EMOJI[r.id]||"🍽️";
+ $("detailVisual").textContent=RECIPE_EMOJI;
  $("detailTitle").textContent=loc(r.names);$("detailDescription").textContent=loc(r.description);
  const info=$("recipeInfo");info.innerHTML="";
  const tt=timeText(r.cooking_time);if(tt)infoBox(info,t.timeLabel,tt);
@@ -243,14 +244,15 @@ function changeLanguage(language){
 function showComingSoon(key){alert(translations[currentLanguage][key]);}
 function openRecipe(id){openId=id;renderDetail();$("homePage").classList.add("hidden");$("detailsPage").classList.remove("hidden");$("welcomeArea").classList.add("hidden");window.scrollTo(0,0);}
 function goHome(){openId=null;$("detailsPage").classList.add("hidden");$("homePage").classList.remove("hidden");$("welcomeArea").classList.remove("hidden");window.scrollTo(0,0);}
-function selectCategory(category){selectedCategory=category;updateCategoryButtons();searchRecipes();}
+function selectCategory(category){selectedCategory=category;$("searchInput").value="";updateCategoryButtons();searchRecipes();}
 function updateCategoryButtons(){document.querySelectorAll(".category").forEach(button=>button.classList.toggle("active",button.dataset.category===selectedCategory));}
 function searchRecipes(){
  const query=$("searchInput").value.trim().toLocaleLowerCase();
  let visibleCount=0;
  document.querySelectorAll("#recipeList article.recipe-card").forEach(card=>{
   const categories=card.dataset.category.split(/\s+/);
-  const categoryMatch=selectedCategory==="all"||categories.includes(selectedCategory);
+  // A typed search searches across every category; category buttons filter when search is empty.
+  const categoryMatch=!!query||selectedCategory==="all"||categories.includes(selectedCategory);
   const queryMatch=!query||card.dataset.search.includes(query);
   const show=categoryMatch&&queryMatch;
   card.classList.toggle("hidden",!show);
