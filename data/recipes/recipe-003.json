@@ -442,7 +442,7 @@
       "group_id": "optional_spices",
       "scaling_rule": "none"
     },
-    {
+        {
       "id": "roasted_cumin_coriander_powder",
       "ingredient_id": null,
       "name": {
@@ -454,18 +454,41 @@
         "bn": "গুঁড়া",
         "en": null
       },
-      "quantity_type": "text",
-      "value": null,
+      "quantity_type": "exact",
+      "value": 1,
       "min": null,
       "max": null,
-      "unit_id": null,
+      "unit_id": "tsp",
       "quantity_note": {
-        "bn": "পরিমাণ উল্লেখ নেই; ঐচ্ছিক",
+        "bn": "ঐচ্ছিক",
         "en": null
       },
       "group_id": "optional_spices",
-      "scaling_rule": "none"
-    }
+      "scaling_rule": "manual"
+        }
+      
+      
+    
+        
+        
+      
+      
+    
+    
+    
+      
+    
+    
+    
+      
+    
+      
+      
+        
+    
+    
+  
+    
   ],
   "equipment": {
     "cookware": {
