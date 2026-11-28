@@ -21,9 +21,11 @@ main{max-width:700px;margin:auto;padding:18px 15px}
 .category{padding:11px;background:white;border:1px solid #e0e8dc;border-radius:12px;color:#26382b}
 .category.active{background:#245c43;color:white;border-color:#245c43}
 .recipe-card{margin-top:15px;padding:17px;background:white;border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
-.recipe-visual{min-height:130px;background:#e5f0df;border-radius:12px;display:flex;justify-content:center;align-items:center;font-size:60px}
+.recipe-visual{min-height:130px;background:#e5f0df;border-radius:12px;display:flex;justify-content:center;align-items:center;font-size:60px;overflow:hidden}
+.recipe-visual img{width:100%;height:220px;object-fit:cover;display:block}
 .badge{display:inline-block;margin-top:14px;padding:6px 10px;border-radius:20px;background:#e4f3e6;color:#245c43;font-size:12px}
 .recipe-card h3{font-size:21px}.description{color:#68756b;line-height:1.7;font-size:14px}
+.point-list{padding-left:20px;margin:8px 0 0}.point-list li{padding:5px 0;line-height:1.6}
 .primary-button{width:100%;margin-top:12px;padding:13px;border:none;border-radius:10px;background:#245c43;color:white;font-weight:bold}
 .back-button{padding:10px 14px;border:none;border-radius:9px;background:#e3efe4;color:#245c43;font-weight:bold}
 .recipe-info{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
@@ -78,6 +80,14 @@ main{max-width:700px;margin:auto;padding:18px 15px}
   <p id="loadError" class="hidden"></p>
   <div id="recipeList"></div>
   <p id="noResults" class="hidden">No recipes found.</p>
+  <section id="guidesSection" class="hidden">
+    <h2 class="section-title" id="guidesTitle">Preparation Guides</h2>
+    <div id="guideList"></div>
+  </section>
+  <section id="tipsSection" class="hidden">
+    <h2 class="section-title" id="tipsSectionTitle">Cooking Tips</h2>
+    <div id="tipList"></div>
+  </section>
 </section>
 <section id="detailsPage" class="hidden">
   <button class="back-button" id="backButton" onclick="goHome()">← Back to Home</button>
@@ -91,12 +101,13 @@ main{max-width:700px;margin:auto;padding:18px 15px}
   <div id="detailBody"></div>
 </section>
 </main>
-<footer class="footer" id="footerText">Made with care ❤️</footer>
-<script>
-let currentLanguage="en",selectedCategory="all",recipes=[],openId=null,loadFailed=[];
-const BASE="data/recipes/";
+<footer class="footer" id="footerText">Made with care ❤️</footer><script>
+let currentLanguage="en",selectedCategory="all",recipes=[],openId=null,loadFailed=[],guides=[],tips=[];
+const BASE="data/recipes/",GUIDES_BASE="data/guides/",TIPS_BASE="data/tips/";
 const $=id=>document.getElementById(id);
 const RECIPE_EMOJI="🍽️";
+/* recipe id -> cover image path (file is in the repository root) */
+const RECIPE_IMAGES={"recipe-003":"beef_bhuna.jpg"};
 const UNITS={tsp:{en:"tsp",bn:"চা চামচ"},tbsp:{en:"tbsp",bn:"টেবিল চামচ"},cup:{en:"cup",bn:"কাপ"},piece:{en:"pcs",bn:"টি"},pinch:{en:"pinch",bn:"চিমটি"},kg:{en:"kg",bn:"কেজি"},seconds:{en:"seconds",bn:"সেকেন্ড"},minutes:{en:"minutes",bn:"মিনিট"},hours:{en:"hours",bn:"ঘণ্টা"}};
 const translations={
  en:{
@@ -106,7 +117,8 @@ const translations={
   ingredientComingSoon:"Ingredient-based recipe suggestions are coming soon!",view:"View Recipe",back:"← Back to Home",ingredientsTitle:"Ingredients",instructionsTitle:"Cooking Instructions",
   timeLabel:"⏱️ Cooking time",servingLabel:"👥 Servings",approx:"About ",equipmentTitle:"Equipment",cookware:"Cookware",tools:"Tools",specialTools:"Special tools",
   serveTitle:"Serving",pairing:"Goes well with",tipsTitle:"Tips",notesTitle:"Notes",
-  loadError:"Some recipes could not be loaded. Open the app through its web link (GitHub Pages), not as a saved file. Missing: ",
+  guidesSection:"Preparation Guides",tipsSection:"Cooking Tips",
+  loadError:"Some content could not be loaded. Open the app through its web link (GitHub Pages), not as a saved file. Missing: ",
   noResults:"No recipes found.",footer:"Made with care ❤️"
  },
  bn:{
@@ -116,7 +128,8 @@ const translations={
   ingredientComingSoon:"উপকরণ অনুযায়ী রেসিপি খোঁজার সুবিধা শিগগিরই আসছে!",view:"রেসিপি দেখুন",back:"← হোমে ফিরে যান",ingredientsTitle:"উপকরণ",instructionsTitle:"রান্নার পদ্ধতি",
   timeLabel:"⏱️ রান্নার সময়",servingLabel:"👥 কতজনের জন্য",approx:"প্রায় ",equipmentTitle:"রান্নার সরঞ্জাম",cookware:"রান্নার পাত্র",tools:"সরঞ্জাম",specialTools:"বিশেষ সরঞ্জাম",
   serveTitle:"পরিবেশন",pairing:"যার সাথে খেতে ভালো",tipsTitle:"টিপস",notesTitle:"নোট",
-  loadError:"কিছু রেসিপি লোড হয়নি। অ্যাপটি সংরক্ষিত ফাইল হিসেবে নয়, ওয়েব লিংকে (GitHub Pages) খুলুন। লোড হয়নি: ",
+  guidesSection:"প্রস্তুতির গাইড",tipsSection:"রান্নার টিপস",
+  loadError:"কিছু কনটেন্ট লোড হয়নি। অ্যাপটি সংরক্ষিত ফাইল হিসেবে নয়, ওয়েব লিংকে (GitHub Pages) খুলুন। লোড হয়নি: ",
   noResults:"কোনো রেসিপি পাওয়া যায়নি।",footer:"যত্নের সঙ্গে তৈরি ❤️"
  }
 };
@@ -147,6 +160,16 @@ function catLabel(c){const b=document.querySelector('.category[data-category="'+
 function catNames(c){const b=document.querySelector('.category[data-category="'+c+'"]');return c.replace(/[-_]/g," ")+(b?" "+b.getAttribute("data-en")+" "+b.getAttribute("data-bn"):"");}
 function searchText(r){return [both(r.names),both(r.description)].concat(r.ingredients.map(i=>both(i.name)),r.categories.concat(r.type_filters||[]).map(catNames)).join(" ").toLocaleLowerCase();}
 function add(parent,tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e;}
+/* cover image if the recipe has one in RECIPE_IMAGES, otherwise the emoji */
+function setVisual(el,r){
+ el.textContent="";
+ const src=RECIPE_IMAGES[r.id];
+ if(!src){el.textContent=RECIPE_EMOJI;return;}
+ const img=document.createElement("img");
+ img.alt=loc(r.names);img.loading="lazy";
+ img.onerror=()=>{el.textContent=RECIPE_EMOJI;};
+ img.src=src;el.appendChild(img);
+}
 /* ---------- loading ---------- */
 async function loadRecipes(){
  loadFailed=[];recipes=[];
@@ -167,6 +190,30 @@ async function loadRecipes(){
  recipes.forEach(r=>r._search=searchText(r));
  showError();renderCards();
 }
+/* guides and tips: same index.json {"files":[...]} pattern as recipes */
+async function loadCollection(base,validate){
+ const out=[];
+ try{
+  const res=await fetch(base+"index.json",{cache:"no-cache"});
+  if(!res.ok)throw new Error(res.status);
+  const files=(await res.json()).files||[];
+  const results=await Promise.all(files.map(async f=>{
+   try{
+    const r=await fetch(base+f,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    if(!validate(d))throw new Error("bad data");
+    return d;
+   }catch(e){loadFailed.push(base+f);return null;}
+  }));
+  results.forEach(d=>{if(d)out.push(d);});
+ }catch(e){loadFailed.push(base+"index.json");}
+ return out;
+}
+async function loadExtras(){
+ guides=await loadCollection(GUIDES_BASE,d=>d&&d.id&&d.title&&Array.isArray(d.points));
+ tips=await loadCollection(TIPS_BASE,d=>d&&d.id&&d.title&&d.text);
+ showError();renderExtras();
+}
 function showError(){
  const box=$("loadError");
  if(loadFailed.length){box.textContent=translations[currentLanguage].loadError+loadFailed.join(", ");box.classList.remove("hidden");}
@@ -178,7 +225,7 @@ function renderCards(){
  recipes.forEach(r=>{
   const a=add(box,"article","","recipe-card");
   a.dataset.category=r.categories.join(" ");a.dataset.search=r._search;
-  add(a,"div",RECIPE_EMOJI,"recipe-visual");
+  const v=add(a,"div","","recipe-visual");setVisual(v,r);
   if(r.categories.length)add(a,"span",r.categories.map(catLabel).join(" · "),"badge");
   add(a,"h3",loc(r.names));
   add(a,"p",loc(r.description),"description");
@@ -187,12 +234,33 @@ function renderCards(){
  });
  searchRecipes();
 }
+/* ---------- guides and tips sections ---------- */
+function renderExtras(){
+ const t=translations[currentLanguage];
+ $("guidesTitle").textContent=t.guidesSection;$("tipsSectionTitle").textContent=t.tipsSection;
+ const gl=$("guideList");gl.innerHTML="";
+ guides.forEach(g=>{
+  const c=add(gl,"article","","recipe-card");
+  add(c,"h3",loc(g.title));
+  const s=loc(g.summary);if(s)add(c,"p",s,"description");
+  const ul=add(c,"ul","","point-list");
+  g.points.forEach(p=>add(ul,"li",loc(p)));
+ });
+ $("guidesSection").classList.toggle("hidden",!guides.length);
+ const tl=$("tipList");tl.innerHTML="";
+ tips.forEach(x=>{
+  const c=add(tl,"article","","recipe-card");
+  add(c,"h3",loc(x.title));
+  add(c,"p",loc(x.text),"description");
+ });
+ $("tipsSection").classList.toggle("hidden",!tips.length);
+}
 /* ---------- details page ---------- */
 function infoBox(parent,label,value){const d=add(parent,"div","","info-box");d.appendChild(document.createTextNode(label));d.appendChild(document.createElement("br"));d.appendChild(document.createTextNode(value));}
 function renderDetail(){
  const r=recipes.find(x=>x.id===openId);if(!r)return;
  const t=translations[currentLanguage];
- $("detailVisual").textContent=RECIPE_EMOJI;
+ setVisual($("detailVisual"),r);
  $("detailTitle").textContent=loc(r.names);$("detailDescription").textContent=loc(r.description);
  const info=$("recipeInfo");info.innerHTML="";
  const tt=timeText(r.cooking_time);if(tt)infoBox(info,t.timeLabel,tt);
@@ -238,7 +306,7 @@ function changeLanguage(language){
  $("backButton").textContent=t.back;$("noResults").textContent=t.noResults;$("footerText").textContent=t.footer;
  document.querySelectorAll(".category").forEach(button=>button.textContent=button.getAttribute(language==="bn"?"data-bn":"data-en"));
  $("enButton").classList.toggle("active",language==="en");$("bnButton").classList.toggle("active",language==="bn");
- updateCategoryButtons();showError();renderCards();
+ updateCategoryButtons();showError();renderCards();renderExtras();
  if(openId)renderDetail();
 }
 function showComingSoon(key){alert(translations[currentLanguage][key]);}
@@ -261,7 +329,7 @@ function searchRecipes(){
  $("noResults").classList.toggle("hidden",visibleCount>0||!recipes.length);
 }
 changeLanguage("en");
-loadRecipes();
+loadRecipes().then(loadExtras);
 </script>
 </body>
 </html>
