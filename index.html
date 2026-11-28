@@ -108,7 +108,7 @@ const $=id=>document.getElementById(id);
 const RECIPE_EMOJI="🍽️";
 /* recipe id -> cover image path (file is in the repository root) */
 const RECIPE_IMAGES={"recipe-003":"beef_bhuna.jpg"};
-const UNITS={tsp:{en:"tsp",bn:"চা চামচ"},tbsp:{en:"tbsp",bn:"টেবিল চামচ"},cup:{en:"cup",bn:"কাপ"},piece:{en:"pcs",bn:"টি"},pinch:{en:"pinch",bn:"চিমটি"},kg:{en:"kg",bn:"কেজি"},seconds:{en:"seconds",bn:"সেকেন্ড"},minutes:{en:"minutes",bn:"মিনিট"},hours:{en:"hours",bn:"ঘণ্টা"}};
+const UNITS={tsp:{en:"tsp",bn:"চা চামচ"},tbsp:{en:"tbsp",bn:"টেবিল চামচ"},cup:{en:"cup",bn:"কাপ"},piece:{en:"pcs",bn:"টি"},pinch:{en:"pinch",bn:"চিমটি"},kg:{en:"kg",bn:"কেজি"},g:{en:"g",bn:"গ্রাম"},clove:{en:"clove",bn:"কোয়া"},handful:{en:"handful",bn:"মুঠ"},seconds:{en:"seconds",bn:"সেকেন্ড"},minutes:{en:"minutes",bn:"মিনিট"},hours:{en:"hours",bn:"ঘণ্টা"}};
 const translations={
  en:{
   welcomeTitle:"Discover Delicious Recipes",welcomeText:"Find recipes and enjoy cooking every day!",search:"Search recipes...",categories:"Explore Recipes",popular:"Popular Recipes",
@@ -210,9 +210,13 @@ async function loadCollection(base,validate){
  return out;
 }
 async function loadExtras(){
- guides=await loadCollection(GUIDES_BASE,d=>d&&d.id&&d.title&&Array.isArray(d.points));
- tips=await loadCollection(TIPS_BASE,d=>d&&d.id&&d.title&&d.text);
+  guides=await loadCollection(GUIDES_BASE,d=>d&&(Array.isArray(d.guides)||(d.id&&d.title&&Array.isArray(d.points))));
+ guides=guides.flatMap(d=>Array.isArray(d.guides)?d.guides:[d]).filter(x=>x&&x.id&&x.title&&Array.isArray(x.points));
+ tips=await loadCollection(TIPS_BASE,d=>d&&(Array.isArray(d.tips)||(d.id&&d.title&&d.text)));
+ tips=tips.flatMap(d=>Array.isArray(d.tips)?d.tips:[d]).filter(x=>x&&x.id&&x.title&&x.text);
  showError();renderExtras();
+ 
+ 
 }
 function showError(){
  const box=$("loadError");
