@@ -16,16 +16,25 @@ button{cursor:pointer;font-size:14px}
 .welcome{margin-top:22px}.welcome h1{font-size:25px;line-height:1.3}.welcome p{line-height:1.6}
 main{max-width:700px;margin:auto;padding:18px 15px}
 .search-box{width:100%;padding:14px;border:1px solid #dce5d9;border-radius:12px;font-size:15px;background:white}
-.section-title{margin:25px 0 14px;font-size:21px}
+.section-title{margin:18px 0 10px;font-size:22px}
+.group-label{margin:16px 0 8px;font-size:15px;color:#245c43}
 .categories{display:flex;flex-wrap:wrap;gap:9px}
 .category{padding:11px;background:white;border:1px solid #e0e8dc;border-radius:12px;color:#26382b}
 .category.active{background:#245c43;color:white;border-color:#245c43}
+.chapter-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.chapter-card{background:white;border:1px solid #e0e8dc;border-radius:16px;padding:16px;text-align:left;color:#26382b;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.chapter-card .icon{font-size:30px}
+.chapter-card strong{display:block;margin-top:8px;font-size:16px;line-height:1.4}
+.chapter-card .desc{display:block;margin-top:4px;color:#68756b;font-size:13px;line-height:1.5}
+.soon-badge{display:inline-block;margin:6px 0;padding:4px 10px;border-radius:20px;background:white;color:#245c43;font-size:12px;font-weight:bold}
 .recipe-card{margin-top:15px;padding:17px;background:white;border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
 .recipe-visual{min-height:130px;background:#e5f0df;border-radius:12px;display:flex;justify-content:center;align-items:center;font-size:60px;overflow:hidden}
 .recipe-visual img{width:100%;height:220px;object-fit:cover;display:block}
 .badge{display:inline-block;margin-top:14px;padding:6px 10px;border-radius:20px;background:#e4f3e6;color:#245c43;font-size:12px}
 .recipe-card h3{font-size:21px}.description{color:#68756b;line-height:1.7;font-size:14px}
-.point-list{padding-left:20px;margin:8px 0 0}.point-list li{padding:5px 0;line-height:1.6}
+.point-item{margin-top:10px;padding:12px;background:#f2f7ef;border-radius:10px;line-height:1.7;font-size:14px}
+.point-item strong{display:block;color:#245c43;margin-bottom:2px}
+.point-item p{margin:0}
 .primary-button{width:100%;margin-top:12px;padding:13px;border:none;border-radius:10px;background:#245c43;color:white;font-weight:bold}
 .back-button{padding:10px 14px;border:none;border-radius:9px;background:#e3efe4;color:#245c43;font-weight:bold}
 .recipe-info{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
@@ -56,88 +65,334 @@ main{max-width:700px;margin:auto;padding:18px 15px}
   </div>
 </header>
 <main>
-<section id="homePage">
-  <div class="recipe-card" id="aiChefCard" style="background:#e8f3e8;text-align:center">
-    <div style="font-size:40px">👩‍🍳</div><h2 id="aiChefTitle">Meet Your AI Chef</h2>
-    <p class="description" id="aiChefDescription">Need help with cooking? Ask me anything!</p>
-    <button class="primary-button" id="askAiButton" onclick="showComingSoon('aiComingSoon')">🤖 Ask AI Chef</button>
-  </div>
-  <div class="recipe-card" id="ingredientCard" style="background:#fff4e5;text-align:center">
-    <div style="font-size:40px">🥕</div><h2 id="ingredientTitle">Cook With My Ingredients</h2>
-    <p class="description" id="ingredientDescription">Tell us what ingredients you have, and discover what you can cook!</p>
-    <button class="primary-button" id="findRecipesButton" onclick="showComingSoon('ingredientComingSoon')">Find Recipes</button>
-  </div>
-  <input id="searchInput" class="search-box" type="search" placeholder="Search recipes..." oninput="searchRecipes()">
-  <h2 class="section-title" id="categoriesTitle">Explore Recipes</h2>
-  <div class="categories" id="categoryButtons">
-    <button type="button" class="category active" data-category="all" data-en="All Recipes" data-bn="সব রেসিপি" onclick="selectCategory('all')">All Recipes</button>
-    <button type="button" class="category" data-category="breakfast" data-en="Breakfast" data-bn="নাশতা" onclick="selectCategory('breakfast')">Breakfast</button>
-    <button type="button" class="category" data-category="lunch" data-en="Lunch" data-bn="দুপুরের খাবার" onclick="selectCategory('lunch')">Lunch</button>
-    <button type="button" class="category" data-category="dinner" data-en="Dinner" data-bn="রাতের খাবার" onclick="selectCategory('dinner')">Dinner</button>
-    <button type="button" class="category" data-category="snacks" data-en="Snacks" data-bn="হালকা খাবার" onclick="selectCategory('snacks')">Snacks</button>
-  </div>
-  <h2 class="section-title" id="popularTitle">Popular Recipes</h2>
   <p id="loadError" class="hidden"></p>
-  <div id="recipeList"></div>
-  <p id="noResults" class="hidden">No recipes found.</p>
-  <section id="guidesSection" class="hidden">
-    <h2 class="section-title" id="guidesTitle">Preparation Guides</h2>
-    <div id="guideList"></div>
+  <section id="homeView">
+    <p id="loadingText" class="description"></p>
+    <div class="chapter-grid" id="chapterCards"></div>
+    <div class="recipe-card" id="aiChefCard" style="background:#e8f3e8;text-align:center">
+      <div style="font-size:40px">👩‍🍳</div>
+      <span class="soon-badge" id="aiSoon"></span>
+      <h2 id="aiChefTitle">Meet Your AI Chef</h2>
+      <p class="description" id="aiChefDescription">Need help with cooking? Ask me anything!</p>
+      <button class="primary-button" id="askAiButton" onclick="showComingSoon('aiComingSoon')">🤖 Ask AI Chef</button>
+    </div>
+    <div class="recipe-card" id="ingredientCard" style="background:#fff4e5;text-align:center">
+      <div style="font-size:40px">🥕</div>
+      <span class="soon-badge" id="ingSoon"></span>
+      <h2 id="ingredientTitle">Cook With My Ingredients</h2>
+      <p class="description" id="ingredientDescription">Tell us what ingredients you have, and discover what you can cook!</p>
+      <button class="primary-button" id="findRecipesButton" onclick="showComingSoon('ingredientComingSoon')">Find Recipes</button>
+    </div>
   </section>
-  <section id="tipsSection" class="hidden">
-    <h2 class="section-title" id="tipsSectionTitle">Cooking Tips</h2>
-    <div id="tipList"></div>
+  <section id="chapterView" class="hidden"></section>
+  <section id="detailView" class="hidden">
+    <button class="back-button" id="backButton" type="button">← Back to Recipes</button>
+    <article class="recipe-card">
+      <div class="recipe-visual" id="detailVisual"></div>
+      <h2 id="detailTitle"></h2>
+      <p class="description" id="detailDescription"></p>
+      <div class="recipe-info" id="recipeInfo"></div>
+      <p class="description" id="timeNote"></p>
+    </article>
+    <div id="detailBody"></div>
   </section>
-</section>
-<section id="detailsPage" class="hidden">
-  <button class="back-button" id="backButton" onclick="goHome()">← Back to Home</button>
-  <article class="recipe-card">
-    <div class="recipe-visual" id="detailVisual"></div>
-    <h2 id="detailTitle"></h2>
-    <p class="description" id="detailDescription"></p>
-    <div class="recipe-info" id="recipeInfo"></div>
-    <p class="description" id="timeNote"></p>
-  </article>
-  <div id="detailBody"></div>
-</section>
 </main>
 <footer class="footer" id="footerText">Made with care ❤️</footer><script>
-let currentLanguage="en",selectedCategory="all",recipes=[],openId=null,loadFailed=[],guides=[],tips=[];
-const BASE="data/recipes/",GUIDES_BASE="data/guides/",TIPS_BASE="data/tips/";
+let currentLanguage="en",selTime=null,selType=null,query="",chapters=[],content={},recipes=[],openId=null,loadFailed=[],loaded=false;
 const $=id=>document.getElementById(id);
 const RECIPE_EMOJI="🍽️";
 /* recipe id -> cover image path (file is in the repository root) */
 const RECIPE_IMAGES={"recipe-003":"beef_bhuna.jpg"};
 const UNITS={tsp:{en:"tsp",bn:"চা চামচ"},tbsp:{en:"tbsp",bn:"টেবিল চামচ"},cup:{en:"cup",bn:"কাপ"},piece:{en:"pcs",bn:"টি"},pinch:{en:"pinch",bn:"চিমটি"},kg:{en:"kg",bn:"কেজি"},g:{en:"g",bn:"গ্রাম"},clove:{en:"clove",bn:"কোয়া"},handful:{en:"handful",bn:"মুঠ"},seconds:{en:"seconds",bn:"সেকেন্ড"},minutes:{en:"minutes",bn:"মিনিট"},hours:{en:"hours",bn:"ঘণ্টা"}};
+/* two category groups: meal time (recipe "categories") and food type (recipe "type_filters") */
+const TIME_CATS=[{id:"breakfast",bn:"নাশতা",en:"Breakfast"},{id:"lunch",bn:"দুপুরের খাবার",en:"Lunch"},{id:"snacks",bn:"হালকা খাবার",en:"Snacks"},{id:"dinner",bn:"রাতের খাবার",en:"Dinner"},{id:"midnight_dinner",bn:"মধ্যরাতের খাবার",en:"Midnight Dinner"}];
+const TYPE_CATS=[{id:"dessert",bn:"ডেজার্ট",en:"Dessert"},{id:"baking",bn:"বেকিং",en:"Baking"},{id:"seafood",bn:"সামুদ্রিক খাবার",en:"Seafood"},{id:"drinks",bn:"পানীয়",en:"Drinks"},{id:"pitha",bn:"পিঠা",en:"Pitha"}];
 const translations={
  en:{
-  welcomeTitle:"Discover Delicious Recipes",welcomeText:"Find recipes and enjoy cooking every day!",search:"Search recipes...",categories:"Explore Recipes",popular:"Popular Recipes",
+  welcomeTitle:"Discover Delicious Recipes",welcomeText:"Find recipes and enjoy cooking every day!",search:"Search recipes...",
   aiChefTitle:"Meet Your AI Chef",aiChefDescription:"Need help with cooking? Ask me anything!",askAiButton:"🤖 Ask AI Chef",ingredientTitle:"Cook With My Ingredients",
   ingredientDescription:"Tell us what ingredients you have, and discover what you can cook!",findRecipesButton:"Find Recipes",aiComingSoon:"AI Chef is coming soon!",
-  ingredientComingSoon:"Ingredient-based recipe suggestions are coming soon!",view:"View Recipe",back:"← Back to Home",ingredientsTitle:"Ingredients",instructionsTitle:"Cooking Instructions",
+  ingredientComingSoon:"Ingredient-based recipe suggestions are coming soon!",view:"View Recipe",back:"← Back to Home",backRecipes:"← Back to Recipes",
+  ingredientsTitle:"Ingredients",instructionsTitle:"Cooking Instructions",
   timeLabel:"⏱️ Cooking time",servingLabel:"👥 Servings",approx:"About ",equipmentTitle:"Equipment",cookware:"Cookware",tools:"Tools",specialTools:"Special tools",
   serveTitle:"Serving",pairing:"Goes well with",tipsTitle:"Tips",notesTitle:"Notes",
-  guidesSection:"Preparation Guides",tipsSection:"Cooking Tips",
+  allRecipes:"All Recipes",groupTime:"Meal time",groupType:"Food type",soon:"Coming soon",loading:"Loading...",
   loadError:"Some content could not be loaded. Open the app through its web link (GitHub Pages), not as a saved file. Missing: ",
   noResults:"No recipes found.",footer:"Made with care ❤️"
  },
  bn:{
-  welcomeTitle:"মজাদার রেসিপি আবিষ্কার করুন",welcomeText:"রেসিপি খুঁজুন এবং প্রতিদিন রান্না উপভোগ করুন!",search:"রেসিপির নাম লিখে খুঁজুন...",categories:"খাবারের বিভাগ",popular:"জনপ্রিয় রেসিপি",
+  welcomeTitle:"মজাদার রেসিপি আবিষ্কার করুন",welcomeText:"রেসিপি খুঁজুন এবং প্রতিদিন রান্না উপভোগ করুন!",search:"রেসিপির নাম লিখে খুঁজুন...",
   aiChefTitle:"আপনার AI শেফ",aiChefDescription:"রান্নার সাহায্য প্রয়োজন? আমাকে যেকোনো প্রশ্ন করুন!",askAiButton:"🤖 AI শেফকে জিজ্ঞাসা করুন",ingredientTitle:"আমার উপকরণ দিয়ে রান্না করুন",
   ingredientDescription:"আপনার কাছে কী কী উপকরণ আছে জানান, আর কী রান্না করতে পারেন খুঁজে দেখুন!",findRecipesButton:"রেসিপি খুঁজুন",aiComingSoon:"AI শেফের সুবিধা শিগগিরই আসছে!",
-  ingredientComingSoon:"উপকরণ অনুযায়ী রেসিপি খোঁজার সুবিধা শিগগিরই আসছে!",view:"রেসিপি দেখুন",back:"← হোমে ফিরে যান",ingredientsTitle:"উপকরণ",instructionsTitle:"রান্নার পদ্ধতি",
+  ingredientComingSoon:"উপকরণ অনুযায়ী রেসিপি খোঁজার সুবিধা শিগগিরই আসছে!",view:"রেসিপি দেখুন",back:"← হোমে ফিরে যান",backRecipes:"← রেসিপিতে ফিরে যান",
+  ingredientsTitle:"উপকরণ",instructionsTitle:"রান্নার পদ্ধতি",
   timeLabel:"⏱️ রান্নার সময়",servingLabel:"👥 কতজনের জন্য",approx:"প্রায় ",equipmentTitle:"রান্নার সরঞ্জাম",cookware:"রান্নার পাত্র",tools:"সরঞ্জাম",specialTools:"বিশেষ সরঞ্জাম",
   serveTitle:"পরিবেশন",pairing:"যার সাথে খেতে ভালো",tipsTitle:"টিপস",notesTitle:"নোট",
-  guidesSection:"প্রস্তুতির গাইড",tipsSection:"রান্নার টিপস",
+  allRecipes:"সব রেসিপি",groupTime:"খাবারের সময়",groupType:"খাবারের ধরন",soon:"শিগগিরই আসছে",loading:"লোড হচ্ছে...",
   loadError:"কিছু কনটেন্ট লোড হয়নি। অ্যাপটি সংরক্ষিত ফাইল হিসেবে নয়, ওয়েব লিংকে (GitHub Pages) খুলুন। লোড হয়নি: ",
   noResults:"কোনো রেসিপি পাওয়া যায়নি।",footer:"যত্নের সঙ্গে তৈরি ❤️"
  }
 };
+const T=()=>translations[currentLanguage];
 /* ---------- helpers ---------- */
 function loc(o){return o?(o[currentLanguage]||o.bn||""):"";}
 function both(o){return o?(o.bn||"")+" "+(o.en||""):"";}
 function num(n){const s=String(n);return currentLanguage==="bn"?s.replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]):s;}
 function unitName(id){return UNITS[id]?UNITS[id][currentLanguage]:id;}
+function range(a,b){return (a!=null&&b!=null&&a!==b)?num(a)+"–"+num(b):num(a!=null?a:b);}
+function withUnit(n,unitId){if(!unitId)return n;const u=unitName(unitId);return (unitId==="piece"&&currentLanguage==="bn")?n+u:n+" "+u;}
+function qty(i){
+ if(i.quantity_type==="exact"||i.quantity_type==="approximate")return withUnit(num(i.value),i.unit_id);
+ if(i.quantity_type==="range")return withUnit(range(i.min,i.max),i.unit_id);
+ return "";
+}
+function ingLine(i){
+ let s=loc(i.name);const p=loc(i.preparation);if(p)s+=" ("+p+")";
+ const q=qty(i),n=loc(i.quantity_note),tail=(q&&n)?q+" ("+n+")":(q||n);
+ return tail?s+" — "+tail:s;
+}
+function timeText(ct){
+ if(!ct||(ct.min==null&&ct.max==null))return "";
+ const pre=ct.type==="approximate"?T().approx:"";
+ return pre+range(ct.min,ct.max)+" "+unitName(ct.unit);
+}
+function durText(d){return d?range(d.min,d.max)+" "+unitName(d.unit):"";}
+function catEntry(id){return TIME_CATS.concat(TYPE_CATS).find(c=>c.id===id);}
+function catLabel(id){const c=catEntry(id);return c?c[currentLanguage]:id;}
+function catNames(id){const c=catEntry(id);return id.replace(/[-_]/g," ")+(c?" "+c.en+" "+c.bn:"");}
+function tags(r){return r.categories.concat(r.type_filters||[]);}
+function searchText(r){return [both(r.names),both(r.description)].concat(r.ingredients.map(i=>both(i.name)),tags(r).map(catNames)).join(" ").toLocaleLowerCase();}
+function add(parent,tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e;}
+/* cover image if the recipe has one in RECIPE_IMAGES, otherwise the emoji */
+function setVisual(el,r){
+ el.textContent="";
+ const src=RECIPE_IMAGES[r.id];
+ if(!src){el.textContent=RECIPE_EMOJI;return;}
+ const img=document.createElement("img");
+ img.alt=loc(r.names);img.loading="lazy";
+ img.onerror=()=>{el.textContent=RECIPE_EMOJI;};
+ img.src=src;el.appendChild(img);
+}
+/* ---------- loading ---------- */
+async function getJson(url){const r=await fetch(url,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json();}
+async function loadCollection(base,validate){
+ const out=[];
+ try{
+  const files=(await getJson(base+"index.json")).files||[];
+  const results=await Promise.all(files.map(async f=>{
+   try{const d=await getJson(base+f);if(!validate(d))throw new Error("bad data");return d;}
+   catch(e){loadFailed.push(base+f);return null;}
+  }));
+  results.forEach(d=>{if(d)out.push(d);});
+ }catch(e){loadFailed.push(base+"index.json");}
+ return out;
+}
+const validRecipe=d=>d&&d.id&&d.names&&Array.isArray(d.categories)&&Array.isArray(d.ingredients)&&Array.isArray(d.steps);
+const validGuide=x=>x&&x.id&&x.title&&(Array.isArray(x.points)||Array.isArray(x.sections));
+const validTip=x=>x&&x.id&&x.title&&x.text;
+async function loadChapter(c){
+ const base=c.path.slice(-1)==="/"?c.path:c.path+"/";
+ if(c.type==="recipes")return loadCollection(base,validRecipe);
+ if(c.type==="guides"){
+  const raw=await loadCollection(base,d=>d&&(Array.isArray(d.guides)||validGuide(d)));
+  return raw.flatMap(d=>Array.isArray(d.guides)?d.guides:[d]).filter(validGuide);
+ }
+ if(c.type==="tips"){
+  const raw=await loadCollection(base,d=>d&&(Array.isArray(d.tips)||validTip(d)));
+  return raw.flatMap(d=>Array.isArray(d.tips)?d.tips:[d]).filter(validTip);
+ }
+ loadFailed.push(base+" (unknown type: "+c.type+")");
+ return [];
+}
+async function loadAll(){
+ loadFailed=[];
+ try{
+  const d=await getJson("data/chapters.json");
+  chapters=(d.chapters||[]).filter(c=>c&&c.id&&c.type&&c.path&&c.title);
+ }catch(e){loadFailed.push("data/chapters.json");}
+ await Promise.all(chapters.map(async c=>{content[c.id]=await loadChapter(c);}));
+ recipes=[];
+ chapters.filter(c=>c.type==="recipes").forEach(c=>{recipes=recipes.concat(content[c.id]);});
+ recipes.forEach(r=>{r._search=searchText(r);});
+ loaded=true;showError();route();
+}
+function showError(){
+ const box=$("loadError");
+ if(loadFailed.length){box.textContent=T().loadError+loadFailed.join(", ");box.classList.remove("hidden");}
+ else box.classList.add("hidden");
+}
+function visibleChapters(){return chapters.filter(c=>(content[c.id]||[]).length).sort((a,b)=>(a.order||0)-(b.order||0));}
+/* ---------- navigation (works with the phone Back button) ---------- */
+function curHash(){return location.hash.replace(/^#/,"")||"home";}
+function go(h){history.pushState({from:curHash()},"","#"+h);route();window.scrollTo(0,0);}
+function goBack(parent){
+ if(history.state&&history.state.from===parent){history.back();}
+ else{history.replaceState({from:null},"","#"+parent);route();window.scrollTo(0,0);}
+}
+function showView(name){
+ ["home","chapter","detail"].forEach(v=>$(v+"View").classList.toggle("hidden",v!==name));
+ $("welcomeArea").classList.toggle("hidden",name!=="home");
+}
+function route(){
+ $("loadingText").textContent=T().loading;
+ $("loadingText").classList.toggle("hidden",loaded);
+ if(!loaded){showView("home");return;}
+ let h=curHash();
+ try{h=decodeURIComponent(h);}catch(e){}
+ if(h.indexOf("recipe/")===0){
+  const r=recipes.find(x=>x.id===h.slice(7));
+  if(r){openId=r.id;showView("detail");renderDetail();return;}
+ }
+ const c=visibleChapters().find(x=>x.id===h);
+ if(c){showView("chapter");renderChapter(c);return;}
+ openId=null;showView("home");renderHome();
+}
+/* ---------- home ---------- */
+function renderHome(){
+ const grid=$("chapterCards");grid.innerHTML="";
+ visibleChapters().forEach(c=>{
+  const b=add(grid,"button","","chapter-card");b.type="button";
+  add(b,"div",c.icon||"📘","icon");
+  add(b,"strong",loc(c.title));
+  const d=loc(c.description);if(d)add(b,"span",d,"desc");
+  b.addEventListener("click",()=>go(c.id));
+ });
+}
+/* ---------- chapter pages ---------- */
+function renderChapter(c){
+ const t=T(),box=$("chapterView"),items=content[c.id]||[];
+ box.innerHTML="";
+ const b=add(box,"button",t.back,"back-button");b.type="button";
+ b.addEventListener("click",()=>goBack("home"));
+ add(box,"h2",(c.icon?c.icon+" ":"")+loc(c.title),"section-title");
+ if(c.type==="recipes")renderRecipesChapter(box);
+ else if(c.type==="guides")items.forEach(g=>renderGuideCard(box,g));
+ else if(c.type==="tips")items.forEach(x=>{
+  const card=add(box,"article","","recipe-card");
+  add(card,"h3",loc(x.title));
+  add(card,"p",loc(x.text),"description");
+ });
+}
+function renderPoint(parent,p){
+ const d=add(parent,"div","","point-item");
+ const text=p.text||p;
+ if(p.title&&loc(p.title))add(d,"strong",loc(p.title));
+ add(d,"p",loc(text));
+}
+function renderGuideCard(parent,g){
+ const card=add(parent,"article","","recipe-card");
+ add(card,"h3",loc(g.title));
+ const s=loc(g.summary);if(s)add(card,"p",s,"description");
+ (g.sections||[]).forEach(sec=>{
+  add(card,"h4",loc(sec.title),"group-title");
+  (sec.points||[]).forEach(p=>renderPoint(card,p));
+ });
+ (g.points||[]).forEach(p=>renderPoint(card,p));
+}
+function catButton(parent,label,active,onclick){
+ const b=add(parent,"button",label,"category"+(active?" active":""));
+ b.type="button";b.addEventListener("click",onclick);return b;
+}
+function renderRecipesChapter(box){
+ const t=T();
+ const inp=add(box,"input","","search-box");
+ inp.type="search";inp.placeholder=t.search;inp.value=query;
+ inp.addEventListener("input",()=>{query=inp.value;renderRecipeList();});
+ add(box,"h3","","group-label");
+ const all=add(box,"div","","categories");
+ catButton(all,t.allRecipes,!selTime&&!selType,()=>{selTime=null;selType=null;query="";route();});
+ add(box,"h3",t.groupTime,"group-label");
+ const g1=add(box,"div","","categories");
+ TIME_CATS.forEach(c=>catButton(g1,c[currentLanguage],selTime===c.id,()=>{selTime=(selTime===c.id)?null:c.id;query="";route();}));
+ add(box,"h3",t.groupType,"group-label");
+ const g2=add(box,"div","","categories");
+ TYPE_CATS.forEach(c=>catButton(g2,c[currentLanguage],selType===c.id,()=>{selType=(selType===c.id)?null:c.id;query="";route();}));
+ const list=add(box,"div");list.id="recipeList";
+ const nr=add(box,"p",t.noResults);nr.id="noResults";nr.className="hidden";
+ renderRecipeList();
+}
+function renderRecipeList(){
+ const t=T(),box=$("recipeList");if(!box)return;
+ box.innerHTML="";
+ const q=query.trim().toLocaleLowerCase();
+ // A typed search searches across every category; category buttons filter when search is empty.
+ const list=recipes.filter(r=>{
+  if(q)return r._search.includes(q);
+  const tg=tags(r);
+  return (!selTime||tg.includes(selTime))&&(!selType||tg.includes(selType));
+ });
+ list.forEach(r=>{
+  const a=add(box,"article","","recipe-card");
+  const v=add(a,"div","","recipe-visual");setVisual(v,r);
+  const tg=tags(r);
+  if(tg.length)add(a,"span",tg.map(catLabel).join(" · "),"badge");
+  add(a,"h3",loc(r.names));
+  add(a,"p",loc(r.description),"description");
+  const b=add(a,"button",t.view,"primary-button");b.type="button";
+  b.addEventListener("click",()=>go("recipe/"+r.id));
+ });
+ $("noResults").classList.toggle("hidden",list.length>0);
+}
+/* ---------- recipe details ---------- */
+function infoBox(parent,label,value){const d=add(parent,"div","","info-box");d.appendChild(document.createTextNode(label));d.appendChild(document.createElement("br"));d.appendChild(document.createTextNode(value));}
+function renderDetail(){
+ const r=recipes.find(x=>x.id===openId);if(!r)return;
+ const t=T();
+ setVisual($("detailVisual"),r);
+ $("detailTitle").textContent=loc(r.names);$("detailDescription").textContent=loc(r.description);
+ const info=$("recipeInfo");info.innerHTML="";
+ const tt=timeText(r.cooking_time);if(tt)infoBox(info,t.timeLabel,tt);
+ const sv=loc(r.servings&&r.servings.servings_display);if(sv)infoBox(info,t.servingLabel,sv);
+ $("timeNote").textContent=loc(r.cooking_time&&r.cooking_time.notes);
+ const body=$("detailBody");body.innerHTML="";
+ const sec=title=>{const s=add(body,"section","","detail-section");add(s,"h3",title);return s;};
+ const list=(parent,items,tag)=>{const l=add(parent,tag||"ul");items.forEach(x=>add(l,"li",x));};
+ const eq=r.equipment||{};
+ const eqLines=[["cookware",t.cookware],["tools",t.tools],["special_tools",t.specialTools]].map(p=>loc(eq[p[0]])?p[1]+": "+loc(eq[p[0]]):"").filter(Boolean);
+ if(eqLines.length)list(sec(t.equipmentTitle),eqLines);
+ const ing=sec(t.ingredientsTitle),ids=(r.ingredient_groups||[]).map(g=>g.id);
+ const loose=r.ingredients.filter(i=>!i.group_id||!ids.includes(i.group_id));
+ if(loose.length)list(ing,loose.map(ingLine));
+ (r.ingredient_groups||[]).forEach(g=>{
+  const items=r.ingredients.filter(i=>i.group_id===g.id);
+  if(items.length){add(ing,"h4",loc(g.name),"group-title");list(ing,items.map(ingLine));}
+ });
+ const st=sec(t.instructionsTitle),ol=add(st,"ol");
+ r.steps.forEach(s=>{
+  const li=add(ol,"li");
+  if(s.title)add(li,"strong",loc(s.title));
+  add(li,"div",loc(s.instruction));
+  const d=durText(s.duration);if(d)add(li,"div","⏱️ "+d,"meta");
+  if(s.heat_note)add(li,"div","🔥 "+loc(s.heat_note),"meta");
+  if(s.note)add(li,"div","ℹ️ "+loc(s.note),"meta");
+ });
+ const sv2=r.serving||{},pair=(sv2.pairing||[]).map(loc).filter(Boolean);
+ if(loc(sv2.instructions)||pair.length){
+  const s=sec(t.serveTitle);
+  if(loc(sv2.instructions))add(s,"p",loc(sv2.instructions));
+  if(pair.length)add(s,"p",t.pairing+": "+pair.join(", "));
+ }
+ if(r.tips&&r.tips.length)list(sec(t.tipsTitle),r.tips.map(loc));
+ if(r.notes&&r.notes.length)list(sec(t.notesTitle),r.notes.map(loc));
+}
+/* ---------- UI ---------- */
+function changeLanguage(language){
+ currentLanguage=language;const t=T();document.documentElement.lang=language;
+ $("welcomeTitle").textContent=t.welcomeTitle;$("welcomeText").textContent=t.welcomeText;
+ ["aiChefTitle","aiChefDescription","askAiButton","ingredientTitle","ingredientDescription","findRecipesButton"].forEach(id=>$(id).textContent=t[id]);
+ $("aiSoon").textContent=t.soon;$("ingSoon").textContent=t.soon;
+ $("backButton").textContent=t.backRecipes;$("footerText").textContent=t.footer;
+ $("enButton").classList.toggle("active",language==="en");$("bnButton").classList.toggle("active",language==="bn");
+ showError();route();
+}
+function showComingSoon(key){alert(T()[key]);}
+$("backButton").addEventListener("click",()=>goBack("recipes"));
+window.addEventListener("popstate",()=>{route();window.scrollTo(0,0);});
+changeLanguage("en");
+loadAll();
+</script>
+</body>
+</html>id]?UNITS[id][currentLanguage]:id;}
 function range(a,b){return (a!=null&&b!=null&&a!==b)?num(a)+"–"+num(b):num(a!=null?a:b);}
 function withUnit(n,unitId){if(!unitId)return n;const u=unitName(unitId);return (unitId==="piece"&&currentLanguage==="bn")?n+u:n+" "+u;}
 function qty(i){
