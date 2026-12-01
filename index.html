@@ -451,22 +451,19 @@ function go(h){
  window.scrollTo(0,0);
 }
 
-function goBack(parent){
- if(history.state&&history.state.from===parent){
-  history.back();
- }else{
-  history.replaceState({from:null},"","#"+parent);
-  clearAccordionStates();
-  route();
-  window.scrollTo(0,0);
- }
-}
 
-function clearAccordionStates(){
- Object.keys(openAccordions).forEach(key=>{
-  delete openAccordions[key];
- });
+function goBack(parent){
+ if(parent==="home"){
+  showView("home");
+  history.replaceState({view:"home"},"",location.pathname);
+  window.scrollTo(0,0);
+  return;
+ }
+ showView(parent);
+ history.replaceState({view:parent},"",location.pathname);
+ window.scrollTo(0,0);
 }
+  
 
 function restoreAccordionStates(state){
  clearAccordionStates();
@@ -692,13 +689,31 @@ function renderPoint(parent,p,n){
 }
 
 /* ---------- three-level guide accordion ---------- */
+
 function clearSectionAccordionStates(){
  Object.keys(openAccordions).forEach(key=>{
   if(key.indexOf("sections:")===0){
    delete openAccordions[key];
   }
  });
+
+ const current=history.state||{};
+ const saved=current.accordionState||{};
+ const next={};
+
+ Object.keys(saved).forEach(key=>{
+  if(key.indexOf("sections:")!==0){
+   next[key]=saved[key];
+  }
+ });
+
+ history.replaceState(
+  {...current,accordionState:next},
+  "",
+  location.hash
+ );
 }
+  
 
 function renderGuideCard(parent,g,c,index){
  const sectionScope="sections:"+c.id+":"+g.id;
@@ -1006,7 +1021,7 @@ function changeLanguage(language){
  $("bnButton").classList.toggle(
 "active",language==="bn");
 }
-
+route();
 function showComingSoon(key){
  alert(T()[key]);
 }
