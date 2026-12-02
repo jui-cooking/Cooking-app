@@ -464,7 +464,11 @@ function goBack(parent){
  window.scrollTo(0,0);
 }
   
-
+function clearAccordionStates(){
+ Object.keys(openAccordions).forEach(key=>{
+  delete openAccordions[key];
+ });
+}
 function restoreAccordionStates(state){
  clearAccordionStates();
 
@@ -1019,9 +1023,10 @@ function changeLanguage(language){
 
  $("enButton").classList.toggle("active",language==="en");
  $("bnButton").classList.toggle(
-"active",language==="bn");
-}
+ "active",language==="bn");
+
 route();
+}
 function showComingSoon(key){
  alert(T()[key]);
 }
