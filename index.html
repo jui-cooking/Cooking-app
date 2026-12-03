@@ -443,6 +443,17 @@ return chapters
 }/* ---------- navigation ---------- */
 let pendingOpen=null,pendingHome=false,pendingTimer=null;
 
+/* focus mode: when an item is open, everything around it is hidden */
+(function(){
+const s=document.createElement("style");
+s.textContent=".focus>:not(.acc-list){display:none!important}.acc-back{margin:4px 0 12px}";
+document.head.appendChild(s);
+})();
+
+function backText(){
+return currentLanguage==="bn"?"← পিছনে যান":"← Back";
+}
+
 function holdPending(){
 clearTimeout(pendingTimer);
 pendingTimer=setTimeout(()=>{pendingOpen=null;pendingHome=false;},1500);
@@ -481,14 +492,11 @@ function goBack(parent){
 const st=history.state||{};
 const d=depthOf(st.accordionState);
 
-/* chapter was opened from home with go(): step back over every
-   accordion level and the chapter entry in one move */
 if(st.from){
 history.go(-(d+1));
 return;
 }
 
-/* chapter was opened by a direct link */
 if(d>0){
 pendingHome=true;
 holdPending();
@@ -514,9 +522,8 @@ openAccordions[key]=saved[key];
 }
 }
 
-/* One history entry per accordion level:
-   level 1 (Guide / Recipe / Tip) = 1 entry, level 2 (Section) = 1 more.
-   Opening another item at the same level replaces that level's entry. */
+/* One history entry per level:
+   level 1 (Guide / Recipe / Tip) = 1 entry, level 2 (Section) = 1 more. */
 function saveAccordionHistory(scope,key){
 const level=scopeLevel(scope);
 const current=history.state||{};
@@ -611,20 +618,23 @@ child=>child.classList.contains("acc-body")
 
 if(body){
 body.classList.add("hidden");
+body.classList.remove("focus");
 body.innerHTML="";
 }
 }
 
-function closeDirectAccordions(parent,except){
+/* on = hide every other item of this list (and everything around the list);
+   off = show them again */
+function setFocus(parent,acc,on){
 Array.from(parent.children).forEach(child=>{
-if(
-child!==except&&
-child.classList&&
-child.classList.contains("acc")
-){
-closeAcc(child);
+if(child!==acc&&child.classList&&child.classList.contains("acc")){
+if(on)closeAcc(child);
+child.classList.toggle("hidden",on);
 }
 });
+if(parent.parentElement){
+parent.parentElement.classList.toggle("focus",on);
+}
 }
 
 function makeAcc(parent,scope,key,n,title,fill,onOpen){
@@ -638,10 +648,14 @@ add(head,"span","▾","arrow");
 const body=add(acc,"div","","acc-body hidden");
 
 function open(runOnOpen){
-closeDirectAccordions(parent,acc);
+setFocus(parent,acc,true);
 acc.classList.add("open");
 body.classList.remove("hidden");
 body.innerHTML="";
+
+const bk=add(body,"button",backText(),"back-button acc-back");
+bk.type="button";
+bk.addEventListener("click",()=>head.click());
 
 if(runOnOpen&&onOpen)onOpen();
 
@@ -661,13 +675,12 @@ history.go(-(d-level+1));
 }else{
 delete openAccordions[scope];
 closeAcc(acc);
+setFocus(parent,acc,false);
 }
 return;
 }
 
 if(d>level){
-/* a deeper level (Section) is open: step back to this level first,
-   then open this item in place of the old one */
 pendingOpen={scope:scope,key:key,level:level};
 holdPending();
 history.go(-(d-level));
@@ -677,7 +690,7 @@ return;
 saveAccordionHistory(scope,key);
 restoreAccordionStates(history.state);
 open(true);
-acc.scrollIntoView({behavior:"smooth",block:"start"});
+window.scrollTo(0,0);
 });
 
 if(openAccordions[scope]===key){
@@ -694,6 +707,7 @@ const box=$("chapterView");
 const items=content[c.id]||[];
 
 box.innerHTML="";
+box.classList.remove("focus");
 
 const b=add(box,"button",t.back,"back-button");
 b.type="button";
@@ -710,11 +724,13 @@ if(c.type==="recipes"){
 activeRecipeChapterId=c.id;
 renderRecipesChapter(box);
 }else if(c.type==="guides"){
-items.forEach((g,i)=>renderGuideCard(box,g,c,i));
+const list=add(box,"div","","acc-list");
+items.forEach((g,i)=>renderGuideCard(list,g,c,i));
 }else if(c.type==="tips"){
+const list=add(box,"div","","acc-list");
 items.forEach((x,i)=>{
 makeAcc(
-box,
+list,
 "tips:"+c.id,
 x.id,
 i+1,
@@ -782,7 +798,7 @@ add(guideBody,"p",summary,"description");
 }
 
 if(Array.isArray(g.sections)&&g.sections.length){
-const sectionList=add(guideBody,"div");
+const sectionList=add(guideBody,"div","","acc-list");
 
 g.sections.forEach((sec,i)=>{
 makeAcc(
@@ -882,7 +898,7 @@ route();
 );
 });
 
-const list=add(box,"div");
+const list=add(box,"div","","acc-list");
 list.id="recipeList";
 
 const nr=add(box,"p",t.noResults);
