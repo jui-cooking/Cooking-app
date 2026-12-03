@@ -875,6 +875,7 @@ c[currentLanguage],
 selTime===c.id,
 ()=>{
 selTime=(selTime===c.id)?null:c.id;
+ selType=null; 
 query="";
 route();
 }
@@ -892,6 +893,7 @@ c[currentLanguage],
 selType===c.id,
 ()=>{
 selType=(selType===c.id)?null:c.id;
+  selTime=null;
 query="";
 route();
 }
