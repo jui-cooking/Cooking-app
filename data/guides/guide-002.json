@@ -1,0 +1,63 @@
+
+{
+  "schema_version": "1.0",
+  "id": "guide-002",
+  "title": {
+    "bn": "মাছ ও সামুদ্রিক খাবার প্রস্তুতি",
+    "en": "Fish & Seafood Preparation"
+  },
+  "summary": {
+    "bn": "বিভিন্ন ধরনের মাছ পরিষ্কার ও ধোয়ার নিয়ম, উপযুক্ত সরঞ্জাম নির্বাচন এবং নিরাপদে মাছ প্রস্তুত করার পদ্ধতি।",
+    "en": "Learn how to clean and wash different types of fish, choose suitable tools, and prepare fish safely."
+  },
+  "points": [
+    {
+      "bn": "ছাই ও বঁটি ব্যবহার করে মাছ পরিষ্কার করার পদ্ধতি: বঁটি মাছ পরিষ্কারের একটি প্রচলিত দেশীয় সরঞ্জাম। মাছের ধরন অনুযায়ী বঁটি দিয়ে আঁশ, পাখনা ও অপ্রয়োজনীয় অংশ পরিষ্কার করা যায়। বঁটি যেন স্থিরভাবে বসানো থাকে এবং মাছ সামলানোর সময় হাত ও আঙুল ধার থেকে নিরাপদ দূরত্বে থাকে। মাছের গায়ে অপরিষ্কার ছাই ব্যবহার করা উচিত নয়, কারণ এতে ময়লা বা ক্ষতিকর পদার্থ থাকতে পারে।",
+      "en": "Cleaning Fish Using Ash and a Bonti: A bonti is a traditional South Asian fish-cleaning tool. Depending on the type of fish, it can be used to remove scales, fins, and unwanted parts. Make sure the bonti is securely positioned and keep your hands and fingers at a safe distance from its blade. Avoid applying unclean ash to fish, as it may contain dirt or harmful substances."
+    },
+    {
+      "bn": "ছুরি বা ধারালো চাকু ব্যবহার করে মাছ পরিষ্কার করা: ছুরি বা ধারালো চাকু দিয়ে মাছের আঁশ, পাখনা এবং অপ্রয়োজনীয় অংশ পরিষ্কার করা যায়। কাজের সময় মাছকে স্থিরভাবে ধরে ধীরে ধীরে পরিষ্কার করতে হবে। ছুরির ধার সব সময় হাত ও আঙুলের বিপরীত দিকে রাখতে হবে। ব্যবহারের আগে ও পরে ছুরি ভালোভাবে পরিষ্কার করতে হবে।",
+      "en": "Cleaning Fish with a Knife or Sharp Blade: A knife or sharp blade can be used to remove scales, fins, and unwanted parts of fish. Keep the fish steady and work carefully. Always direct the blade away from your hands and fingers. Clean the knife thoroughly before and after use."
+    },
+    {
+      "bn": "কেঁচি বা কিচেন সিজার ব্যবহার করে মাছ পরিষ্কার করা: কিছু মাছের পাখনা, লেজের অংশ বা ছোট ছোট বাড়তি অংশ পরিষ্কার করতে কিচেন সিজার সুবিধাজনক। এ কাজে খাবার প্রস্তুতির উপযোগী কিচেন সিজার ব্যবহার করতে হবে। ব্যবহারের আগে ও পরে এটি ভালোভাবে ধুয়ে পরিষ্কার করে শুকিয়ে রাখতে হবে।",
+      "en": "Cleaning Fish with Scissors or Kitchen Shears: Kitchen shears can be useful for trimming fins, tail sections, and small unwanted parts of certain fish. Always use food-safe kitchen shears. Wash, clean, and dry them properly before storing."
+    },
+    {
+      "bn": "মাছের ধরন অনুযায়ী উপযুক্ত সরঞ্জাম নির্বাচন: সব মাছের গঠন ও প্রকৃতি একরকম নয়। কিছু মাছের আঁশ শক্ত, কিছু মাছের শরীর পিচ্ছিল, আবার কিছু মাছের গঠন তুলনামূলক নরম। তাই মাছের ধরন অনুযায়ী বঁটি, ছুরি বা কিচেন সিজারের মধ্যে উপযুক্ত সরঞ্জাম বেছে নিতে হবে। যে সরঞ্জাম দিয়ে নিরাপদে ও সহজে মাছ পরিষ্কার করা যায়, সেটিই ব্যবহার করা ভালো।",
+      "en": "Choosing the Right Tool for Each Type of Fish: Fish differ in their structure and texture. Some have tough scales, some are slippery, while others have softer bodies. Choose a suitable tool, such as a bonti, knife, or kitchen shears, according to the type of fish. Use the tool that allows you to clean the fish safely and easily."
+    },
+    {
+      "bn": "পিচ্ছিল মাছ নিরাপদে ধরার কৌশল: মাগুর, শিংসহ কিছু মাছের শরীর বেশ পিচ্ছিল হতে পারে। এসব মাছ ধরার সময় পরিষ্কার ও শুকনো কাপড় বা পেপার টাওয়েল ব্যবহার করলে হাতের নিয়ন্ত্রণ ভালো থাকে। মাছ ধরার সময় অতিরিক্ত চাপ দেওয়া যাবে না এবং হাত যেন ধারালো সরঞ্জামের কাছাকাছি না যায়, সেদিকে খেয়াল রাখতে হবে।",
+      "en": "How to Hold Slippery Fish Safely: Some fish, such as magur and shing, can be very slippery. Using a clean, dry cloth or paper towel can improve your grip and control. Avoid applying excessive pressure, and keep your hands away from sharp tools while handling the fish."
+    },
+    {
+      "bn": "মাছের ফুলকা পরিষ্কার করার নিয়ম: মাছের মাথার দুই পাশে থাকা ফুলকার ঢাকনা বা কানকো সাবধানে খুলে ভেতরের ফুলকা বের করতে হবে। ফুলকার মধ্যে জমে থাকা রক্ত, ময়লা ও অপ্রয়োজনীয় অংশ পরিষ্কার করতে হবে। মাছের ভেতরের অংশ পরিষ্কার করার সময় পিত্তথলি যেন ফেটে না যায়, সেদিকে সতর্ক থাকতে হবে।",
+      "en": "How to Clean Fish Gills: Carefully lift the gill covers on both sides of the fish's head and remove the gills. Clean out any trapped blood, dirt, and unwanted residue. While cleaning the internal parts, take care not to rupture the gallbladder."
+    },
+    {
+      "bn": "লবণ দিয়ে মাছ পরিষ্কার করার নিয়ম: কিছু মাছের গায়ের পিচ্ছিল ভাব বা আঁশটে গন্ধ কমাতে অল্প লবণ ব্যবহার করে আলতোভাবে ঘষে নেওয়া যায়। এরপর পরিষ্কার পানযোগ্য পানি দিয়ে ধুয়ে নিতে হবে। তবে মনে রাখতে হবে, লবণ দিয়ে ঘষলে মাছ জীবাণুমুক্ত হয় না। মাছের গন্ধ দূর করার জন্য শুধু লবণের ওপর নির্ভর করা উচিত নয়।",
+      "en": "Cleaning Fish with Salt: A small amount of salt can be gently rubbed over certain fish to help reduce surface slime or the intensity of a fishy smell. Rinse the fish afterward with clean, potable water. However, salt does not make fish germ-free, so it should never be relied on as a method of sanitizing fish."
+    },
+    {
+      "bn": "ধোকসা ব্যবহার করে মাছ পরিষ্কার করার ঐতিহ্যবাহী পদ্ধতি: ধোকসা একটি পরিচিত দেশীয় মাটির পাত্র, যার ভেতরের পৃষ্ঠ কিছুটা খসখসে হতে পারে। ঐতিহ্যগতভাবে কিছু মাছ পরিষ্কার করতে এতে মাছ আলতোভাবে ঘষে নেওয়া হয়। এ পদ্ধতি ব্যবহার করলে ধোকসাটি আগে ভালোভাবে পরিষ্কার ও নিরাপদ করা জরুরি। অতিরিক্ত জোরে ঘষলে মাছের ত্বক ক্ষতিগ্রস্ত হতে পারে। পাত্রে ফাটল বা ময়লা থাকলে তা ব্যবহার করা উচিত নয়।",
+      "en": "Traditional Fish Cleaning Using a Dhoksa: A dhoksa is a traditional clay vessel that may have a slightly rough inner surface. Traditionally, some types of fish are gently rubbed against it during cleaning. If this method is used, the vessel must be thoroughly cleaned and safe for food preparation. Avoid rubbing too hard, as this may damage the fish's skin. Do not use a cracked or dirty vessel."
+    },
+    {
+      "bn": "আঁশহীন ও পিচ্ছিল মাছ পরিষ্কার করার নিয়ম: মাগুর ও শিংয়ের মতো আঁশহীন মাছের শরীরে পিচ্ছিল আবরণ থাকতে পারে। এসব মাছ পরিষ্কার করার সময় পরিষ্কার পানি ও উপযুক্ত সরঞ্জাম ব্যবহার করতে হবে। প্রয়োজনে পরিষ্কার, খাবার প্রস্তুতির উপযোগী খসখসে পৃষ্ঠে আলতোভাবে ঘষে নেওয়া যায়। অতিরিক্ত ঘষাঘষি করে মাছের ত্বক নষ্ট করা যাবে না।",
+      "en": "Cleaning Scaleless and Slippery Fish: Fish such as magur and shing do not have scales and may have a slippery outer coating. Clean them using potable water and suitable tools. If necessary, a clean, food-safe rough surface may be used to gently remove surface slime. Avoid excessive rubbing that could damage the fish's skin."
+    },
+    {
+      "bn": "মাছ পরিষ্কারের জন্য আলাদা মাজুনি ব্যবহার: কিছু মাছের শরীরের পিচ্ছিল আবরণ পরিষ্কার করতে আলাদা মাজুনি ব্যবহার করা যেতে পারে। তবে বাসনপত্র পরিষ্কারের মাজুনি ব্যবহার না করে মাছের জন্য নির্দিষ্ট, খাবার প্রস্তুতির উপযোগী এবং সহজে পরিষ্কার করা যায় এমন মাজুনি রাখতে হবে। ব্যবহারের পর মাজুনিটি ভালোভাবে ধুয়ে শুকনো স্থানে রাখতে হবে।",
+      "en": "Using a Separate Scrubber for Fish: A separate scrubber may be used to remove surface slime from certain fish. Do not use the same scrubber used for washing dishes. Instead, keep a dedicated, food-safe scrubber that can be cleaned easily. Wash it thoroughly after every use and allow it to dry completely."
+    },
+    {
+      "bn": "নিরাপদ পানিতে মাছ ধোয়ার নিয়ম: মাছ পরিষ্কার করার সময় পরিষ্কার ও পানযোগ্য পানি ব্যবহার করতে হবে। মাছ ধোয়ার সময় অতিরিক্ত পানি ছিটিয়ে আশপাশের বাসন, খাবার বা রান্নার স্থান দূষিত করা যাবে না। ধোয়ার পর মাছের অপ্রয়োজনীয় পানি ঝরিয়ে পরিষ্কার পাত্রে রাখতে হবে।",
+      "en": "Washing Fish with Safe Water: Always use clean, potable water when cleaning fish. Avoid splashing water onto nearby utensils, food, or cooking surfaces, as this may spread contamination. After washing, allow excess water to drain and place the fish in a clean container."
+    },
+    {
+      "bn": "মাছ পরিষ্কারের পর হাত ও সরঞ্জাম পরিষ্কার করা: মাছ পরিষ্কারের পর সাবান দিয়ে হাত ভালোভাবে ধুতে হবে। ব্যবহৃত বঁটি, ছুরি, কিচেন সিজার, কাটিং বোর্ড, পাত্র ও অন্যান্য সরঞ্জাম ডিটারজেন্ট ও নিরাপদ পানি দিয়ে পরিষ্কার করতে হবে। কাঁচা মাছের সংস্পর্শে আসা সরঞ্জাম পরিষ্কার না করে অন্য খাবার প্রস্তুত করা যাবে না।",
+      "en": "Cleaning Hands and Tools After Handling Fish: After cleaning fish, wash your hands thoroughly with soap. Clean the bonti, knife, kitchen shears, cutting board, containers, and other utensils with detergent and safe water. Never use equipment that has been in contact with raw fish for other food preparation without cleaning it first."
+    }
+  ]
+}
