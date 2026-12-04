@@ -1,0 +1,111 @@
+
+{
+  "schema_version": "1.0",
+  "id": "kitchen-002",
+  "title": {
+    "bn": "রান্নার আগে রান্নাঘর প্রস্তুত ও গুছিয়ে নেওয়া",
+    "en": "Preparing and Organizing the Kitchen Before Cooking"
+  },
+  "summary": {
+    "bn": "রান্না শুরু করার আগে কাজের জায়গা, সরঞ্জাম, উপকরণ, পানি ও বর্জ্য ব্যবস্থাপনা প্রস্তুত করে রান্নাঘরকে পরিষ্কার, নিরাপদ ও গোছানো রাখার নিয়ম।",
+    "en": "Learn how to prepare the workspace, utensils, ingredients, water, and waste disposal arrangements to keep the kitchen clean, safe, and organized before cooking."
+  },
+  "sections": [
+    {
+      "title": {
+        "bn": "কাজের জায়গা ও সরঞ্জাম প্রস্তুত করা",
+        "en": "Preparing the Workspace and Utensils"
+      },
+      "points": [
+        {
+          "title": {
+            "bn": "কাজের জায়গা পরিষ্কার ও খালি করা",
+            "en": "Clear and Free Up the Workspace"
+          },
+          "text": {
+            "bn": "রান্না শুরু করার আগে কাউন্টারটপ বা কাজের জায়গা থেকে অপ্রয়োজনীয় জিনিস, পুরোনো কাগজ ও খালি পাত্র সরিয়ে নিন। খাবার প্রস্তুতের উপযোগী পরিষ্কার জায়গা তৈরি করুন। এতে কাটাছেঁড়া ও উপকরণ গুছিয়ে রাখার জন্য পর্যাপ্ত জায়গা পাওয়া যায়।",
+            "en": "Before starting to cook, remove unnecessary items, old papers, and empty containers from the countertop or preparation area. Make sure the surface is clean and suitable for food preparation. This provides enough space for chopping and arranging ingredients."
+          }
+        },
+        {
+          "title": {
+            "bn": "চুলা ও আশপাশ পরীক্ষা করা",
+            "en": "Check the Stove and Surrounding Area"
+          },
+          "text": {
+            "bn": "চুলার বার্নার বা কয়েল ঠিকভাবে কাজ করছে কি না এবং আশপাশে কোনো দাহ্য বা অপ্রয়োজনীয় জিনিস আছে কি না, দেখে নিন। কাপড়, কাগজ ও প্লাস্টিকের মতো দাহ্য জিনিস চুলা থেকে দূরে রাখুন। প্রয়োজনে রান্নার আগে চুলার উপরিভাগ পরিষ্কার করে নিন।",
+            "en": "Make sure the stove burners or heating elements are in proper working condition and that no flammable or unnecessary items are nearby. Keep flammable materials such as cloth, paper, and plastic away from the stove. Clean the stove surface beforehand if needed."
+          }
+        },
+        {
+          "title": {
+            "bn": "প্রয়োজনীয় পাত্র ও সরঞ্জাম হাতের নাগালে রাখা",
+            "en": "Keep Needed Cookware and Tools Within Reach"
+          },
+          "text": {
+            "bn": "রান্নার পরিকল্পনা অনুযায়ী হাঁড়ি, কড়াই, খুন্তি, চামচ, ছুরি বা বঁটি এবং চপিং বোর্ড আগেই বের করে রাখুন। ব্যবহারের আগে এগুলো পরিষ্কার কি না নিশ্চিত করুন। এতে রান্নার মাঝখানে প্রয়োজনীয় সরঞ্জাম খুঁজতে হয় না।",
+            "en": "Bring out the pots, pans, spatulas, spoons, knives or bonti, and cutting boards needed for your cooking plan. Make sure they are clean before use. This prevents you from searching for utensils in the middle of cooking."
+          }
+        },
+        {
+          "title": {
+            "bn": "পরিষ্কার কাপড় বা টিস্যু হাতের কাছে রাখা",
+            "en": "Keep Clean Cloths or Tissues Handy"
+          },
+          "text": {
+            "bn": "হাত মোছা বা ছোটখাটো ছিটা পরিষ্কারের জন্য পরিষ্কার কিচেন টাওয়েল, কাপড় বা টিস্যু কাছে রাখুন। হাত মোছার কাপড় এবং কাউন্টার বা অন্যান্য জায়গা পরিষ্কারের কাপড় আলাদা রাখুন। কাপড় যেন চুলার আগুন বা গরম পাত্রের সংস্পর্শে না আসে।",
+            "en": "Keep a clean kitchen towel, cloth, or tissue nearby for drying your hands or wiping minor spills. Use separate cloths for drying hands and cleaning countertops or other surfaces. Keep all cloths away from open flames and hot cookware."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "bn": "উপকরণ গুছিয়ে নেওয়া ও পানি/বর্জ্যের ব্যবস্থা রাখা",
+        "en": "Organizing Ingredients and Setting Up Water and Waste Disposal"
+      },
+      "points": [
+        {
+          "title": {
+            "bn": "উপকরণ আগে থেকেই গুছিয়ে রাখা",
+            "en": "Arrange Ingredients in Advance"
+          },
+          "text": {
+            "bn": "রান্নায় প্রয়োজনীয় মসলা, তেল, লবণ, ডাল, চাল ও অন্যান্য উপকরণ কাজের জায়গার কাছে নিয়ে আসুন। কোন উপকরণ আগে লাগবে আর কোনটি পরে, তা বিবেচনা করে সাজিয়ে রাখুন। এতে রান্নার কাজ সহজ ও গোছানো হয়।",
+            "en": "Bring the spices, oil, salt, lentils, rice, and other ingredients needed for cooking close to your preparation area. Arrange them according to the order in which you will use them. This makes cooking easier and more organized."
+          }
+        },
+        {
+          "title": {
+            "bn": "পানি ও ধোয়ার প্রস্তুতি রাখা",
+            "en": "Prepare Water and Rinsing Space"
+          },
+          "text": {
+            "bn": "রান্নার আগে পর্যাপ্ত পরিষ্কার ও পানযোগ্য পানি হাতের কাছে রাখুন। সিঙ্ক বা পানি রাখার পাত্রের চারপাশ পরিষ্কার রাখুন। প্রয়োজনে আগে ধুয়ে রাখতে হবে এমন উপকরণ ধুয়ে পানি ঝরিয়ে রাখুন। বৈদ্যুতিক সরঞ্জামের আশপাশে পানি ছড়িয়ে পড়তে দেবেন না।",
+            "en": "Keep enough clean, potable water ready before you begin. Keep the area around the sink or water container clean. Wash and drain ingredients that need to be prepared in advance. Avoid splashing water near electrical appliances."
+          }
+        },
+        {
+          "title": {
+            "bn": "খোসা ও উচ্ছিষ্ট ফেলার পাত্র রাখা",
+            "en": "Set Up a Scrap or Waste Container"
+          },
+          "text": {
+            "bn": "কাটাছেঁড়ার সময় খোসা, আঁশ ও অন্যান্য অপ্রয়োজনীয় অংশ ফেলার জন্য একটি আলাদা পাত্র বা ডাস্টবিন ব্যাগ কাজের কাছাকাছি রাখুন। এতে কাউন্টার ও মেঝেতে ময়লা ছড়িয়ে পড়া কমে।",
+            "en": "Keep a separate bowl or waste container nearby for peels, trimmings, and other scraps while preparing ingredients. This helps prevent waste from spreading across the countertop or floor."
+          }
+        },
+        {
+          "title": {
+            "bn": "নিজের প্রস্তুতি ও নিরাপত্তা নিশ্চিত করা",
+            "en": "Get Yourself Ready Safely"
+          },
+          "text": {
+            "bn": "রান্না শুরু করার আগে সাবান দিয়ে হাত ভালোভাবে ধুয়ে নিন। ঢিলেঢালা হাতা বা ঝুলে থাকা কাপড় গুছিয়ে নিন, যাতে কাজ করার সময় সেগুলো চুলার আগুন বা গরম পাত্রের সংস্পর্শে না আসে।",
+            "en": "Wash your hands thoroughly with soap before cooking. Secure loose sleeves or hanging fabric so they do not come into contact with open flames or hot cookware while you work."
+          }
+        }
+      ]
+    }
+  ]
+}
