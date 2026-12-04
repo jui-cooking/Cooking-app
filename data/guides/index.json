@@ -1,3 +1,6 @@
 {
-  "files": ["guide-001.json"]
+  "files": [
+    "guide-001.json",
+    "guide-002.json"
+  ]
 }
