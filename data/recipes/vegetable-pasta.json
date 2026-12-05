@@ -13,8 +13,8 @@
   "type_filters": [],
   "cuisine_id": "fusion",
   "description": {
-    "bn": "বাটার ও বেল পেপারসহ বিভিন্ন সবজি দিয়ে তৈরি অত্যন্ত সুস্বাদু ও ঝরঝরে ভেজিটেবল পাস্তা।",
-    "en": null
+    "bn": "বাটার ও বেল পেপারসহ বিভিন্ন সবজি দিয়ে তৈরি অত্যন্ত সুস্বাদু ও ঝরঝরে ভেজিটেবল পাস্তা।",
+    "en": "A delicious, fluffy vegetable pasta made with butter and a mix of vegetables, including bell peppers."
   },
   "servings": {
     "base_servings": null,
@@ -27,12 +27,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "পাস্তা",
-        "en": null
+        "en": "Pasta"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "যেকোনো ব্র্যান্ডের পাস্তা",
-        "en": null
+        "en": "Pasta of any brand"
       },
       "quantity_type": "exact",
       "value": 2,
@@ -41,7 +41,7 @@
       "unit_id": "cup",
       "quantity_note": {
         "bn": "(শুকনো অবস্থায়)",
-        "en": null
+        "en": "(dry)"
       },
       "group_id": null,
       "scaling_rule": "none"
@@ -51,12 +51,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "লাল, হলুদ ও সবুজ ক্যাপসিকাম (বেল পেপারস)",
-        "en": null
+        "en": "Red, yellow and green capsicum (bell peppers)"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "পছন্দমত আকারে কাটা",
-        "en": null
+        "en": "Cut into any size you like"
       },
       "quantity_type": "exact",
       "value": 1,
@@ -72,12 +72,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "পেঁয়াজ",
-        "en": null
+        "en": "Onion"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "চারফালা আকারে কেটে পাপড়ি আলাদা করে নিতে হবে।",
-        "en": null
+        "en": "Cut into quarters and separate the layers into petals."
       },
       "quantity_type": "exact",
       "value": 3,
@@ -93,12 +93,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "গাজর",
-        "en": null
+        "en": "Carrot"
       },
       "preparation_id": null,
       "preparation": {
-        "bn": "পছন্দমতো আকারে কাটা(সকল সবজির সাথে মিলে রেখে ঐ সাইজের কাটা)",
-        "en": null
+        "bn": "গাজর চিকন লম্বা করে কেটে নেওয়া",
+        "en": "Cut the carrot into thin, long strips"
       },
       "quantity_type": "exact",
       "value": 0.5,
@@ -114,12 +114,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "রসুন",
-        "en": null
+        "en": "Garlic"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "একদম মিহি বা বারিক করে কুচি করা",
-        "en": null
+        "en": "Very finely minced"
       },
       "quantity_type": "text",
       "value": null,
@@ -128,7 +128,7 @@
       "unit_id": null,
       "quantity_note": {
         "bn": "বড় হলে ২ কোয়া, দেশি হলে ৫-৬ কোয়া",
-        "en": null
+        "en": "2 cloves if large, 5-6 cloves if local (desi)"
       },
       "group_id": null,
       "scaling_rule": "none"
@@ -138,12 +138,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "কাঁচামরিচ",
-        "en": null
+        "en": "Green chili"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "কুচি",
-        "en": null
+        "en": "Chopped"
       },
       "quantity_type": "exact",
       "value": 2,
@@ -159,12 +159,12 @@
       "ingredient_id": null,
       "name": {
         "bn": "বাটার",
-        "en": null
+        "en": "Butter"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "তেলের পরিবর্তে বাটার ব্যবহার উপযোগী",
-        "en": null
+        "en": "Butter works well in place of oil"
       },
       "quantity_type": "exact",
       "value": 2,
@@ -180,7 +180,7 @@
       "ingredient_id": null,
       "name": {
         "bn": "গোলমরিচের গুঁড়ো",
-        "en": null
+        "en": "Black pepper powder"
       },
       "preparation_id": null,
       "preparation": null,
@@ -198,7 +198,7 @@
       "ingredient_id": null,
       "name": {
         "bn": "চিনি",
-        "en": null
+        "en": "Sugar"
       },
       "preparation_id": null,
       "preparation": null,
@@ -212,16 +212,34 @@
       "scaling_rule": "none"
     },
     {
+      "id": "lemon-juice",
+      "ingredient_id": null,
+      "name": {
+        "bn": "লেবুর রস",
+        "en": "Lemon juice"
+      },
+      "preparation_id": null,
+      "preparation": null,
+      "quantity_type": "exact",
+      "value": 1,
+      "min": null,
+      "max": null,
+      "unit_id": "tsp",
+      "quantity_note": null,
+      "group_id": null,
+      "scaling_rule": "none"
+    },
+    {
       "id": "packet-spice",
       "ingredient_id": null,
       "name": {
         "bn": "টেস্টি সল্ট",
-        "en": null
+        "en": "Tasty salt"
       },
       "preparation_id": null,
       "preparation": {
         "bn": "পাস্তার প্যাকেটের ভেতরে থাকা মসলা",
-        "en": null
+        "en": "The seasoning mix that comes inside the pasta packet"
       },
       "quantity_type": "text",
       "value": null,
@@ -230,7 +248,7 @@
       "unit_id": null,
       "quantity_note": {
         "bn": "প্যাকেটের মসলা",
-        "en": null
+        "en": "Seasoning from the packet"
       },
       "group_id": null,
       "scaling_rule": "none"
@@ -240,7 +258,7 @@
       "ingredient_id": null,
       "name": {
         "bn": "লবণ",
-        "en": null
+        "en": "Salt"
       },
       "preparation_id": null,
       "preparation": null,
@@ -251,7 +269,7 @@
       "unit_id": null,
       "quantity_note": {
         "bn": "স্বাদমতো",
-        "en": null
+        "en": "To taste"
       },
       "group_id": null,
       "scaling_rule": "none"
@@ -260,15 +278,15 @@
   "equipment": {
     "cookware": {
       "bn": "প্যান",
-      "en": null
+      "en": "Pan"
     },
     "tools": {
       "bn": "যেকোন হাতল",
-      "en": null
+      "en": "Any spatula or stirring spoon"
     },
     "special_tools": {
       "bn": "স্ট্রেইনার",
-      "en": null
+      "en": "Strainer"
     }
   },
   "steps": [
@@ -276,11 +294,11 @@
       "step_number": 1,
       "title": {
         "bn": "পাস্তা সেদ্ধ করা ও সংরক্ষণ টিপস",
-        "en": null
+        "en": "Boiling the pasta and storage tip"
       },
       "instruction": {
         "bn": "প্রথমে একটি পাত্রে পর্যাপ্ত পরিমাণে পানি নিয়ে তাতে সামান্য লবণ দিন। পানি ফুটে উঠলে পাস্তাগুলো ঢেলে দিয়ে প্রায় ৯০% পর্যন্ত সেদ্ধ করে নিন। পাস্তা সেদ্ধ হয়ে গেলে নামিয়ে পানি ঝরিয়ে নিন এবং সাধারণ তাপমাত্রার পানি বা ফ্রিজের ঠান্ডা পানি দিয়ে ভালোভাবে ধুয়ে পরিষ্কার করে আলাদা রেখে দিন।",
-        "en": null
+        "en": "First, take enough water in a pot and add a little salt. Once the water comes to a boil, add the pasta and cook it until it is about 90% done. When the pasta is cooked, take it off the heat and drain the water. Rinse it well with room-temperature water or cold water from the fridge, then set it aside."
       },
       "duration": null,
       "heat_note": null,
@@ -294,7 +312,7 @@
           "ingredient_id": "salt",
           "portion_note": {
             "bn": "সেদ্ধ করার পানিতে সামান্য",
-            "en": null
+            "en": "A little, in the boiling water"
           }
         }
       ]
@@ -303,11 +321,11 @@
       "step_number": 2,
       "title": {
         "bn": "সবজি সটে করা",
-        "en": null
+        "en": "Sautéing the vegetables"
       },
       "instruction": {
         "bn": "এবার একটি প্যানে বাটার দিয়ে গরম করে নিন। বাটার গলে গরম হয়ে গেলে এর মধ্যে মিহি কুচি করে রাখা রসুন দিয়ে হালকা সটে করুন। এরপর কেটে রাখা সবজিগুলো (ক্যাপসিকাম, গাজর, পেঁয়াজ) ও কাঁচামরিচ দিয়ে দিন। সাথে স্বাদমতো সামান্য লবণ, প্যাকেটের অর্ধেকটা টেস্টি সল্ট এবং এক চিমটি গোলমরিচের গুঁড়ো ছিটিয়ে ভালোভাবে সটে করুন।",
-        "en": null
+        "en": "Now heat the butter in a pan. Once the butter has melted and is hot, add the finely minced garlic and sauté it lightly. Then add the cut vegetables (capsicum, carrot, onion) and the green chili. Sprinkle in a little salt to taste, half of the tasty salt from the packet, and a pinch of black pepper powder, and sauté everything well."
       },
       "duration": null,
       "heat_note": null,
@@ -341,14 +359,14 @@
           "ingredient_id": "salt",
           "portion_note": {
             "bn": "স্বাদমতো",
-            "en": null
+            "en": "To taste"
           }
         },
         {
           "ingredient_id": "packet-spice",
           "portion_note": {
             "bn": "অর্ধেক",
-            "en": null
+            "en": "Half"
           }
         },
         {
@@ -361,11 +379,11 @@
       "step_number": 3,
       "title": {
         "bn": "পাস্তা মেশানো ও ফিনিশিং",
-        "en": null
+        "en": "Mixing in the pasta and finishing"
       },
       "instruction": {
-        "bn": "সবজিগুলো হালকা নরম ও ক্রাঞ্চি হয়ে এলে আগে থেকে সেদ্ধ করে রাখা পাস্তাগুলো প্যানে ঢেলে দিন। ওপর থেকে প্যাকেটের বাকি টেস্টি সল্ট, হাফ চা চামচ চিনি এবং প্রয়োজন হলে সামান্য লবণ ছিটিয়ে দিন। সবকিছু একসাথে ভালোভাবে নেড়েচেড়ে আরও ২ থেকে ৩ মিনিট রান্না করুন।",
-        "en": null
+        "bn": "সবজিগুলো হালকা নরম ও ক্রাঞ্চি হয়ে এলে আগে থেকে সেদ্ধ করে রাখা পাস্তাগুলো প্যানে ঢেলে দিন। ওপর থেকে প্যাকেটের বাকি টেস্টি সল্ট, হাফ চা চামচ চিনি, ১ চা চামচ লেবুর রস এবং প্রয়োজন হলে সামান্য লবণ দিয়ে দিন। সবকিছু একসাথে ভালোভাবে নেড়েচেড়ে আরও ২ থেকে ৩ মিনিট রান্না করুন।",
+        "en": "When the vegetables become slightly soft yet still crunchy, add the pre-boiled pasta to the pan. Sprinkle the rest of the tasty salt from the packet, half a teaspoon of sugar, 1 teaspoon of lemon juice, and a little extra salt if needed. Toss everything together well and cook for another 2 to 3 minutes."
       },
       "duration": {
         "min": 2,
@@ -383,7 +401,7 @@
           "ingredient_id": "packet-spice",
           "portion_note": {
             "bn": "বাকি অর্ধেক",
-            "en": null
+            "en": "The remaining half"
           }
         },
         {
@@ -391,10 +409,14 @@
           "portion_note": null
         },
         {
+          "ingredient_id": "lemon-juice",
+          "portion_note": null
+        },
+        {
           "ingredient_id": "salt",
           "portion_note": {
             "bn": "প্রয়োজন হলে",
-            "en": null
+            "en": "If needed"
           }
         }
       ]
@@ -403,11 +425,11 @@
       "step_number": 4,
       "title": {
         "bn": "পরিবেশন",
-        "en": null
+        "en": "Serving"
       },
       "instruction": {
         "bn": "চুলা থেকে নামিয়ে গরম গরম পরিবেশন করুন।",
-        "en": null
+        "en": "Take it off the stove and serve hot."
       },
       "duration": null,
       "heat_note": null,
@@ -422,13 +444,13 @@
     "unit": null,
     "notes": {
       "bn": "পাস্তার ধরন অনুযায়ী। চুলার ধরন: যেকোন। হিটের মাত্রা: Medium / প্রয়োজন অনুযায়ী।",
-      "en": null
+      "en": "Depends on the type of pasta. Stove type: any. Heat level: Medium / as needed."
     }
   },
   "serving": {
     "instructions": {
       "bn": "গরম গরম পরিবেশন করুন।",
-      "en": null
+      "en": "Serve hot."
     },
     "temperature": "hot",
     "pairing": []
@@ -436,17 +458,17 @@
   "tips": [
     {
       "bn": "পাস্তা কখনোই শুধু পানি ঝরিয়ে (স্ট্রেইন করে) রেখে দেবেন না, এতে পাস্তা জমাট বেঁধে যায়। নামানোর সাথে সাথেই ঠান্ডা পানি দিয়ে ধুয়ে পরিষ্কার করে নিতে হবে।",
-      "en": null
+      "en": "Never just drain (strain) the pasta and leave it, because it will clump together. Rinse it with cold water right after taking it off the heat."
     },
     {
       "bn": "সবজিগুলো একেবারে নরম করে গলিয়ে ফেলবেন না; হালকা একটু ক্রাঞ্চি ভাব থাকতে হবে।",
-      "en": null
+      "en": "Don't cook the vegetables until they turn mushy; they should keep a slight crunch."
     }
   ],
   "notes": [
     {
       "bn": "এটা একদম সহজ। এতে কোন সস বা কেচাপ ব্যবহার হয় নি।",
-      "en": null
+      "en": "This is very easy. No sauce or ketchup is used in it."
     }
   ],
   "allergen_info": null,
@@ -461,6 +483,6 @@
     "review_status": "not_reviewed",
     "testing_status": "not_stated",
     "publication_status": "draft",
-    "en_translation_status": "not_translated"
+    "en_translation_status": "translated"
   }
 }
