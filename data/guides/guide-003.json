@@ -1,0 +1,93 @@
+
+{
+  "schema_version": "1.0",
+  "id": "guide-003",
+  "title": {
+    "bn": "মাংস ও পোলট্রি প্রস্তুতি",
+    "en": "Meat & Poultry Preparation"
+  },
+  "summary": {
+    "bn": "মুরগি পরিষ্কারের আগে কাজের জায়গা ও সরঞ্জাম প্রস্তুত করা, পালক ও চামড়া পরিষ্কার করা, ভেতরের অঙ্গপ্রত্যঙ্গ বের করা, মুরগি কাটা ও ধোয়া এবং কাজ শেষে হাত ও সরঞ্জাম পরিষ্কার করার নিয়ম।",
+    "en": "Learn how to prepare the workspace and equipment, remove feathers and skin, remove internal organs, cut and wash chicken, and clean your hands and equipment after the task."
+  },
+  "sections": [
+    {
+      "title": {
+        "bn": "মুরগি পরিষ্কার করার প্রস্তুতি ও নিয়ম",
+        "en": "Preparing and Cleaning Chicken"
+      },
+      "points": [
+        {
+          "title": {
+            "bn": "কাজের জায়গা ও প্রয়োজনীয় সরঞ্জাম প্রস্তুত করা",
+            "en": "Preparing the Workspace and Necessary Supplies"
+          },
+          "text": {
+            "bn": "দেশি, সোনালি বা ব্রয়লার—যেকোনো ধরনের মুরগি পরিষ্কার করার আগে পর্যাপ্ত জায়গা আছে এমন একটি সুবিধাজনক স্থান নির্বাচন করুন। সেখানে প্রয়োজনীয় সরঞ্জাম আগে থেকেই গুছিয়ে রাখুন। মুরগি রাখার জন্য পরিষ্কার ও উপযুক্ত বড় ট্রে বা পাত্র ব্যবহার করুন। বড় ট্রে বা পাত্র না থাকলে কাজের জায়গায় মোটা ও বড় একটি পলিথিন বিছিয়ে নেওয়া যেতে পারে। এই পলিথিনটি মূলত পালক, চামড়া ও অন্যান্য নোংরা অংশ পরিষ্কারের কাজের জন্য ব্যবহার করবেন; এটি খাবার রাখা বা খাবার প্রস্তুতের সরাসরি পৃষ্ঠ হিসেবে ব্যবহার করবেন না। এমন কোনো পৃষ্ঠ ব্যবহার করবেন না, যা অপরিষ্কার, ভেজা বা সহজে জীবাণু শোষণ করতে পারে।",
+            "en": "Before cleaning any type of chicken—whether deshi, sonali, or broiler—choose a convenient workspace with enough room to work comfortably. Arrange all the necessary supplies beforehand. Use a large, clean, suitable tray or container to hold the chicken. If a large tray or container is unavailable, you can spread a thick, large polythene sheet over the workspace. Use this polythene sheet mainly for messy tasks such as removing feathers, skin, and other unwanted parts. Do not use it as a direct surface for placing food or preparing food. Avoid using any surface that is dirty, damp, or likely to absorb contaminants."
+          }
+        },
+        {
+          "title": {
+            "bn": "আলাদা সরঞ্জাম ব্যবহার করা",
+            "en": "Using Separate Equipment"
+          },
+          "text": {
+            "bn": "মুরগি পরিষ্কারের জন্য পরিষ্কার কাটিং বোর্ড, বঁটি, ছুরি ও পাত্র ব্যবহার করুন। কাঁচা মুরগির জন্য আলাদা কাটিং বোর্ড ও পাত্র রাখা ভালো। কাঁচা মুরগির সংস্পর্শে আসা সরঞ্জাম যথাযথভাবে পরিষ্কার না করে কাঁচা সবজি বা সরাসরি খাওয়ার উপযোগী খাবারের কাজে ব্যবহার করবেন না। এতে এক খাবার থেকে অন্য খাবারে জীবাণু ছড়ানোর ঝুঁকি কমে।",
+            "en": "Use a clean cutting board, bonti (traditional curved cutting blade), knife, and containers for cleaning chicken. It is best to keep separate cutting boards and containers for raw chicken. Do not use equipment that has come into contact with raw chicken for raw vegetables or ready-to-eat foods without properly cleaning it first. This helps reduce the risk of cross-contamination."
+          }
+        },
+        {
+          "title": {
+            "bn": "পালক ও চামড়া পরিষ্কার করা",
+            "en": "Removing Feathers and Skin"
+          },
+          "text": {
+            "bn": "মুরগির চামড়া রাখতে চাইলে প্রথমে ভালোভাবে পালক পরিষ্কার করুন। আর চামড়া রাখতে না চাইলে পরিষ্কার বঁটি বা ছুরি দিয়ে সাবধানে চামড়া আলাদা করে নিন। এ সময় খেয়াল রাখুন, যেন অপ্রয়োজনীয়ভাবে মাংস কেটে না যায়।",
+            "en": "If you want to keep the chicken skin, remove the feathers thoroughly first. If you do not want to keep the skin, carefully separate it using a clean bonti or knife. Be careful not to cut away unnecessary meat while removing the skin."
+          }
+        },
+        {
+          "title": {
+            "bn": "ভেতরের অঙ্গপ্রত্যঙ্গ পরিষ্কার করা",
+            "en": "Removing the Internal Organs"
+          },
+          "text": {
+            "bn": "পালক বা চামড়া পরিষ্কারের পর মুরগির পেটের নিচের দিকে সাবধানে একটি ছোট কাট দিন। এরপর ধীরে ধীরে ভেতরের নাড়িভুঁড়ি ও অন্যান্য অঙ্গপ্রত্যঙ্গ বের করে আনুন। এ সময় অন্ত্র বা পিত্তথলি যেন কেটে না যায়, সেদিকে বিশেষ খেয়াল রাখুন। গিলা ও কলিজা খেতে চাইলে সেগুলো আলাদা একটি পরিষ্কার পাত্রে রাখুন। আর খেতে না চাইলে নির্দিষ্ট বর্জ্য পাত্রে ফেলে দিন।",
+            "en": "After removing the feathers or skin, carefully make a small cut along the lower belly of the chicken. Slowly remove the intestines and other internal organs. Take special care not to cut the intestines or gallbladder. If you want to eat the gizzard and liver, place them in a separate clean container. If you do not want to eat them, discard them in the designated waste container."
+          }
+        },
+        {
+          "title": {
+            "bn": "মুরগি কাটা ও ধোয়া",
+            "en": "Cutting and Washing the Chicken"
+          },
+          "text": {
+            "bn": "ভেতরের অঙ্গপ্রত্যঙ্গ বের করার পর মুরগিটি প্রয়োজন অনুযায়ী পরিষ্কার ছুরি বা বঁটি দিয়ে কেটে নিন। এরপর পরিষ্কার পানিতে মুরগির টুকরাগুলো ভালোভাবে ধুয়ে নিন। গিলা ও কলিজা খেতে চাইলে সেগুলোও আলাদাভাবে পরিষ্কার পানিতে ধুয়ে নিন। ধোয়ার সময় খেয়াল রাখুন, যেন সিঙ্ক, কাউন্টারটপ বা আশপাশের জায়গায় অতিরিক্ত পানি ছিটে না যায়।",
+            "en": "After removing the internal organs, cut the chicken into the required pieces using a clean knife or bonti. Then wash the chicken pieces thoroughly with clean water. If you want to eat the gizzard and liver, wash them separately with clean water as well. While washing, take care to prevent excessive water from splashing onto the sink, countertop, or nearby surfaces."
+          }
+        },
+        {
+          "title": {
+            "bn": "বর্জ্য পরিষ্কার ও অপসারণ করা",
+            "en": "Cleaning and Disposing of Waste"
+          },
+          "text": {
+            "bn": "পালক, চামড়া, অতিরিক্ত চর্বি, নাড়িভুঁড়ি এবং অন্যান্য অপ্রয়োজনীয় অংশ ফেলার জন্য আলাদা বর্জ্য পাত্র বা পলিথিন ব্যাগ ব্যবহার করুন। কাজ শেষ হলে বর্জ্যগুলো নিরাপদে নির্দিষ্ট স্থানে ফেলে দিন। বর্জ্য রাখার পাত্রটি ভালোভাবে পরিষ্কার করুন, যাতে সেখানে ময়লা জমে না থাকে এবং দুর্গন্ধ সৃষ্টি না হয়।",
+            "en": "Use a separate waste container or polythene bag for feathers, skin, excess fat, intestines, and other unwanted parts. After finishing the work, dispose of the waste safely in the designated place. Clean the waste container thoroughly to prevent dirt from accumulating and unpleasant odors from developing."
+          }
+        },
+        {
+          "title": {
+            "bn": "হাত ও ব্যবহৃত সরঞ্জাম পরিষ্কার করা",
+            "en": "Cleaning Hands and Used Equipment"
+          },
+          "text": {
+            "bn": "মুরগি পরিষ্কারের কাজ শেষ হলে সাবান ও পরিষ্কার পানি দিয়ে ভালোভাবে হাত ধুয়ে নিন। এরপর ব্যবহৃত বঁটি, ছুরি, কাটিং বোর্ড, ট্রে ও অন্যান্য পাত্র ডিশওয়াশিং লিকুইড দিয়ে ভালোভাবে ধুয়ে পরিষ্কার করুন। পরিষ্কার করার পর সরঞ্জামগুলো ভালোভাবে শুকিয়ে রাখুন। যথাযথভাবে পরিষ্কার না করে একই সরঞ্জাম অন্য খাবার প্রস্তুতের কাজে ব্যবহার করবেন না।",
+            "en": "After cleaning the chicken, wash your hands thoroughly with soap and clean water. Then wash the bonti, knife, cutting board, tray, and other used containers thoroughly with dishwashing liquid. After cleaning, allow the equipment to dry properly. Do not use the same equipment for preparing other foods without cleaning it properly first."
+          }
+        }
+      ]
+    }
+  ]
+}
