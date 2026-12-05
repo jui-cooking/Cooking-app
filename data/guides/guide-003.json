@@ -1,4 +1,3 @@
-
 {
   "schema_version": "1.0",
   "id": "guide-003",
@@ -6,10 +5,7 @@
     "bn": "মাংস ও পোলট্রি প্রস্তুতি",
     "en": "Meat & Poultry Preparation"
   },
-  "summary": {
-    "bn": "মুরগি পরিষ্কারের আগে কাজের জায়গা ও সরঞ্জাম প্রস্তুত করা, পালক ও চামড়া পরিষ্কার করা, ভেতরের অঙ্গপ্রত্যঙ্গ বের করা, মুরগি কাটা ও ধোয়া এবং কাজ শেষে হাত ও সরঞ্জাম পরিষ্কার করার নিয়ম।",
-    "en": "Learn how to prepare the workspace and equipment, remove feathers and skin, remove internal organs, cut and wash chicken, and clean your hands and equipment after the task."
-  },
+  "summary": null,
   "sections": [
     {
       "title": {
