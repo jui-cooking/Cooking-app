@@ -3,78 +3,153 @@
   "id": "kitchen-001",
   "title": {
     "bn": "রান্নার পর দ্রুত পরিষ্কার ও রান্নাঘর গুছিয়ে রাখার নিয়ম",
-    "en": null
+    "en": "How to Clean Up Quickly After Cooking and Keep Your Kitchen Organized"
   },
   "summary": {
     "bn": "রান্নার সময় এবং রান্নার শেষে অল্প সময়ে কীভাবে রান্নাঘর পরিষ্কার ও গোছানো রাখা যায়, তার একটি সহজ ও বাস্তবসম্মত পদ্ধতি। এতে কাজের চাপ কমে এবং পরের রান্নার জন্য রান্নাঘর প্রস্তুত থাকে।",
-    "en": null
+    "en": "A simple and practical way to keep your kitchen clean and organized, both while you cook and in a short time after you finish. It lightens your workload and leaves the kitchen ready for the next meal."
   },
   "sections": [
     {
-      "title": { "bn": "রান্নার মাঝখানে ছোট ছোট পরিষ্কারের অভ্যাস", "en": null },
+      "title": {
+        "bn": "রান্নার মাঝখানে ছোট ছোট পরিষ্কারের অভ্যাস",
+        "en": "Small cleaning habits while you cook"
+      },
       "points": [
         {
-          "title": { "bn": "খোসা ও উচ্ছিষ্ট সাথে সাথে আলাদা রাখা", "en": null },
-          "text": { "bn": "সবজি বা মাছ-মাংস কাটার সময় খোসা, আঁশ বা উচ্ছিষ্ট একটি আলাদা পাত্র বা ডাস্টবিন ব্যাগে রাখুন, যাতে ফ্লোর বা কাউন্টার ভিজে বা নোংরা না হয়।", "en": null }
+          "title": {
+            "bn": "খোসা ও উচ্ছিষ্ট সাথে সাথে আলাদা রাখা",
+            "en": "Set aside peels and scraps right away"
+          },
+          "text": {
+            "bn": "সবজি বা মাছ-মাংস কাটার সময় খোসা, আঁশ বা উচ্ছিষ্ট একটি আলাদা পাত্র বা ডাস্টবিন ব্যাগে রাখুন, যাতে ফ্লোর বা কাউন্টার ভিজে বা নোংরা না হয়।",
+            "en": "While cutting vegetables, fish or meat, put the peels, scales or scraps into a separate bowl or a dustbin bag, so the floor and counter don't get wet or dirty."
+          }
         },
         {
-          "title": { "bn": "অপ্রয়োজনীয় জিনিস সরিয়ে রাখা", "en": null },
-          "text": { "bn": "যে উপকরণ বা মসলার কৌটা ব্যবহার হয়ে গেছে, সেটি সাথে সাথে নির্দিষ্ট জায়গায় রাখুন। এতে রান্নার শেষে গোছানোর কাজ অনেক কমে যায়।", "en": null }
+          "title": {
+            "bn": "অপ্রয়োজনীয় জিনিস সরিয়ে রাখা",
+            "en": "Put away what you no longer need"
+          },
+          "text": {
+            "bn": "যে উপকরণ বা মসলার কৌটা ব্যবহার হয়ে গেছে, সেটি সাথে সাথে নির্দিষ্ট জায়গায় রাখুন। এতে রান্নার শেষে গোছানোর কাজ অনেক কমে যায়।",
+            "en": "Once you have used an ingredient or a spice jar, return it to its place straight away. This greatly reduces the tidying up left at the end of cooking."
+          }
         },
         {
-          "title": { "bn": "পানি বা তেলের ছিটা মুছে নেওয়া", "en": null },
-          "text": { "bn": "চুলার পাশে বা কাউন্টারটপে তেল বা পানি পড়লে শুকিয়ে শক্ত হওয়ার আগেই ভেজা কাপড় বা স্পঞ্জের সাথে সামান্য ডিশ ওয়াশ লাগিয়ে নিয়ে মুছে নিন। ব্যবহৃত কাপড়টা অন্য কাজে ব্যবহার করবেন না। বরং এই কাজের জন্য নির্দিষ্ট রাখবেন।", "en": null }
+          "title": {
+            "bn": "পানি বা তেলের ছিটা মুছে নেওয়া",
+            "en": "Wipe up water and oil splashes"
+          },
+          "text": {
+            "bn": "চুলার পাশে বা কাউন্টারটপে তেল বা পানি পড়লে শুকিয়ে শক্ত হওয়ার আগেই ভেজা কাপড় বা স্পঞ্জের সাথে সামান্য ডিশ ওয়াশ লাগিয়ে নিয়ে মুছে নিন। ব্যবহৃত কাপড়টা অন্য কাজে ব্যবহার করবেন না। বরং এই কাজের জন্য নির্দিষ্ট রাখবেন।",
+            "en": "If oil or water spills near the stove or on the countertop, wipe it up before it dries and hardens, using a damp cloth or sponge with a little dish wash. Don't use that cloth for other tasks; keep it just for this job."
+          }
         }
       ]
     },
     {
-      "title": { "bn": "রান্না শেষে দ্রুত পরিষ্কারের ধাপ", "en": null },
+      "title": {
+        "bn": "রান্না শেষে দ্রুত পরিষ্কারের ধাপ",
+        "en": "Quick cleaning steps after cooking"
+      },
       "points": [
         {
-          "title": { "bn": "চুলা ও আশপাশ", "en": null },
-          "text": { "bn": "চুলা বন্ধ করার পর ঠান্ডা হওয়ার সুযোগ দিন; হালকা গরম বা ঠান্ডা অবস্থায় জমা দাগ বা ছিটা নরম কাপড় ও হালকা ডিশ ওয়াশ সাবান/ডিটারজেন্ট দিয়ে মুছে পরিষ্কার করুন।", "en": null }
+          "title": {
+            "bn": "চুলা ও আশপাশ",
+            "en": "The stove and its surroundings"
+          },
+          "text": {
+            "bn": "চুলা বন্ধ করার পর ঠান্ডা হওয়ার সুযোগ দিন; হালকা গরম বা ঠান্ডা অবস্থায় জমা দাগ বা ছিটা নরম কাপড় ও হালকা ডিশ ওয়াশ সাবান/ডিটারজেন্ট দিয়ে মুছে পরিষ্কার করুন।",
+            "en": "After turning off the stove, let it cool down. While it is slightly warm or cold, wipe away stains and splashes with a soft cloth and a mild dish wash soap or detergent."
+          }
         },
         {
-          "title": { "bn": "হাঁড়ি, কড়াই ও সরঞ্জাম", "en": null },
-          "text": { "bn": "পোড়া বা লেগে থাকা খাবার থাকলে কড়াই বা হাঁড়িতে অল্প পানি (প্রয়োজনে সামান্য সাবান বা গরম পানি) ভিজিয়ে রাখুন, তারপর ধুয়ে নিন। এতে ঘষে পরিষ্কার করতে কম সময় লাগে।", "en": null }
+          "title": {
+            "bn": "হাঁড়ি, কড়াই ও সরঞ্জাম",
+            "en": "Pots, pans and utensils"
+          },
+          "text": {
+            "bn": "পোড়া বা লেগে থাকা খাবার থাকলে কড়াই বা হাঁড়িতে অল্প পানি (প্রয়োজনে সামান্য সাবান বা গরম পানি) ভিজিয়ে রাখুন, তারপর ধুয়ে নিন। এতে ঘষে পরিষ্কার করতে কম সময় লাগে।",
+            "en": "If there is burnt or stuck-on food, soak the pan or pot with a little water (add a little soap or hot water if needed), then wash it. This way it takes less time to scrub clean."
+          }
         },
         {
-          "title": { "bn": "কাউন্টারটপ ও সিঙ্ক", "en": null },
-          "text": { "bn": "কাউন্টার মুছে নেওয়ার পর সিঙ্কের খাবারের কণা ফেলে দিন এবং জমে থাকা বাসন ধুয়ে সিঙ্ক পরিষ্কার রাখুন।", "en": null }
+          "title": {
+            "bn": "কাউন্টারটপ ও সিঙ্ক",
+            "en": "Countertop and sink"
+          },
+          "text": {
+            "bn": "কাউন্টার মুছে নেওয়ার পর সিঙ্কের খাবারের কণা ফেলে দিন এবং জমে থাকা বাসন ধুয়ে সিঙ্ক পরিষ্কার রাখুন।",
+            "en": "After wiping the counter, clear the food particles out of the sink, wash any piled-up dishes, and keep the sink clean."
+          }
         }
       ]
     },
     {
-      "title": { "bn": "গোছানো ও সংরক্ষণের সহজ নিয়ম", "en": null },
+      "title": {
+        "bn": "গোছানো ও সংরক্ষণের সহজ নিয়ম",
+        "en": "Easy rules for organizing and storing"
+      },
       "points": [
         {
-          "title": { "bn": "কৌটা পরিষ্কার ও শুকনো রাখা", "en": null },
-          "text": { "bn": "মসলা, ডাল, চাল, তেল বা শুকনো উপকরণের কৌটা পরিষ্কার ও শুকনো রাখুন, যেন ভেতরের উপকরণ নষ্ট না হয়।", "en": null }
+          "title": {
+            "bn": "কৌটা পরিষ্কার ও শুকনো রাখা",
+            "en": "Keep jars clean and dry"
+          },
+          "text": {
+            "bn": "মসলা, ডাল, চাল, তেল বা শুকনো উপকরণের কৌটা পরিষ্কার ও শুকনো রাখুন, যেন ভেতরের উপকরণ নষ্ট না হয়।",
+            "en": "Keep the jars for spices, lentils, rice, oil and other dry ingredients clean and dry, so that what is inside doesn't spoil."
+          }
         },
         {
-          "title": { "bn": "নিত্যপ্রয়োজনীয় জিনিস হাতের নাগালে", "en": null },
-          "text": { "bn": "যে পাত্র, খুন্তি বা মসলা প্রতিদিন লাগে, সেগুলো সহজে নাগালের মধ্যে রাখুন; কম ব্যবহৃত জিনিস ওপরের বা ভেতরের তাকে রাখুন।", "en": null }
+          "title": {
+            "bn": "নিত্যপ্রয়োজনীয় জিনিস হাতের নাগালে",
+            "en": "Keep everyday items within reach"
+          },
+          "text": {
+            "bn": "যে পাত্র, খুন্তি বা মসলা প্রতিদিন লাগে, সেগুলো সহজে নাগালের মধ্যে রাখুন; কম ব্যবহৃত জিনিস ওপরের বা ভেতরের তাকে রাখুন।",
+            "en": "Keep the pots, spatulas and spices you use every day within easy reach, and store the less-used items on the upper or inner shelves."
+          }
         },
         {
-          "title": { "bn": "পরের দিনের প্রস্তুতি", "en": null },
-          "text": { "bn": "রাতের বা দিনের কাজ শেষে পরের রান্নার জন্য পাত্র ও জায়গা পরিষ্কার রাখলে পরদিন শুরু করা সহজ হয়।", "en": null }
+          "title": {
+            "bn": "পরের দিনের প্রস্তুতি",
+            "en": "Getting ready for the next day"
+          },
+          "text": {
+            "bn": "রাতের বা দিনের কাজ শেষে পরের রান্নার জন্য পাত্র ও জায়গা পরিষ্কার রাখলে পরদিন শুরু করা সহজ হয়।",
+            "en": "If you leave the cookware and the space clean once the day's or night's work is done, it is easier to start cooking the next day."
+          }
         }
       ]
     },
     {
-      "title": { "bn": "সাধারণ ভুল এড়ানো", "en": null },
+      "title": {
+        "bn": "সাধারণ ভুল এড়ানো",
+        "en": "Common mistakes to avoid"
+      },
       "points": [
         {
           "title": null,
-          "text": { "bn": "সব বাসন ও ময়লা একসঙ্গে জমিয়ে রেখে শেষে পরিষ্কার করতে গেলে সময় ও পরিশ্রম দুটোই বেড়ে যায়।", "en": null }
+          "text": {
+            "bn": "সব বাসন ও ময়লা একসঙ্গে জমিয়ে রেখে শেষে পরিষ্কার করতে গেলে সময় ও পরিশ্রম দুটোই বেড়ে যায়।",
+            "en": "If you let all the dishes and mess pile up and clean everything at the end, both the time and the effort increase."
+          }
         },
         {
           "title": null,
-          "text": { "bn": "ভেজা কৌটা বা ভেজা পাত্র না শুকিয়ে বন্ধ করলে বা তাকে তুললে ভেতরে স্যাঁতসেঁতে ভাব বা গন্ধ হতে পারে।", "en": null }
+          "text": {
+            "bn": "ভেজা কৌটা বা ভেজা পাত্র না শুকিয়ে বন্ধ করলে বা তাকে তুললে ভেতরে স্যাঁতসেঁতে ভাব বা গন্ধ হতে পারে।",
+            "en": "If you close wet jars or put wet containers on the shelf without drying them first, they can become damp or start to smell inside."
+          }
         },
         {
           "title": null,
-          "text": { "bn": "চুলা বা নন-স্টিক/ধাতব পাত্রে খুব শক্ত বা ধারালো ঘষুনি ব্যবহার করলে পৃষ্ঠের ক্ষতি হতে পারে।", "en": null }
+          "text": {
+            "bn": "চুলা বা নন-স্টিক/ধাতব পাত্রে খুব শক্ত বা ধারালো ঘষুনি ব্যবহার করলে পৃষ্ঠের ক্ষতি হতে পারে।",
+            "en": "Using a very hard or sharp scrubber on the stove or on non-stick or metal cookware can damage the surface."
+          }
         }
       ]
     }
