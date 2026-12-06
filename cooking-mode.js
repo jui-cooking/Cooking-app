@@ -160,4 +160,7 @@ history.pushState({...(history.state||{}),cooking:r.id},"",location.hash);
 render();
 lock();
 };
+window.addEventListener("popstate",e=>{
+if(ST.r&&!(e.state&&e.state.cooking))hide();
+});
 })();
