@@ -135,18 +135,23 @@ return ST.timers[k];
 }
 function beep(){
 try{
+if(!ST.ac){const AC=window.AudioContext||window.webkitAudioContext;if(AC)ST.ac=new AC();}
 if(ST.ac){
-[0,0.5,1].forEach(off=>{
+if(ST.ac.state==="suspended")ST.ac.resume();
+for(let k=0;k<6;k++){
 const o=ST.ac.createOscillator(),g=ST.ac.createGain();
-o.frequency.value=880;
+o.type="square";
+o.frequency.value=(k%2===0)?880:1100;
 o.connect(g);g.connect(ST.ac.destination);
-g.gain.value=0.3;
-o.start(ST.ac.currentTime+off);
-o.stop(ST.ac.currentTime+off+0.3);
-});
+const t0=ST.ac.currentTime+0.15+k*0.4;
+g.gain.setValueAtTime(0.5,t0);
+g.gain.setValueAtTime(0,t0+0.25);
+o.start(t0);
+o.stop(t0+0.3);
+}
 }
 }catch(e){}
-try{if(navigator.vibrate)navigator.vibrate([400,200,400,200,400]);}catch(e){}
+try{if(navigator.vibrate)navigator.vibrate([500,200,500,200,500,200,500]);}catch(e){}
 }
 function ensureTick(){
 if(ST.tickId)return;
