@@ -1,4 +1,4 @@
-/* Cooking Mode: steps, size, list, ingredient tick, read-aloud, resume, timer */
+/* Cooking Mode: steps, size, list, ingredient tick (saved), read-aloud, resume, timer */
 (function(){
 const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,timers:{},alerts:[],speaking:false,note:"",resumed:false,tickId:null,tEl:null,ac:null};
 
@@ -27,8 +27,8 @@ css.textContent=
 document.head.appendChild(css);
 
 const LBL={
-en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps",read:"🔊 Read aloud",stopRead:"⏹ Stop",noVoice:"No Bengali voice found on this phone, so the reading may sound wrong or stay silent.",tStart:"▶ Start timer",tPause:"⏸ Pause",tReset:"↺ Reset",tDone:"⏰ Timer finished for step",resumed:"Continuing from your last step.",restart:"Start over"},
-bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা",read:"🔊 পড়ে শোনান",stopRead:"⏹ থামান",noVoice:"এই ফোনে বাংলা কণ্ঠ পাওয়া যায়নি, তাই পড়া ঠিক নাও হতে পারে বা চুপ থাকতে পারে।",tStart:"▶ টাইমার শুরু",tPause:"⏸ থামান",tReset:"↺ আবার",tDone:"⏰ টাইমার শেষ, ধাপ",resumed:"আগের ধাপ থেকে চালু হয়েছে।",restart:"শুরু থেকে"}
+en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps",read:"🔊 Read aloud",stopRead:"⏹ Stop",noVoice:"No Bengali voice found on this phone, so the reading may sound wrong or stay silent.",tStart:"▶ Start timer",tPause:"⏸ Pause",tReset:"↺ Reset",tDone:"⏰ Timer finished for step",resumed:"Continuing from your last step.",restart:"Start over",clearTicks:"Clear all ticks"},
+bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা",read:"🔊 পড়ে শোনান",stopRead:"⏹ থামান",noVoice:"এই ফোনে বাংলা কণ্ঠ পাওয়া যায়নি, তাই পড়া ঠিক নাও হতে পারে বা চুপ থাকতে পারে।",tStart:"▶ টাইমার শুরু",tPause:"⏸ থামান",tReset:"↺ আবার",tDone:"⏰ টাইমার শেষ, ধাপ",resumed:"আগের ধাপ থেকে চালু হয়েছে।",restart:"শুরু থেকে",clearTicks:"সব টিক মুছুন"}
 };
 const L=k=>LBL[currentLanguage][k];
 
@@ -49,8 +49,9 @@ document.addEventListener("visibilitychange",()=>{
 if(document.visibilityState==="visible"&&ST.r&&!ST.lock)lock();
 });
 
-/* ---------- saved progress ---------- */
+/* ---------- saved progress and saved ticks ---------- */
 function pKey(){return "cooking_progress_"+(ST.r&&ST.r.id);}
+function cKey(){return "cooking_checked_"+(ST.r&&ST.r.id);}
 function saveProg(){
 try{localStorage.setItem(pKey(),String(ST.i));}catch(e){}
 }
@@ -62,6 +63,18 @@ return isNaN(v)?0:v;
 }
 function clearProg(){
 try{localStorage.removeItem(pKey());}catch(e){}
+}
+function saveChecked(){
+try{localStorage.setItem(cKey(),JSON.stringify(ST.checked));}catch(e){}
+}
+function loadChecked(){
+try{
+const v=JSON.parse(localStorage.getItem(cKey())||"{}");
+return (v&&typeof v==="object")?v:{};
+}catch(e){return {};}
+}
+function clearChecked(){
+try{localStorage.removeItem(cKey());}catch(e){}
 }
 
 /* ---------- read aloud ---------- */
@@ -186,7 +199,9 @@ tx.style.opacity=on?"0.5":"1";
 };
 paint();
 li.addEventListener("click",()=>{
-ST.checked[key]=!ST.checked[key];
+if(ST.checked[key])delete ST.checked[key];
+else ST.checked[key]=true;
+saveChecked();
 paint();
 });
 });
@@ -256,6 +271,10 @@ add(body,"h4",loc(g.name));
 ingList(body,items);
 }
 });
+const cl=add(body,"button",L("clearTicks"),"ck-tool");
+cl.type="button";
+cl.style.marginTop="16px";
+cl.addEventListener("click",()=>{ST.checked={};clearChecked();render();});
 }else{
 saveProg();
 const s=steps[ST.i];
@@ -375,7 +394,7 @@ const nx=add(nav,"button",last?L("done"):L("next"),"ck-btn");
 nx.type="button";
 nx.addEventListener("click",()=>{
 stopSpeak();
-if(last){clearProg();requestClose();return;}
+if(last){clearProg();clearChecked();ST.checked={};requestClose();return;}
 ST.resumed=false;
 ST.ing=false;
 ST.i++;
@@ -413,11 +432,11 @@ if(!r||!r.steps||!r.steps.length)return;
 ST.r=r;
 ST.ing=false;
 ST.list=false;
-ST.checked={};
 ST.timers={};
 ST.alerts=[];
 ST.note="";
 ST.speaking=false;
+ST.checked=loadChecked();
 const saved=loadProg();
 if(saved>0&&saved<r.steps.length){ST.i=saved;ST.resumed=true;}
 else{ST.i=0;ST.resumed=false;}
