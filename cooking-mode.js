@@ -1,6 +1,6 @@
 /* Cooking Mode: step-by-step view (no timers yet) */
 (function(){
-const ST={r:null,i:0,ing:false,lock:null};
+const ST={r:null,i:0,ing:false,list:false,lock:null};
 
 const css=document.createElement("style");
 css.textContent=
@@ -26,8 +26,8 @@ css.textContent=
 document.head.appendChild(css);
 
 const LBL={
-en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients"},
-bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ"}
+en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps"},
+bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা"}
 };
 const L=k=>LBL[currentLanguage][k];
 
@@ -54,6 +54,12 @@ const ul=add(parent,"ul");
 items.forEach(i=>add(ul,"li",ingLine(i)));
 }
 
+function stepLabel(s){
+if(s.title)return loc(s.title);
+const t=loc(s.instruction);
+return t.length>40?t.slice(0,40)+"…":t;
+}
+
 function render(){
 const o=$("cookingOverlay");
 if(!o||!ST.r)return;
@@ -66,7 +72,7 @@ add(top,"div",loc(r.names),"ck-title");
 
 const ib=add(top,"button",ST.ing?L("showStep"):L("ingredients"),"ck-small");
 ib.type="button";
-ib.addEventListener("click",()=>{ST.ing=!ST.ing;render();});
+ib.addEventListener("click",()=>{ST.ing=!ST.ing;ST.list=false;render();});
 
 const x=add(top,"button","✕","ck-small");
 x.type="button";
@@ -79,7 +85,19 @@ fill.style.width=((ST.i+1)/n*100)+"%";
 
 const body=add(o,"div","","ck-body");
 
-if(ST.ing){
+if(ST.list){
+add(body,"h3",L("allSteps"));
+steps.forEach((s,k)=>{
+const b=add(body,"button",num(k+1)+". "+stepLabel(s),"");
+b.type="button";
+b.style.cssText="display:block;width:100%;text-align:left;padding:14px;margin:6px 0;font-size:18px;border:1px solid #245c43;border-radius:10px;background:"+(k===ST.i?"#e3efe4":"white")+";color:#26382b";
+b.addEventListener("click",()=>{ST.i=k;ST.list=false;render();});
+});
+const c=add(body,"button",L("showStep"),"ck-btn");
+c.type="button";
+c.style.cssText="width:100%;margin-top:12px";
+c.addEventListener("click",()=>{ST.list=false;render();});
+}else if(ST.ing){
 add(body,"h3",L("groupless"));
 const ids=(r.ingredient_groups||[]).map(g=>g.id);
 const loose=r.ingredients.filter(i=>!i.group_id||!ids.includes(i.group_id));
@@ -97,6 +115,10 @@ add(body,"div",L("step")+" "+num(ST.i+1)+" / "+num(n),"ck-count");
 if(!ST.size)ST.size=1;
 const sz=add(body,"div","","");
 sz.style.cssText="display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px";
+const lb=add(sz,"button",L("stepsBtn"),"");
+lb.type="button";
+lb.style.cssText="margin-right:auto;padding:8px 16px;font-size:16px;font-weight:bold;border:1px solid #245c43;border-radius:9px;background:white;color:#245c43";
+lb.addEventListener("click",()=>{ST.list=true;render();});
 [["A−",-0.15],["A+",0.15]].forEach(p=>{
 const b=add(sz,"button",p[0],"");
 b.type="button";
@@ -114,6 +136,8 @@ if(d)add(body,"div","⏱️ "+d,"ck-meta");
 if(s.heat_note)add(body,"div","🔥 "+loc(s.heat_note),"ck-meta");
 if(s.note)add(body,"div","ℹ️ "+loc(s.note),"ck-meta");
 }
+
+if(ST.list)return;
 
 const nav=add(o,"div","","ck-nav");
 
@@ -142,6 +166,7 @@ const o=$("cookingOverlay");
 if(o){o.classList.add("hidden");o.innerHTML="";}
 document.body.style.overflow="";
 ST.r=null;
+ST.list=false;
 unlock();
 }
 
@@ -159,6 +184,7 @@ if(!r||!r.steps||!r.steps.length)return;
 ST.r=r;
 ST.i=0;
 ST.ing=false;
+ST.list=false;
 
 let o=$("cookingOverlay");
 if(!o){
