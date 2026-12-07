@@ -1,6 +1,6 @@
-/* Cooking Mode: step-by-step view (no timers yet) */
+/* Cooking Mode: steps, size, list, ingredient tick, read-aloud, resume, timer */
 (function(){
-const ST={r:null,i:0,ing:false,list:false,lock:null};
+const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,timers:{},alerts:[],speaking:false,note:"",resumed:false,tickId:null,tEl:null,ac:null};
 
 const css=document.createElement("style");
 css.textContent=
@@ -17,20 +17,22 @@ css.textContent=
 ".ck-meta{margin-top:12px;padding:12px;background:#eef5eb;border-radius:10px;font-size:17px;line-height:1.6}"+
 ".ck-body h3{color:#245c43;margin-top:4px}"+
 ".ck-body h4{color:#245c43;margin:16px 0 2px}"+
-".ck-body ul{padding-left:20px;margin:6px 0}"+
-".ck-body li{font-size:18px;line-height:1.7;padding:5px 0}"+
 ".ck-nav{display:flex;gap:10px;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px));background:white;border-top:1px solid #dfe8dc}"+
 ".ck-btn{flex:1;padding:18px 10px;font-size:18px;font-weight:bold;border:none;border-radius:12px;background:#245c43;color:white}"+
 ".ck-prev{background:#e3efe4;color:#245c43}"+
-".ck-btn:disabled{opacity:.4}";
+".ck-btn:disabled{opacity:.4}"+
+".ck-tool{padding:8px 14px;font-size:16px;font-weight:bold;border:1px solid #245c43;border-radius:9px;background:white;color:#245c43}"+
+".ck-banner{margin-bottom:12px;padding:12px;border-radius:10px;background:#fff3cd;color:#5c4a00;font-size:17px;line-height:1.5}"+
+".ck-time{font-size:40px;font-weight:bold;color:#245c43;text-align:center;margin:6px 0 10px}";
 document.head.appendChild(css);
 
 const LBL={
-en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps"},
-bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা"}
+en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps",read:"🔊 Read aloud",stopRead:"⏹ Stop",noVoice:"No Bengali voice found on this phone, so the reading may sound wrong or stay silent.",tStart:"▶ Start timer",tPause:"⏸ Pause",tReset:"↺ Reset",tDone:"⏰ Timer finished for step",resumed:"Continuing from your last step.",restart:"Start over"},
+bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা",read:"🔊 পড়ে শোনান",stopRead:"⏹ থামান",noVoice:"এই ফোনে বাংলা কণ্ঠ পাওয়া যায়নি, তাই পড়া ঠিক নাও হতে পারে বা চুপ থাকতে পারে।",tStart:"▶ টাইমার শুরু",tPause:"⏸ থামান",tReset:"↺ আবার",tDone:"⏰ টাইমার শেষ, ধাপ",resumed:"আগের ধাপ থেকে চালু হয়েছে।",restart:"শুরু থেকে"}
 };
 const L=k=>LBL[currentLanguage][k];
 
+/* ---------- screen awake ---------- */
 async function lock(){
 try{
 if("wakeLock" in navigator){
@@ -39,19 +41,155 @@ ST.lock.addEventListener("release",()=>{ST.lock=null;});
 }
 }catch(e){}
 }
-
 function unlock(){
 try{if(ST.lock)ST.lock.release();}catch(e){}
 ST.lock=null;
 }
-
 document.addEventListener("visibilitychange",()=>{
 if(document.visibilityState==="visible"&&ST.r&&!ST.lock)lock();
 });
 
+/* ---------- saved progress ---------- */
+function pKey(){return "cooking_progress_"+(ST.r&&ST.r.id);}
+function saveProg(){
+try{localStorage.setItem(pKey(),String(ST.i));}catch(e){}
+}
+function loadProg(){
+try{
+const v=parseInt(localStorage.getItem(pKey()),10);
+return isNaN(v)?0:v;
+}catch(e){return 0;}
+}
+function clearProg(){
+try{localStorage.removeItem(pKey());}catch(e){}
+}
+
+/* ---------- read aloud ---------- */
+function stopSpeak(){
+try{if("speechSynthesis" in window)window.speechSynthesis.cancel();}catch(e){}
+ST.speaking=false;
+}
+function speak(text){
+if(!("speechSynthesis" in window))return;
+stopSpeak();
+ST.note="";
+const bn=currentLanguage==="bn";
+const u=new SpeechSynthesisUtterance(text);
+u.lang=bn?"bn-BD":"en-US";
+try{
+const vs=window.speechSynthesis.getVoices()||[];
+const pre=bn?"bn":"en";
+const v=vs.find(x=>x.lang&&x.lang.toLowerCase().indexOf(pre)===0);
+if(v)u.voice=v;
+else if(bn&&vs.length)ST.note=L("noVoice");
+}catch(e){}
+u.onend=function(){if(ST.speaking){ST.speaking=false;if(ST.r&&!ST.ing&&!ST.list)render();}};
+u.onerror=function(){ST.speaking=false;if(ST.r&&!ST.ing&&!ST.list){ST.note=bn?L("noVoice"):"";render();}};
+ST.speaking=true;
+window.speechSynthesis.speak(u);
+}
+
+/* ---------- timer ---------- */
+function secsOf(d){
+if(d==null)return 0;
+if(typeof d==="number")return d*60;
+if(typeof d==="string"){const m=parseFloat(d);return isNaN(m)?0:m*60;}
+if(typeof d==="object"){
+const v=[d.min,d.from,d.low,d.minimum,d.value,d.minutes,d.max].find(x=>typeof x==="number");
+if(v==null)return 0;
+const u=String(d.unit||"min").toLowerCase();
+if(u.indexOf("sec")===0||u==="s")return v;
+if(u.indexOf("h")===0)return v*3600;
+return v*60;
+}
+return 0;
+}
+function stepSecs(s){
+if(!s||!s.timer)return 0;
+if(typeof s.timer==="number")return Math.round(s.timer*60);
+return Math.round(secsOf(s.duration));
+}
+function toBn(t){
+return currentLanguage==="bn"?t.replace(/[0-9]/g,d=>"০১২৩৪৫৬৭৮৯"[d]):t;
+}
+function fmt(sec){
+const m=Math.floor(sec/60),s=sec%60;
+return toBn((m<10?"0":"")+m+":"+(s<10?"0":"")+s);
+}
+function getTimer(k,total){
+if(!ST.timers[k])ST.timers[k]={total:total,left:total,end:0,running:false,done:false};
+return ST.timers[k];
+}
+function beep(){
+try{
+if(ST.ac){
+[0,0.5,1].forEach(off=>{
+const o=ST.ac.createOscillator(),g=ST.ac.createGain();
+o.frequency.value=880;
+o.connect(g);g.connect(ST.ac.destination);
+g.gain.value=0.3;
+o.start(ST.ac.currentTime+off);
+o.stop(ST.ac.currentTime+off+0.3);
+});
+}
+}catch(e){}
+try{if(navigator.vibrate)navigator.vibrate([400,200,400,200,400]);}catch(e){}
+}
+function ensureTick(){
+if(ST.tickId)return;
+ST.tickId=setInterval(tick,500);
+}
+function stopTick(){
+if(ST.tickId){clearInterval(ST.tickId);ST.tickId=null;}
+}
+function tick(){
+let any=false,finished=false;
+Object.keys(ST.timers).forEach(k=>{
+const t=ST.timers[k];
+if(!t.running)return;
+t.left=Math.ceil((t.end-Date.now())/1000);
+if(t.left<=0){
+t.left=0;t.running=false;t.done=true;
+ST.alerts.push(parseInt(k,10));
+finished=true;
+beep();
+}else any=true;
+});
+if(finished){render();}
+else if(ST.tEl&&ST.tEl.isConnected){
+const t=ST.timers[ST.i];
+if(t)ST.tEl.textContent=fmt(t.left);
+}
+if(!any)stopTick();
+}
+
+/* ---------- ingredients ---------- */
 function ingList(parent,items){
 const ul=add(parent,"ul");
-items.forEach(i=>add(ul,"li",ingLine(i)));
+ul.style.cssText="list-style:none;padding-left:0;margin:6px 0";
+items.forEach(i=>{
+const key=ST.r.ingredients.indexOf(i);
+const li=add(ul,"li","");
+li.style.cssText="display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-bottom:1px solid #e3ebe0;cursor:pointer";
+const bx=document.createElement("span");
+bx.style.cssText="font-size:24px;line-height:1.3";
+const tx=document.createElement("span");
+tx.style.cssText="flex:1;font-size:18px;line-height:1.7";
+tx.textContent=ingLine(i);
+li.appendChild(bx);
+li.appendChild(tx);
+const paint=()=>{
+const on=!!ST.checked[key];
+bx.textContent=on?"☑":"☐";
+tx.style.textDecoration=on?"line-through":"none";
+tx.style.opacity=on?"0.5":"1";
+};
+paint();
+li.addEventListener("click",()=>{
+ST.checked[key]=!ST.checked[key];
+paint();
+});
+});
 }
 
 function stepLabel(s){
@@ -60,10 +198,12 @@ const t=loc(s.instruction);
 return t.length>40?t.slice(0,40)+"…":t;
 }
 
+/* ---------- main view ---------- */
 function render(){
 const o=$("cookingOverlay");
 if(!o||!ST.r)return;
 o.innerHTML="";
+ST.tEl=null;
 
 const r=ST.r,steps=r.steps,n=steps.length;
 
@@ -72,7 +212,7 @@ add(top,"div",loc(r.names),"ck-title");
 
 const ib=add(top,"button",ST.ing?L("showStep"):L("ingredients"),"ck-small");
 ib.type="button";
-ib.addEventListener("click",()=>{ST.ing=!ST.ing;ST.list=false;render();});
+ib.addEventListener("click",()=>{stopSpeak();ST.resumed=false;ST.ing=!ST.ing;ST.list=false;render();});
 
 const x=add(top,"button","✕","ck-small");
 x.type="button";
@@ -85,13 +225,20 @@ fill.style.width=((ST.i+1)/n*100)+"%";
 
 const body=add(o,"div","","ck-body");
 
+if(ST.alerts.length){
+const k=ST.alerts[ST.alerts.length-1];
+const al=add(body,"div",L("tDone")+" "+num(k+1),"ck-banner");
+al.style.cursor="pointer";
+al.addEventListener("click",()=>{ST.alerts=[];render();});
+}
+
 if(ST.list){
 add(body,"h3",L("allSteps"));
 steps.forEach((s,k)=>{
 const b=add(body,"button",num(k+1)+". "+stepLabel(s),"");
 b.type="button";
 b.style.cssText="display:block;width:100%;text-align:left;padding:14px;margin:6px 0;font-size:18px;border:1px solid #245c43;border-radius:10px;background:"+(k===ST.i?"#e3efe4":"white")+";color:#26382b";
-b.addEventListener("click",()=>{ST.i=k;ST.list=false;render();});
+b.addEventListener("click",()=>{stopSpeak();ST.resumed=false;ST.i=k;ST.list=false;render();});
 });
 const c=add(body,"button",L("showStep"),"ck-btn");
 c.type="button";
@@ -110,24 +257,53 @@ ingList(body,items);
 }
 });
 }else{
+saveProg();
 const s=steps[ST.i];
+
+if(ST.resumed){
+const rb=add(body,"div",L("resumed")+" ","ck-banner");
+const rs=add(rb,"button",L("restart"),"ck-tool");
+rs.type="button";
+rs.style.marginLeft="8px";
+rs.addEventListener("click",()=>{ST.resumed=false;ST.i=0;stopSpeak();render();});
+}
+
 add(body,"div",L("step")+" "+num(ST.i+1)+" / "+num(n),"ck-count");
-if(!ST.size)ST.size=1;
-const sz=add(body,"div","","");
-sz.style.cssText="display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px";
-const lb=add(sz,"button",L("stepsBtn"),"");
+
+const tools=add(body,"div","","");
+tools.style.cssText="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px";
+
+const lb=add(tools,"button",L("stepsBtn"),"ck-tool");
 lb.type="button";
-lb.style.cssText="margin-right:auto;padding:8px 16px;font-size:16px;font-weight:bold;border:1px solid #245c43;border-radius:9px;background:white;color:#245c43";
-lb.addEventListener("click",()=>{ST.list=true;render();});
+lb.addEventListener("click",()=>{stopSpeak();ST.resumed=false;ST.list=true;render();});
+
+if("speechSynthesis" in window){
+const rd=add(tools,"button",ST.speaking?L("stopRead"):L("read"),"ck-tool");
+rd.type="button";
+rd.addEventListener("click",()=>{
+if(ST.speaking){stopSpeak();render();}
+else{
+const t=(s.title?loc(s.title)+"। ":"")+loc(s.instruction);
+speak(t);
+render();
+}
+});
+}
+
+const sp=add(tools,"div","","");
+sp.style.flex="1";
+
 [["A−",-0.15],["A+",0.15]].forEach(p=>{
-const b=add(sz,"button",p[0],"");
+const b=add(tools,"button",p[0],"ck-tool");
 b.type="button";
-b.style.cssText="padding:8px 16px;font-size:16px;font-weight:bold;border:1px solid #245c43;border-radius:9px;background:white;color:#245c43";
 b.addEventListener("click",()=>{
 ST.size=Math.min(1.6,Math.max(0.8,ST.size+p[1]));
 render();
 });
 });
+
+if(ST.note)add(body,"div",ST.note,"ck-meta");
+
 if(s.title)add(body,"h2",loc(s.title),"ck-step-title");
 const tx=add(body,"p",loc(s.instruction),"ck-text");
 tx.style.fontSize=(22*ST.size)+"px";
@@ -135,6 +311,48 @@ const d=durText(s.duration);
 if(d)add(body,"div","⏱️ "+d,"ck-meta");
 if(s.heat_note)add(body,"div","🔥 "+loc(s.heat_note),"ck-meta");
 if(s.note)add(body,"div","ℹ️ "+loc(s.note),"ck-meta");
+
+const total=stepSecs(s);
+if(total>0){
+const t=getTimer(ST.i,total);
+const box=add(body,"div","","ck-meta");
+ST.tEl=add(box,"div",fmt(t.left),"ck-time");
+const row=add(box,"div","","");
+row.style.cssText="display:flex;gap:8px;justify-content:center;flex-wrap:wrap";
+if(t.running){
+const pb=add(row,"button",L("tPause"),"ck-tool");
+pb.type="button";
+pb.addEventListener("click",()=>{
+t.left=Math.max(0,Math.ceil((t.end-Date.now())/1000));
+t.running=false;
+render();
+});
+}else{
+if(!t.done&&t.left>0){
+const sb=add(row,"button",L("tStart"),"ck-tool");
+sb.type="button";
+sb.addEventListener("click",()=>{
+try{
+if(!ST.ac){const AC=window.AudioContext||window.webkitAudioContext;if(AC)ST.ac=new AC();}
+if(ST.ac&&ST.ac.state==="suspended")ST.ac.resume();
+}catch(e){}
+t.end=Date.now()+t.left*1000;
+t.running=true;
+t.done=false;
+ensureTick();
+render();
+});
+}
+}
+if(t.running||t.done||t.left!==t.total){
+const rb2=add(row,"button",L("tReset"),"ck-tool");
+rb2.type="button";
+rb2.addEventListener("click",()=>{
+t.left=t.total;t.running=false;t.done=false;
+render();
+});
+}
+}
 }
 
 if(ST.list)return;
@@ -145,6 +363,8 @@ const pv=add(nav,"button",L("prev"),"ck-btn ck-prev");
 pv.type="button";
 pv.disabled=ST.i===0;
 pv.addEventListener("click",()=>{
+stopSpeak();
+ST.resumed=false;
 ST.ing=false;
 if(ST.i>0)ST.i--;
 render();
@@ -154,7 +374,9 @@ const last=ST.i===n-1;
 const nx=add(nav,"button",last?L("done"):L("next"),"ck-btn");
 nx.type="button";
 nx.addEventListener("click",()=>{
-if(last){requestClose();return;}
+stopSpeak();
+if(last){clearProg();requestClose();return;}
+ST.resumed=false;
 ST.ing=false;
 ST.i++;
 render();
@@ -165,8 +387,15 @@ function hide(){
 const o=$("cookingOverlay");
 if(o){o.classList.add("hidden");o.innerHTML="";}
 document.body.style.overflow="";
+stopSpeak();
+stopTick();
+ST.timers={};
+ST.alerts=[];
+ST.note="";
+ST.resumed=false;
 ST.r=null;
 ST.list=false;
+ST.checked={};
 unlock();
 }
 
@@ -182,9 +411,16 @@ window.closeCookingMode=hide;
 window.openCookingMode=function(r){
 if(!r||!r.steps||!r.steps.length)return;
 ST.r=r;
-ST.i=0;
 ST.ing=false;
 ST.list=false;
+ST.checked={};
+ST.timers={};
+ST.alerts=[];
+ST.note="";
+ST.speaking=false;
+const saved=loadProg();
+if(saved>0&&saved<r.steps.length){ST.i=saved;ST.resumed=true;}
+else{ST.i=0;ST.resumed=false;}
 
 let o=$("cookingOverlay");
 if(!o){
