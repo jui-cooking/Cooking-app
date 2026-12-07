@@ -94,8 +94,21 @@ ingList(body,items);
 }else{
 const s=steps[ST.i];
 add(body,"div",L("step")+" "+num(ST.i+1)+" / "+num(n),"ck-count");
+if(!ST.size)ST.size=1;
+const sz=add(body,"div","","");
+sz.style.cssText="display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px";
+[["A−",-0.15],["A+",0.15]].forEach(p=>{
+const b=add(sz,"button",p[0],"");
+b.type="button";
+b.style.cssText="padding:8px 16px;font-size:16px;font-weight:bold;border:1px solid #245c43;border-radius:9px;background:white;color:#245c43";
+b.addEventListener("click",()=>{
+ST.size=Math.min(1.6,Math.max(0.8,ST.size+p[1]));
+render();
+});
+});
 if(s.title)add(body,"h2",loc(s.title),"ck-step-title");
-add(body,"p",loc(s.instruction),"ck-text");
+const tx=add(body,"p",loc(s.instruction),"ck-text");
+tx.style.fontSize=(22*ST.size)+"px";
 const d=durText(s.duration);
 if(d)add(body,"div","⏱️ "+d,"ck-meta");
 if(s.heat_note)add(body,"div","🔥 "+loc(s.heat_note),"ck-meta");
