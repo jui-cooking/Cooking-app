@@ -494,7 +494,7 @@
         "max": 6,
         "unit": "minutes"
       },
-      "timer": true
+      "timer": true,
       "heat_note": {
         "bn": "মাঝারি থেকে মাঝারি-উচ্চ আঁচ",
         "en": "Medium to medium-high heat"
