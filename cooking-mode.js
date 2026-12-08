@@ -1,6 +1,6 @@
 /* Cooking Mode: steps, size, list, ingredient tick (saved), read-aloud, resume, timer */
 (function(){
-const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,timers:{},alerts:[],speaking:false,note:"",resumed:false,tickId:null,tEl:null,ac:null};
+const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,timers:{},alerts:[],speaking:false,note:"",resumed:false,tickId:null,tEl:null,cEl:null,ac:null};
 
 const css=document.createElement("style");
 css.textContent=
@@ -46,7 +46,10 @@ try{if(ST.lock)ST.lock.release();}catch(e){}
 ST.lock=null;
 }
 document.addEventListener("visibilitychange",()=>{
-if(document.visibilityState==="visible"&&ST.r&&!ST.lock)lock();
+if(document.visibilityState==="visible"&&ST.r){
+if(!ST.lock)lock();
+if(ST.tickId)tick();
+}
 });
 
 /* ---------- saved progress and saved ticks ---------- */
@@ -133,6 +136,14 @@ function getTimer(k,total){
 if(!ST.timers[k])ST.timers[k]={total:total,left:total,end:0,running:false,done:false};
 return ST.timers[k];
 }
+function runInfo(){
+let best=null;
+Object.keys(ST.timers).forEach(k=>{
+const t=ST.timers[k];
+if(t.running&&(!best||t.left<best.left))best={k:parseInt(k,10),left:t.left};
+});
+return best;
+}
 function beep(){
 try{
 if(!ST.ac){const AC=window.AudioContext||window.webkitAudioContext;if(AC)ST.ac=new AC();}
@@ -174,9 +185,15 @@ beep();
 }else any=true;
 });
 if(finished){render();}
-else if(ST.tEl&&ST.tEl.isConnected){
+else{
+if(ST.tEl&&ST.tEl.isConnected){
 const t=ST.timers[ST.i];
 if(t)ST.tEl.textContent=fmt(t.left);
+}
+if(ST.cEl&&ST.cEl.isConnected){
+const ri=runInfo();
+if(ri)ST.cEl.textContent="⏱ "+num(ri.k+1)+" · "+fmt(ri.left);
+}
 }
 if(!any)stopTick();
 }
@@ -224,11 +241,27 @@ const o=$("cookingOverlay");
 if(!o||!ST.r)return;
 o.innerHTML="";
 ST.tEl=null;
+ST.cEl=null;
 
 const r=ST.r,steps=r.steps,n=steps.length;
 
 const top=add(o,"div","","ck-top");
 add(top,"div",loc(r.names),"ck-title");
+
+const ri=runInfo();
+if(ri){
+const ch=add(top,"button","⏱ "+num(ri.k+1)+" · "+fmt(ri.left),"ck-small");
+ch.type="button";
+ST.cEl=ch;
+ch.addEventListener("click",()=>{
+stopSpeak();
+ST.resumed=false;
+ST.ing=false;
+ST.list=false;
+ST.i=ri.k;
+render();
+});
+}
 
 const ib=add(top,"button",ST.ing?L("showStep"):L("ingredients"),"ck-small");
 ib.type="button";
