@@ -973,7 +973,9 @@ if(sv)infoBox(info,t.servingLabel,sv);
 
 const tn=loc(r.cooking_time&&r.cooking_time.notes);
 if(tn)add(body,"p",tn,"description");
-
+const cb=add(body,"button",window.cookingStartLabel?window.cookingStartLabel():"","primary-button");
+cb.type="button";
+cb.addEventListener("click",()=>openCookingMode(r));
 const sec=title=>{
 const s=add(body,"section","","detail-section");
 add(s,"h3",title);
@@ -1136,6 +1138,6 @@ window.scrollTo(0,0);
 changeLanguage("en");
 loadAll();
 </script>
-
+<script src="cooking-mode.js"></script>
 </body>
 </html>
