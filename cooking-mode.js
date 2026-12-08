@@ -1,6 +1,8 @@
-/* Cooking Mode: steps, size, list, ingredient tick (saved), read-aloud, resume, timer */
+/* Cooking Mode: steps, size, list, ingredient tick (saved), read-aloud, resume, floating timers */
 (function(){
-const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,timers:{},alerts:[],speaking:false,note:"",resumed:false,tickId:null,tEl:null,cEl:null,ac:null};
+const ST={r:null,i:0,ing:false,list:false,lock:null,checked:{},size:1,speaking:false,note:"",resumed:false,tEl:null,ac:null};
+const TM={};
+let tickId=null,fl=null,floatEls={};
 
 const css=document.createElement("style");
 css.textContent=
@@ -27,8 +29,8 @@ css.textContent=
 document.head.appendChild(css);
 
 const LBL={
-en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps",read:"🔊 Read aloud",stopRead:"⏹ Stop",noVoice:"No Bengali voice found on this phone, so the reading may sound wrong or stay silent.",tStart:"▶ Start timer",tPause:"⏸ Pause",tReset:"↺ Reset",tDone:"⏰ Timer finished for step",resumed:"Continuing from your last step.",restart:"Start over",clearTicks:"Clear all ticks"},
-bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা",read:"🔊 পড়ে শোনান",stopRead:"⏹ থামান",noVoice:"এই ফোনে বাংলা কণ্ঠ পাওয়া যায়নি, তাই পড়া ঠিক নাও হতে পারে বা চুপ থাকতে পারে।",tStart:"▶ টাইমার শুরু",tPause:"⏸ থামান",tReset:"↺ আবার",tDone:"⏰ টাইমার শেষ, ধাপ",resumed:"আগের ধাপ থেকে চালু হয়েছে।",restart:"শুরু থেকে",clearTicks:"সব টিক মুছুন"}
+en:{start:"👨‍🍳 Start Cooking Mode",step:"Step",prev:"← Previous",next:"Next →",done:"✓ Done",ingredients:"Ingredients",showStep:"Show step",close:"Close",groupless:"Ingredients",allSteps:"All steps",stepsBtn:"☰ Steps",read:"🔊 Read aloud",stopRead:"⏹ Stop",noVoice:"No Bengali voice found on this phone, so the reading may sound wrong or stay silent.",tStart:"▶ Start timer",tPause:"⏸ Pause",tReset:"↺ Reset",tDone:"⏰ Timer finished · step",resumed:"Continuing from your last step.",restart:"Start over",clearTicks:"Clear all ticks",stopTimer:"Stop timer"},
+bn:{start:"👨‍🍳 কুকিং মোড শুরু করুন",step:"ধাপ",prev:"← আগের ধাপ",next:"পরের ধাপ →",done:"✓ রান্না শেষ",ingredients:"উপকরণ",showStep:"ধাপ দেখুন",close:"বন্ধ করুন",groupless:"উপকরণ",allSteps:"ধাপের তালিকা",stepsBtn:"☰ তালিকা",read:"🔊 পড়ে শোনান",stopRead:"⏹ থামান",noVoice:"এই ফোনে বাংলা কণ্ঠ পাওয়া যায়নি, তাই পড়া ঠিক নাও হতে পারে বা চুপ থাকতে পারে।",tStart:"▶ টাইমার শুরু",tPause:"⏸ থামান",tReset:"↺ আবার",tDone:"⏰ টাইমার শেষ · ধাপ",resumed:"আগের ধাপ থেকে চালু হয়েছে।",restart:"শুরু থেকে",clearTicks:"সব টিক মুছুন",stopTimer:"টাইমার বন্ধ"}
 };
 const L=k=>LBL[currentLanguage][k];
 
@@ -46,9 +48,9 @@ try{if(ST.lock)ST.lock.release();}catch(e){}
 ST.lock=null;
 }
 document.addEventListener("visibilitychange",()=>{
-if(document.visibilityState==="visible"&&ST.r){
-if(!ST.lock)lock();
-if(ST.tickId)tick();
+if(document.visibilityState==="visible"){
+if(ST.r&&!ST.lock)lock();
+if(tickId)tick();
 }
 });
 
@@ -105,7 +107,7 @@ ST.speaking=true;
 window.speechSynthesis.speak(u);
 }
 
-/* ---------- timer ---------- */
+/* ---------- timer helpers ---------- */
 function secsOf(d){
 if(d==null)return 0;
 if(typeof d==="number")return d*60;
@@ -132,17 +134,11 @@ function fmt(sec){
 const m=Math.floor(sec/60),s=sec%60;
 return toBn((m<10?"0":"")+m+":"+(s<10?"0":"")+s);
 }
+function tkey(rid,k){return rid+"|"+k;}
 function getTimer(k,total){
-if(!ST.timers[k])ST.timers[k]={total:total,left:total,end:0,running:false,done:false};
-return ST.timers[k];
-}
-function runInfo(){
-let best=null;
-Object.keys(ST.timers).forEach(k=>{
-const t=ST.timers[k];
-if(t.running&&(!best||t.left<best.left))best={k:parseInt(k,10),left:t.left};
-});
-return best;
+const key=tkey(ST.r.id,k);
+if(!TM[key])TM[key]={key:key,rid:ST.r.id,r:ST.r,k:k,total:total,left:total,end:0,running:false,done:false};
+return TM[key];
 }
 function beep(){
 try{
@@ -165,37 +161,90 @@ o.stop(t0+0.3);
 try{if(navigator.vibrate)navigator.vibrate([500,200,500,200,500,200,500]);}catch(e){}
 }
 function ensureTick(){
-if(ST.tickId)return;
-ST.tickId=setInterval(tick,500);
+if(tickId)return;
+tickId=setInterval(tick,500);
 }
 function stopTick(){
-if(ST.tickId){clearInterval(ST.tickId);ST.tickId=null;}
+if(tickId){clearInterval(tickId);tickId=null;}
+}
+function infoText(t){
+if(t.done)return L("tDone")+" "+num(t.k+1);
+return "⏱ "+L("step")+" "+num(t.k+1)+" · "+fmt(t.left);
 }
 function tick(){
 let any=false,finished=false;
-Object.keys(ST.timers).forEach(k=>{
-const t=ST.timers[k];
+Object.keys(TM).forEach(key=>{
+const t=TM[key];
 if(!t.running)return;
 t.left=Math.ceil((t.end-Date.now())/1000);
 if(t.left<=0){
 t.left=0;t.running=false;t.done=true;
-ST.alerts.push(parseInt(k,10));
 finished=true;
 beep();
 }else any=true;
 });
-if(finished){render();}
-else{
-if(ST.tEl&&ST.tEl.isConnected){
-const t=ST.timers[ST.i];
+if(finished){
+renderFloat();
+if(ST.r&&!ST.ing&&!ST.list)render();
+}else{
+Object.keys(floatEls).forEach(key=>{
+const t=TM[key];
+if(t&&floatEls[key].isConnected)floatEls[key].textContent=infoText(t);
+});
+if(ST.tEl&&ST.tEl.isConnected&&ST.r){
+const t=TM[tkey(ST.r.id,ST.i)];
 if(t)ST.tEl.textContent=fmt(t.left);
-}
-if(ST.cEl&&ST.cEl.isConnected){
-const ri=runInfo();
-if(ri)ST.cEl.textContent="⏱ "+num(ri.k+1)+" · "+fmt(ri.left);
 }
 }
 if(!any)stopTick();
+}
+
+/* ---------- floating timer chips ---------- */
+function goTo(t){
+if(ST.r&&ST.r.id!==t.rid)hide();
+window.openCookingMode(t.r,t.k);
+}
+function renderFloat(){
+if(!fl){
+fl=document.createElement("div");
+fl.id="ckFloat";
+fl.style.cssText="position:fixed;right:10px;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:2000;display:flex;flex-direction:column;gap:8px;align-items:flex-end;max-width:75vw";
+document.body.appendChild(fl);
+}
+fl.innerHTML="";
+floatEls={};
+Object.keys(TM).forEach(key=>{
+const t=TM[key];
+if(!(t.running||t.done||t.left<t.total))return;
+const bg=t.done?"#c98a00":(t.running?"#245c43":"#68756b");
+const chip=document.createElement("div");
+chip.style.cssText="display:flex;align-items:stretch;border-radius:14px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,.3);background:"+bg+";color:white";
+const main=document.createElement("button");
+main.type="button";
+main.style.cssText="border:none;background:transparent;color:white;text-align:left;padding:10px 12px;font-size:16px;font-weight:bold;line-height:1.3";
+const nm=document.createElement("div");
+nm.style.cssText="font-size:12px;font-weight:normal;opacity:.85";
+nm.textContent=loc(t.r.names);
+const info=document.createElement("div");
+info.textContent=infoText(t);
+main.appendChild(nm);
+main.appendChild(info);
+main.addEventListener("click",()=>goTo(t));
+const cx=document.createElement("button");
+cx.type="button";
+cx.setAttribute("aria-label",L("stopTimer"));
+cx.textContent="✕";
+cx.style.cssText="border:none;border-left:1px solid rgba(255,255,255,.4);background:transparent;color:white;padding:0 14px;font-size:18px";
+cx.addEventListener("click",()=>{
+delete TM[key];
+renderFloat();
+if(ST.r&&!ST.ing&&!ST.list)render();
+});
+chip.appendChild(main);
+chip.appendChild(cx);
+fl.appendChild(chip);
+floatEls[key]=info;
+});
 }
 
 /* ---------- ingredients ---------- */
@@ -241,27 +290,11 @@ const o=$("cookingOverlay");
 if(!o||!ST.r)return;
 o.innerHTML="";
 ST.tEl=null;
-ST.cEl=null;
 
 const r=ST.r,steps=r.steps,n=steps.length;
 
 const top=add(o,"div","","ck-top");
 add(top,"div",loc(r.names),"ck-title");
-
-const ri=runInfo();
-if(ri){
-const ch=add(top,"button","⏱ "+num(ri.k+1)+" · "+fmt(ri.left),"ck-small");
-ch.type="button";
-ST.cEl=ch;
-ch.addEventListener("click",()=>{
-stopSpeak();
-ST.resumed=false;
-ST.ing=false;
-ST.list=false;
-ST.i=ri.k;
-render();
-});
-}
 
 const ib=add(top,"button",ST.ing?L("showStep"):L("ingredients"),"ck-small");
 ib.type="button";
@@ -277,13 +310,6 @@ const fill=add(bar,"div","","ck-fill");
 fill.style.width=((ST.i+1)/n*100)+"%";
 
 const body=add(o,"div","","ck-body");
-
-if(ST.alerts.length){
-const k=ST.alerts[ST.alerts.length-1];
-const al=add(body,"div",L("tDone")+" "+num(k+1),"ck-banner");
-al.style.cursor="pointer";
-al.addEventListener("click",()=>{ST.alerts=[];render();});
-}
 
 if(ST.list){
 add(body,"h3",L("allSteps"));
@@ -382,6 +408,7 @@ pb.type="button";
 pb.addEventListener("click",()=>{
 t.left=Math.max(0,Math.ceil((t.end-Date.now())/1000));
 t.running=false;
+renderFloat();
 render();
 });
 }else{
@@ -397,6 +424,7 @@ t.end=Date.now()+t.left*1000;
 t.running=true;
 t.done=false;
 ensureTick();
+renderFloat();
 render();
 });
 }
@@ -406,6 +434,7 @@ const rb2=add(row,"button",L("tReset"),"ck-tool");
 rb2.type="button";
 rb2.addEventListener("click",()=>{
 t.left=t.total;t.running=false;t.done=false;
+renderFloat();
 render();
 });
 }
@@ -445,9 +474,6 @@ const o=$("cookingOverlay");
 if(o){o.classList.add("hidden");o.innerHTML="";}
 document.body.style.overflow="";
 stopSpeak();
-stopTick();
-ST.timers={};
-ST.alerts=[];
 ST.note="";
 ST.resumed=false;
 ST.r=null;
@@ -465,19 +491,31 @@ window.cookingStartLabel=()=>L("start");
 window.cookingIsOpen=()=>!!ST.r;
 window.closeCookingMode=hide;
 
-window.openCookingMode=function(r){
+window.openCookingMode=function(r,startAt){
 if(!r||!r.steps||!r.steps.length)return;
+
+if(ST.r&&ST.r.id===r.id){
+stopSpeak();
+ST.resumed=false;
+ST.ing=false;
+ST.list=false;
+if(typeof startAt==="number")ST.i=startAt;
+render();
+return;
+}
+
 ST.r=r;
 ST.ing=false;
 ST.list=false;
-ST.timers={};
-ST.alerts=[];
 ST.note="";
 ST.speaking=false;
 ST.checked=loadChecked();
+if(typeof startAt==="number"){ST.i=startAt;ST.resumed=false;}
+else{
 const saved=loadProg();
 if(saved>0&&saved<r.steps.length){ST.i=saved;ST.resumed=true;}
 else{ST.i=0;ST.resumed=false;}
+}
 
 let o=$("cookingOverlay");
 if(!o){
