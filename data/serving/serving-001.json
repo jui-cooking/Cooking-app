@@ -1,3 +1,4 @@
+
 {
   "schema_version": "1.0",
   "id": "serving-001",
@@ -13,37 +14,37 @@
     {
       "title": {
         "bn": "পরিবেশনের আগে খাবার ও পাত্র প্রস্তুত করা",
-        "en": "Preparing the food and dishes before serving"
+        "en": "Preparing the Food and Dishes Before Serving"
       },
       "points": [
         {
           "title": {
             "bn": "পরিষ্কার ও শুকনো পাত্র বেছে নেওয়া",
-            "en": "Choose clean, dry dishes"
+            "en": "Choose Clean, Dry Dishes"
           },
           "text": {
             "bn": "প্লেট, বাটি, গ্লাস বা সার্ভিং ডিশ যেন একদম পরিষ্কার, দাগমুক্ত এবং শুকনো থাকে তা নিশ্চিত করুন। পাত্রের কিনারায় লেগে থাকা ঝোল বা তেলের দাগ থাকলে পরিবেশনের আগে পরিষ্কার কাপড় বা টিস্যু দিয়ে মুছে নিন।",
-            "en": "Make sure the plates, bowls, glasses and serving dishes are perfectly clean, spotless and dry. If there is any gravy or oil stuck on the rim of a dish, wipe it off with a clean cloth or tissue before serving."
+            "en": "Make sure the plates, bowls, glasses, and serving dishes are clean, spotless, and dry. If there is any gravy or oil on the rim of a dish, wipe it off with a clean cloth or tissue before serving."
           }
         },
         {
           "title": {
-            "bn": "তাপমাত্রা ঠিক রাখা",
-            "en": "Keep the temperature right"
+            "bn": "খাবারের নিরাপদ তাপমাত্রা বজায় রাখা",
+            "en": "Maintain Safe Food Temperatures"
           },
           "text": {
-            "bn": "যে খাবার গরম পরিবেশন করা ভালো (যেমন ভাত, তরকারি, ভাজি বা স্যুপ), সেটি ঠিক পরিবেশনের আগমুহূর্তে গরম করে পাত্রে তুলুন। আর ঠান্ডা বা রুম টেম্পারেচারে রাখার খাবার আগে থেকেই উপযুক্ত অবস্থায় রাখুন।",
-            "en": "For food that is best served hot (such as rice, curry, bhaji or soup), heat it right before serving and then transfer it to the dish. Food that should be served cold or at room temperature should be kept in the proper condition beforehand."
+            "bn": "ভাত, তরকারি, ভাজি বা স্যুপের মতো গরম খাবার পরিবেশনের আগ পর্যন্ত ভালোভাবে গরম রাখুন। দীর্ঘ সময় গরম রাখতে হলে খাবারের তাপমাত্রা ৬০° সেলসিয়াস বা তার বেশি রাখুন। সালাদ, দই ও অন্যান্য ঠান্ডা খাবার পরিবেশনের আগ পর্যন্ত ফ্রিজে রাখুন; ঠান্ডা খাবার ৫° সেলসিয়াস বা তার নিচে রাখা ভালো। শুধু রুম টেম্পারেচারে রেখে দীর্ঘ সময় খাবার সংরক্ষণ করবেন না।",
+            "en": "Keep hot foods such as rice, curry, bhaji, and soup properly hot until serving. If they need to be held hot for an extended period, maintain a temperature of 60°C (140°F) or above. Keep salads, yogurt, and other cold foods refrigerated until serving; cold foods should ideally be kept at 5°C (41°F) or below. Do not leave perishable food at room temperature for extended periods."
           }
         },
         {
           "title": {
             "bn": "পরিমাণ অনুযায়ী পাত্র নির্বাচন",
-            "en": "Choose the dish to match the amount"
+            "en": "Choose a Dish to Match the Amount"
           },
           "text": {
             "bn": "খুব বড় পাত্রে অল্প খাবার দিলে খালি ও অগোছালো দেখায়, আবার খুব ছোট পাত্রে বেশি খাবার দিলে উপচে পড়ার ঝুঁকি থাকে। খাবারের পরিমাণ অনুযায়ী মাঝারি বা মানানসই পাত্র নিন।",
-            "en": "A small amount of food in a very large dish looks empty and untidy, while too much food in a very small dish may spill over. Pick a medium or suitably sized dish for the amount of food."
+            "en": "A small amount of food in a very large dish looks empty and untidy, while too much food in a very small dish may spill over. Choose a suitably sized dish for the amount of food."
           }
         }
       ]
@@ -51,37 +52,37 @@
     {
       "title": {
         "bn": "প্লেটে ও বাটিতে খাবার সাজানোর সাধারণ নিয়ম",
-        "en": "General rules for arranging food on plates and in bowls"
+        "en": "General Rules for Arranging Food on Plates and in Bowls"
       },
       "points": [
         {
           "title": {
             "bn": "প্রধান খাবার ও সাইড ডিশের ভারসাম্য",
-            "en": "Balance the main dish and side dishes"
+            "en": "Balance the Main Dish and Side Dishes"
           },
           "text": {
             "bn": "ভাত, পোলাও, বিরিয়ানি বা রুটির মতো প্রধান খাবারের পাশে তরকারি, ভর্তা, ভাজি বা সালাদ এমনভাবে রাখুন যেন প্রতিটি পদ আলাদাভাবে চেনা যায় এবং জায়গা পায়।",
-            "en": "Next to the main item, such as rice, polao, biryani or roti, place the curry, bhorta, bhaji or salad so that each dish is easy to tell apart and has its own space."
+            "en": "Place curry, bhorta, bhaji, or salad alongside the main item, such as rice, polao, biryani, or roti, so that each dish is easy to recognize and has its own space."
           }
         },
         {
           "title": {
             "bn": "খাবার উপচে না পড়া",
-            "en": "Don't let the food overflow"
+            "en": "Don't Let the Food Overflow"
           },
           "text": {
             "bn": "প্লেট বা বাটির কিনারা কিছুটা ফাঁকা রাখুন। কিনারায় খাবার লেগে থাকলে বা উপচে পড়লে পরিবেশন অগোছালো মনে হয়।",
-            "en": "Leave the edge of the plate or bowl a little empty. If food clings to the rim or spills over, the serving looks messy."
+            "en": "Leave some space around the edge of the plate or bowl. Food clinging to the rim or spilling over makes the serving look messy."
           }
         },
         {
           "title": {
             "bn": "রং ও আকৃতির সামঞ্জস্য",
-            "en": "Harmony of color and shape"
+            "en": "Harmony of Color and Shape"
           },
           "text": {
             "bn": "একই রঙের বা একই ধরনের সব খাবার একসঙ্গে না রেখে রঙ ও ধরনে বৈচিত্র্য রাখুন—যেমন সবুজ শাক বা ধনেপাতার ছোঁয়া, হলুদাভ ডাল বা তরকারি, আর হালকা বা সাদা ভাত/রুটি।",
-            "en": "Don't put all foods of the same color or type together; bring variety in color and type. For example, a touch of green leafy vegetables or coriander leaves, yellowish dal or curry, and light or white rice or roti."
+            "en": "Bring variety in color and texture rather than placing all foods of the same color or type together. For example, add green leafy vegetables or coriander leaves alongside yellowish dal or curry and white rice or roti."
           }
         }
       ]
@@ -89,37 +90,47 @@
     {
       "title": {
         "bn": "পরিমিত গার্নিশ ও সহজ উপস্থাপনা",
-        "en": "Modest garnishing and simple presentation"
+        "en": "Modest Garnishing and Simple Presentation"
       },
       "points": [
         {
           "title": {
             "bn": "প্রাসঙ্গিক ও পরিমিত সাজানো",
-            "en": "Garnish that fits, and in moderation"
+            "en": "Garnish That Fits, and in Moderation"
           },
           "text": {
             "bn": "যে খাবারের সঙ্গে মানায়, সেখানে সামান্য ধনেপাতা কুচি, পুদিনা পাতা, লেবুর টুকরো বা শসা-টমেটোর সাধারণ স্লাইস ব্যবহার করা যেতে পারে। সাজানোর উপাদান যেন মূল খাবারের স্বাদ বা গঠনের সঙ্গে বেমানান না হয়।",
-            "en": "For dishes it suits, you can use a little chopped coriander leaf, mint leaves, a wedge of lemon, or plain slices of cucumber and tomato. The garnish shouldn't clash with the taste or texture of the main dish."
+            "en": "For dishes where they are suitable, use a little chopped coriander, mint leaves, a lemon wedge, or simple cucumber and tomato slices. The garnish should complement the taste and texture of the main dish."
+          }
+        },
+        {
+          "title": {
+            "bn": "গার্নিশ ব্যবহারের আগে পরিষ্কার করা",
+            "en": "Wash Garnishes Before Use"
+          },
+          "text": {
+            "bn": "ধনেপাতা, পুদিনা, শসা, টমেটো বা লেবুর মতো কাঁচা গার্নিশ ব্যবহারের আগে নিরাপদ পানযোগ্য প্রবাহমান পানিতে ভালোভাবে ধুয়ে নিন। সাবান বা ডিটারজেন্ট দিয়ে ফলমূল ও শাকসবজি ধোবেন না। ধোয়ার পর পরিষ্কার পাত্রে রাখুন এবং হাত দিয়ে অপ্রয়োজনীয়ভাবে স্পর্শ করা এড়িয়ে চলুন।",
+            "en": "Wash raw garnishes such as coriander, mint, cucumber, tomatoes, and lemons thoroughly under safe running drinking water before use. Do not use soap or detergent to wash fruits and vegetables. After washing, place them in a clean container and avoid unnecessary handling."
           }
         },
         {
           "title": {
             "bn": "খাওয়ার সুবিধাকে প্রাধান্য দেওয়া",
-            "en": "Put ease of eating first"
+            "en": "Put Ease of Eating First"
           },
           "text": {
             "bn": "খুব জটিল বা অপ্রয়োজনীয় সাজসজ্জা দিয়ে খাবার ঢেকে ফেলবেন না। যিনি খাবার খাবেন, তিনি যেন সহজে চামচ, হাত বা কাঁটাচামচ দিয়ে খাবার নিতে পারেন, সেদিকে খেয়াল রাখুন।",
-            "en": "Don't cover the food with elaborate or unnecessary decoration. Make sure the person eating can easily pick up the food with a spoon, their hand or a fork."
+            "en": "Don't cover the food with elaborate or unnecessary decoration. Make sure the person eating can easily pick up the food with a spoon, their hand, or a fork."
           }
         },
         {
           "title": {
-            "bn": "প্রয়োজনীয় অনুষঙ্গ হাতের কাছে রাখা",
-            "en": "Keep the essentials close at hand"
+            "bn": "আলাদা সার্ভিং চামচ ও প্রয়োজনীয় অনুষঙ্গ রাখা",
+            "en": "Use Separate Serving Spoons and Keep Essentials Ready"
           },
           "text": {
-            "bn": "খাবারের সঙ্গে চামচ, সার্ভিং চামচ, পানি বা টিস্যু/ন্যাপকিন আগে থেকেই গুছিয়ে রাখলে পরিবেশনের সময় তাড়াহুড়ো হয় না।",
-            "en": "If you arrange the spoons, serving spoons, water and tissues or napkins in advance, there is no rush at serving time."
+            "bn": "প্রতিটি পদের জন্য আলাদা পরিষ্কার সার্ভিং চামচ বা পরিবেশনকারী সরঞ্জাম রাখুন। একটি পদের চামচ অন্য পদে ব্যবহার করবেন না, বিশেষ করে কাঁচা বা অ্যালার্জি সৃষ্টিকারী উপাদানের সংস্পর্শ এড়াতে। খাবারের সঙ্গে প্রয়োজনীয় চামচ, পানি ও টিস্যু বা ন্যাপকিন আগে থেকেই গুছিয়ে রাখুন।",
+            "en": "Provide a separate clean serving spoon or utensil for each dish. Do not use the spoon from one dish in another, especially to avoid transferring raw food residues or potential allergens. Arrange the necessary spoons, water, and tissues or napkins in advance."
           }
         }
       ]
@@ -127,28 +138,35 @@
     {
       "title": {
         "bn": "সাধারণ ভুল এড়ানো",
-        "en": "Common mistakes to avoid"
+        "en": "Common Mistakes to Avoid"
       },
       "points": [
         {
           "title": null,
           "text": {
-            "bn": "খুব আগে থেকেই প্লেটে খাবার বেড়ে রেখে দিলে খাবার ঠান্ডা হয়ে যেতে পারে বা শুকিয়ে যেতে পারে।",
-            "en": "If you plate the food too far ahead of time, it can turn cold or dry out."
+            "bn": "খুব আগে থেকেই প্লেটে খাবার বেড়ে রেখে দিলে খাবার ঠান্ডা হয়ে যেতে পারে বা শুকিয়ে যেতে পারে। গরম খাবার গরম এবং ঠান্ডা খাবার ঠান্ডা রাখার ব্যবস্থা করে পরিবেশনের কাছাকাছি সময়ে প্লেটে সাজান।",
+            "en": "If you plate food too far ahead of time, it may become cold or dry. Arrange food close to serving time and make sure hot foods stay hot and cold foods stay cold."
           }
         },
         {
           "title": null,
           "text": {
             "bn": "পাত্রের কিনারা না মুছে সরাসরি টেবিলে দিলে ঝোল বা তেলের ছাপ পড়ে পরিবেশন নষ্ট হতে পারে।",
-            "en": "If you put dishes straight on the table without wiping the rims, gravy or oil marks can spoil the presentation."
+            "en": "If you put dishes straight on the table without wiping their rims, gravy or oil marks can spoil the presentation."
           }
         },
         {
           "title": null,
           "text": {
             "bn": "সাজানোর জন্য অতিরিক্ত বা অপ্রয়োজনীয় উপকরণ ব্যবহার করলে খাবারের স্বাভাবিক রূপ ও রুচি নষ্ট হতে পারে।",
-            "en": "Using too many or unnecessary ingredients for decoration can spoil the natural look and taste of the food."
+            "en": "Using too many or unnecessary ingredients for decoration can spoil the natural look and appeal of the food."
+          }
+        },
+        {
+          "title": null,
+          "text": {
+            "bn": "খাবার পরিবেশনের পর অবশিষ্ট রান্না করা খাবার দীর্ঘ সময় টেবিলে ফেলে রাখবেন না। সাধারণত রান্নার বা পরিবেশনের ২ ঘণ্টার মধ্যে অবশিষ্ট খাবার ফ্রিজে রাখুন। পরিবেশের তাপমাত্রা ৩২° সেলসিয়াসের বেশি হলে ১ ঘণ্টার মধ্যে ফ্রিজে রাখুন। খাবার দ্রুত ঠান্ডা হওয়ার জন্য অল্প গভীর ও ঢাকনাযুক্ত পাত্র ব্যবহার করুন।",
+            "en": "Do not leave leftover cooked food on the table for too long after serving. Refrigerate leftovers within 2 hours of cooking or serving. If the surrounding temperature is above 32°C (90°F), refrigerate them within 1 hour. Use shallow, covered containers to help the food cool quickly."
           }
         }
       ]
