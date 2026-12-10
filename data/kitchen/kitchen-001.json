@@ -1,3 +1,4 @@
+
 {
   "schema_version": "1.0",
   "id": "kitchen-001",
@@ -42,8 +43,8 @@
             "en": "Wipe up water and oil splashes"
           },
           "text": {
-            "bn": "চুলার পাশে বা কাউন্টারটপে তেল বা পানি পড়লে শুকিয়ে শক্ত হওয়ার আগেই ভেজা কাপড় বা স্পঞ্জের সাথে সামান্য ডিশ ওয়াশ লাগিয়ে নিয়ে মুছে নিন। ব্যবহৃত কাপড়টা অন্য কাজে ব্যবহার করবেন না। বরং এই কাজের জন্য নির্দিষ্ট রাখবেন।",
-            "en": "If oil or water spills near the stove or on the countertop, wipe it up before it dries and hardens, using a damp cloth or sponge with a little dish wash. Don't use that cloth for other tasks; keep it just for this job."
+            "bn": "চুলার পাশে বা কাউন্টারটপে তেল বা পানি পড়লে শুকিয়ে শক্ত হওয়ার আগেই ভেজা কাপড় বা স্পঞ্জে সামান্য ডিশওয়াশিং লিকুইড নিয়ে মুছে নিন। কাঁচা মাছ-মাংস পরিষ্কার করার জন্য আলাদা কাপড় রাখুন এবং সেই কাপড় অন্য কাজে ব্যবহার করবেন না।",
+            "en": "If oil or water spills near the stove or on the countertop, wipe it up before it dries, using a damp cloth or sponge with a little dishwashing liquid. Keep a separate cloth for cleaning up after handling raw fish or meat, and do not use that cloth for other tasks."
           }
         }
       ]
@@ -60,8 +61,8 @@
             "en": "The stove and its surroundings"
           },
           "text": {
-            "bn": "চুলা বন্ধ করার পর ঠান্ডা হওয়ার সুযোগ দিন; হালকা গরম বা ঠান্ডা অবস্থায় জমা দাগ বা ছিটা নরম কাপড় ও হালকা ডিশ ওয়াশ সাবান/ডিটারজেন্ট দিয়ে মুছে পরিষ্কার করুন।",
-            "en": "After turning off the stove, let it cool down. While it is slightly warm or cold, wipe away stains and splashes with a soft cloth and a mild dish wash soap or detergent."
+            "bn": "চুলা বন্ধ করার পর সম্পূর্ণ ঠান্ডা হওয়া পর্যন্ত অপেক্ষা করুন। ঠান্ডা হলে নরম কাপড় ও সামান্য ডিশওয়াশিং লিকুইড বা উপযুক্ত ক্লিনার দিয়ে জমে থাকা দাগ ও ছিটা মুছে পরিষ্কার করুন। গরম বা হালকা গরম চুলায় ভেজা কাপড় ব্যবহার করবেন না।",
+            "en": "After turning off the stove, wait until it has cooled completely. Once cool, wipe away stains and splashes with a soft cloth and a little dishwashing liquid or a suitable cleaner. Do not use a wet cloth on a hot or warm stove."
           }
         },
         {
@@ -70,8 +71,8 @@
             "en": "Pots, pans and utensils"
           },
           "text": {
-            "bn": "পোড়া বা লেগে থাকা খাবার থাকলে কড়াই বা হাঁড়িতে অল্প পানি (প্রয়োজনে সামান্য সাবান বা গরম পানি) ভিজিয়ে রাখুন, তারপর ধুয়ে নিন। এতে ঘষে পরিষ্কার করতে কম সময় লাগে।",
-            "en": "If there is burnt or stuck-on food, soak the pan or pot with a little water (add a little soap or hot water if needed), then wash it. This way it takes less time to scrub clean."
+            "bn": "পোড়া বা লেগে থাকা খাবার থাকলে কড়াই বা হাঁড়িতে অল্প পানি ও প্রয়োজনে সামান্য ডিশওয়াশিং লিকুইড দিয়ে ভিজিয়ে রাখুন। এরপর উপযুক্তভাবে ধুয়ে নিন। এতে ঘষে পরিষ্কার করতে কম সময় লাগে।",
+            "en": "If there is burnt or stuck-on food, soak the pan or pot with a little water and, if needed, a little dishwashing liquid. Then wash it properly. This reduces the time and effort needed for scrubbing."
           }
         },
         {
@@ -80,8 +81,18 @@
             "en": "Countertop and sink"
           },
           "text": {
-            "bn": "কাউন্টার মুছে নেওয়ার পর সিঙ্কের খাবারের কণা ফেলে দিন এবং জমে থাকা বাসন ধুয়ে সিঙ্ক পরিষ্কার রাখুন।",
-            "en": "After wiping the counter, clear the food particles out of the sink, wash any piled-up dishes, and keep the sink clean."
+            "bn": "কাউন্টার মুছে নেওয়ার পর সিঙ্কের খাবারের কণা ফেলে দিন এবং জমে থাকা বাসন ধুয়ে সিঙ্ক পরিষ্কার রাখুন। কাঁচা মাছ-মাংসের সংস্পর্শে আসা সিঙ্ক ও আশপাশের পৃষ্ঠ ভালোভাবে পরিষ্কার করুন।",
+            "en": "After wiping the counter, clear food particles from the sink, wash any piled-up dishes, and keep the sink clean. Thoroughly clean the sink and nearby surfaces that have come into contact with raw fish or meat."
+          }
+        },
+        {
+          "title": {
+            "bn": "রান্না করা খাবার নিরাপদে সংরক্ষণ",
+            "en": "Store cooked food safely"
+          },
+          "text": {
+            "bn": "রান্না করা খাবার ঘরের তাপমাত্রায় দীর্ঘ সময় ফেলে রাখবেন না। রান্না বা পরিবেশনের পর দুই ঘণ্টার মধ্যে অবশিষ্ট খাবার পরিষ্কার, অগভীর ও ঢাকনাযুক্ত পাত্রে ভাগ করে ফ্রিজে রাখুন। পরিবেশের তাপমাত্রা ৩২° সেলসিয়াসের বেশি হলে এক ঘণ্টার মধ্যে ফ্রিজে রাখুন।",
+            "en": "Do not leave cooked food at room temperature for too long. Refrigerate leftovers within two hours of cooking or serving, divided into clean, shallow, covered containers. If the surrounding temperature is above 32°C (90°F), refrigerate them within one hour."
           }
         }
       ]
