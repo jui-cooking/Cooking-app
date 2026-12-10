@@ -1,3 +1,4 @@
+
 {
   "chapters": [
     {
@@ -5,7 +6,10 @@
       "order": 1,
       "icon": "🍽️",
       "title": { "bn": "রেসিপি", "en": "Recipes" },
-      "description": { "bn": "সব খাবারের রেসিপি, সার্চ ও ক্যাটাগরি", "en": null },
+      "description": {
+        "bn": "সব খাবারের রেসিপি, সার্চ ও ক্যাটাগরি",
+        "en": "Browse recipes by category and search for dishes"
+      },
       "type": "recipes",
       "path": "data/recipes/"
     },
@@ -14,7 +18,10 @@
       "order": 2,
       "icon": "🔪",
       "title": { "bn": "প্রস্তুতির গাইড", "en": "Preparation Guides" },
-      "description": { "bn": "পরিষ্কার, কাটা ও উপকরণ প্রস্তুতি", "en": null },
+      "description": {
+        "bn": "পরিষ্কার, কাটা ও উপকরণ প্রস্তুতি",
+        "en": "Guides for cleaning, cutting, and preparing ingredients"
+      },
       "type": "guides",
       "path": "data/guides/"
     },
@@ -23,7 +30,10 @@
       "order": 3,
       "icon": "💡",
       "title": { "bn": "রান্নার টিপস", "en": "Cooking Tips" },
-      "description": { "bn": "দ্রুত ও সহজ রান্নার কৌশল", "en": null },
+      "description": {
+        "bn": "দ্রুত ও সহজ রান্নার কৌশল",
+        "en": "Quick and practical tips for easier cooking"
+      },
       "type": "tips",
       "path": "data/tips/"
     },
@@ -32,7 +42,10 @@
       "order": 4,
       "icon": "🧹",
       "title": { "bn": "রান্নাঘর ও গোছানো", "en": "Kitchen Management" },
-      "description": { "bn": "পরিষ্কার, পরিকল্পনা ও ব্যবস্থাপনা", "en": null },
+      "description": {
+        "bn": "পরিষ্কার, পরিকল্পনা ও ব্যবস্থাপনা",
+        "en": "Kitchen cleaning, planning, and organization"
+      },
       "type": "guides",
       "path": "data/kitchen/"
     },
@@ -41,7 +54,10 @@
       "order": 5,
       "icon": "🍱",
       "title": { "bn": "পরিবেশন ও সাজানো", "en": "Serving & Presentation" },
-      "description": { "bn": "খাবার সাজানো, প্লেটিং ও পরিবেশনের নিয়ম", "en": null },
+      "description": {
+        "bn": "খাবার সাজানো, প্লেটিং ও পরিবেশনের নিয়ম",
+        "en": "Food arrangement, plating, and serving tips"
+      },
       "type": "guides",
       "path": "data/serving/"
     }
