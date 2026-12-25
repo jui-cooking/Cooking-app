@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "id": "fish-freshness",
+  "title": {
+    "bn": "বাজারে সতেজ মাছ চেনার উপায়",
+    "en": "How to Identify Fresh Fish at the Market"
+  },
+  "category_id": "fish-seafood",
+  "sections": [
+    {
+      "id": "introduction",
+      "title": {
+        "bn": "ভূমিকা",
+        "en": "Introduction"
+      },
+      "points": [
+        {
+          "bn": "বাজার থেকে মাছ কেনার সময় সতেজ মাছ চেনা খুব গুরুত্বপূর্ণ। মাছ দেখতে সুন্দর হলেই সেটি সতেজ হবে এমন নয়। মাছের চোখ, ফুলকা, গন্ধ, শরীর, আঁশ ও সংরক্ষণের অবস্থা দেখে মাছ কতটা সতেজ তা বোঝা যায়।",
+          "en": "Identifying fresh fish is very important when buying fish at the market. A fish does not necessarily stay fresh just because it looks attractive. You can assess its freshness by checking its eyes, gills, smell, body, scales, skin, and storage conditions."
+        }
+      ]
+    },
+    {
+      "id": "check-the-eyes",
+      "title": {
+        "bn": "মাছের চোখ দেখুন",
+        "en": "Check the Fish’s Eyes"
+      },
+      "points": [
+        {
+          "bn": "সতেজ মাছের চোখ সাধারণত পরিষ্কার, উজ্জ্বল ও কিছুটা স্বচ্ছ দেখায়।",
+          "en": "The eyes of fresh fish are usually clear, bright, and somewhat translucent."
+        },
+        {
+          "bn": "চোখ স্বাভাবিকভাবে সামান্য উঁচু বা ভরাট থাকতে পারে।",
+          "en": "The eyes may naturally look slightly raised or full."
+        },
+        {
+          "bn": "মাছের চোখ ঘোলা, অতিরিক্ত বসে যাওয়া বা শুকনো দেখালে সেটি পুরোনো হওয়ার লক্ষণ হতে পারে।",
+          "en": "Cloudy, deeply sunken, or dry-looking eyes may indicate that the fish is no longer fresh."
+        },
+        {
+          "bn": "কেনার আগে মাছের দুই চোখ ভালোভাবে দেখে নিন।",
+          "en": "Examine both eyes carefully before buying the fish."
+        }
+      ]
+    },
+    {
+      "id": "check-the-gills",
+      "title": {
+        "bn": "ফুলকা পরীক্ষা করুন",
+        "en": "Examine the Gills"
+      },
+      "points": [
+        {
+          "bn": "সতেজ মাছের ফুলকা সাধারণত লালচে বা গোলাপি হয়।",
+          "en": "The gills of fresh fish are generally reddish or pink."
+        },
+        {
+          "bn": "ফুলকা স্বাভাবিকভাবে আর্দ্র থাকবে।",
+          "en": "The gills should be naturally moist."
+        },
+        {
+          "bn": "ফুলকা ধূসর, বাদামি বা অতিরিক্ত বিবর্ণ দেখালে সতর্ক হোন।",
+          "en": "Be cautious if the gills look grey, brown, or unusually discoloured."
+        },
+        {
+          "bn": "ফুলকার ভেতরে অতিরিক্ত পিচ্ছিল পদার্থ বা অস্বাভাবিক ময়লা আছে কি না দেখুন।",
+          "en": "Check whether there is excessive slimy material or unusual dirt inside the gills."
+        },
+        {
+          "bn": "বিক্রেতার অনুমতি নিয়ে ফুলকা তুলে পরীক্ষা করুন।",
+          "en": "With the seller’s permission, gently lift the gill cover and examine the gills."
+        }
+      ]
+    },
+    {
+      "id": "check-the-smell",
+      "title": {
+        "bn": "মাছের গন্ধ বুঝুন",
+        "en": "Check the Smell"
+      },
+      "points": [
+        {
+          "bn": "সতেজ মাছের গন্ধ সাধারণত হালকা ও স্বাভাবিক জলজ গন্ধের মতো হয়।",
+          "en": "Fresh fish usually has a mild, natural, water-like smell."
+        },
+        {
+          "bn": "মাছ থেকে তীব্র পচা, টক বা অ্যামোনিয়ার মতো গন্ধ এলে সেটি কিনবেন না।",
+          "en": "Do not buy fish that has a strong rotten, sour, or ammonia-like smell."
+        },
+        {
+          "bn": "মাছের স্বাভাবিক গন্ধ এবং নষ্ট মাছের দুর্গন্ধের মধ্যে পার্থক্য বোঝার চেষ্টা করুন।",
+          "en": "Learn to distinguish the natural smell of fish from the unpleasant odour of spoiled fish."
+        },
+        {
+          "bn": "শুধু মসলা, লেবু বা অন্য কোনো গন্ধ দিয়ে মাছের সতেজতা বিচার করবেন না।",
+          "en": "Do not judge freshness based only on spices, lemon, or any other added smell."
+        }
+      ]
+    },
+    {
+      "id": "check-the-body",
+      "title": {
+        "bn": "মাছের শরীর পরীক্ষা করুন",
+        "en": "Examine the Fish’s Body"
+      },
+      "points": [
+        {
+          "bn": "সতেজ মাছের শরীর সাধারণত দৃঢ় ও ভরাট থাকে।",
+          "en": "The body of fresh fish is generally firm and full."
+        },
+        {
+          "bn": "আঙুল দিয়ে খুব হালকাভাবে চাপ দিলে মাছের মাংস আবার আগের অবস্থায় ফিরে আসার প্রবণতা থাকবে।",
+          "en": "When you press the flesh very gently with a finger, it should tend to spring back to its original shape."
+        },
+        {
+          "bn": "চাপ দেওয়ার পর দেবে যাওয়া অংশ দীর্ঘ সময় থেকে গেলে মাছটি পুরোনো হতে পারে।",
+          "en": "If the dent remains for a long time after pressing, the fish may be old."
+        },
+        {
+          "bn": "মাছের শরীর অতিরিক্ত নরম, থেঁতলানো বা পিচ্ছিল হলে সতর্ক থাকুন।",
+          "en": "Be cautious if the fish feels excessively soft, crushed, or slimy."
+        },
+        {
+          "bn": "মাছের পেট অস্বাভাবিকভাবে ফুলে আছে বা ফেটে গেছে কি না দেখুন।",
+          "en": "Check whether the belly is unusually swollen or split open."
+        }
+      ]
+    },
+    {
+      "id": "check-scales-and-skin",
+      "title": {
+        "bn": "মাছের আঁশ ও চামড়া দেখুন",
+        "en": "Check the Scales and Skin"
+      },
+      "points": [
+        {
+          "bn": "সতেজ মাছের আঁশ সাধারণত শরীরের সঙ্গে ভালোভাবে লেগে থাকে।",
+          "en": "The scales of fresh fish usually remain firmly attached to the body."
+        },
+        {
+          "bn": "আঁশে স্বাভাবিক উজ্জ্বলতা থাকতে পারে।",
+          "en": "The scales may have a natural shine."
+        },
+        {
+          "bn": "চামড়া অতিরিক্ত শুকনো বা বিবর্ণ হয়ে যাবে না।",
+          "en": "The skin should not become excessively dry or discoloured."
+        },
+        {
+          "bn": "অস্বাভাবিকভাবে আঁশ উঠে যাচ্ছে কি না পরীক্ষা করুন।",
+          "en": "Check whether the scales are coming off unusually easily."
+        },
+        {
+          "bn": "মাছের শরীরে অস্বাভাবিক দাগ, ক্ষত বা পচনের চিহ্ন আছে কি না দেখুন।",
+          "en": "Look for unusual marks, wounds, or signs of spoilage on the fish."
+        }
+      ]
+    },
+    {
+      "id": "check-storage-conditions",
+      "title": {
+        "bn": "মাছ কীভাবে রাখা হয়েছে দেখুন",
+        "en": "Check How the Fish Has Been Stored"
+      },
+      "points": [
+        {
+          "bn": "মাছ বরফের ওপর বা পর্যাপ্ত ঠান্ডা পরিবেশে রাখা হয়েছে কি না দেখুন।",
+          "en": "Check whether the fish is kept on ice or in a sufficiently cold environment."
+        },
+        {
+          "bn": "মাছ দীর্ঘ সময় সরাসরি রোদ বা গরমের মধ্যে রাখা হলে সেটি কেনা এড়িয়ে চলুন।",
+          "en": "Avoid buying fish that has been left in direct sunlight or heat for a long time."
+        },
+        {
+          "bn": "বরফ গলে মাছ দীর্ঘ সময় পানিতে ডুবে আছে কি না খেয়াল করুন।",
+          "en": "Notice whether the ice has melted and the fish has been sitting submerged in water for a long time."
+        },
+        {
+          "bn": "একই জায়গায় অনেক মাছ স্তূপ করে রাখা হলে নিচের মাছগুলোও পরীক্ষা করুন।",
+          "en": "If many fish are piled together, inspect the fish underneath as well."
+        },
+        {
+          "bn": "মাছের সতেজতা শুধু বাহ্যিক চেহারা দিয়ে নয়, সেটি কীভাবে সংরক্ষণ করা হয়েছে তা দেখেও বিচার করুন।",
+          "en": "Assess freshness not only by appearance but also by how the fish has been stored."
+        }
+      ]
+    },
+    {
+      "id": "local-fish-tips",
+      "title": {
+        "bn": "দেশি মাছ কেনার সময় বিশেষ পরামর্শ",
+        "en": "Special Tips for Buying Local Fish"
+      },
+      "points": [
+        {
+          "bn": "ছোট দেশি মাছ কেনার সময় প্রতিটি মাছের চোখ, গন্ধ ও শরীরের অবস্থা যতটা সম্ভব পরীক্ষা করুন।",
+          "en": "When buying small local fish, check the eyes, smell, and condition of each fish as far as possible."
+        },
+        {
+          "bn": "শিং, মাগুর, কৈ বা তেলাপিয়ার মতো মাছের ক্ষেত্রে মাছের স্বাভাবিক নড়াচড়া ও শরীরের অবস্থা খেয়াল করুন।",
+          "en": "For fish such as shing, magur, koi, or tilapia, pay attention to their natural movement and body condition."
+        },
+        {
+          "bn": "জীবিত মাছ হলেই যে সেটি সম্পূর্ণ নিরাপদ বা ভালো অবস্থায় আছে, তা ধরে নেবেন না।",
+          "en": "Do not assume that a live fish is automatically completely safe or in good condition."
+        },
+        {
+          "bn": "মাছের শরীরে অস্বাভাবিক ক্ষত বা পচনের লক্ষণ থাকলে এড়িয়ে চলুন।",
+          "en": "Avoid fish with unusual wounds or signs of spoilage on the body."
+        }
+      ]
+    },
+    {
+      "id": "keep-in-mind",
+      "title": {
+        "bn": "মনে রাখবেন",
+        "en": "Keep in Mind"
+      },
+      "points": [
+        {
+          "bn": "মাছের চোখ, ফুলকা, গন্ধ ও শরীর—সবগুলো বিষয় একসঙ্গে পরীক্ষা করুন।",
+          "en": "Check the fish’s eyes, gills, smell, and body together."
+        },
+        {
+          "bn": "একটি লক্ষণ দেখে মাছ সতেজ কি না নিশ্চিত হওয়া যায় না।",
+          "en": "One sign alone cannot confirm whether a fish is fresh."
+        },
+        {
+          "bn": "মাছের স্বাভাবিক বৈশিষ্ট্য প্রজাতিভেদে কিছুটা আলাদা হতে পারে।",
+          "en": "The normal characteristics of fish may vary somewhat by species."
+        },
+        {
+          "bn": "সন্দেহজনক গন্ধ বা পচনের লক্ষণ থাকলে মাছটি কিনবেন না।",
+          "en": "Do not buy fish if it has a suspicious smell or signs of spoilage."
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "bn": "শেষ কথা",
+        "en": "Final Note"
+      },
+      "points": [
+        {
+          "bn": "ভালো ও সতেজ মাছ কেনার জন্য বাজারে একটু সময় নিয়ে মাছ পরীক্ষা করা জরুরি। চোখ, ফুলকা, গন্ধ, শরীর ও সংরক্ষণের অবস্থা ভালোভাবে দেখে মাছ কিনলে ভালো মানের মাছ বেছে নেওয়া সহজ হবে।",
+          "en": "It is important to take a little time at the market to examine fish before buying. Carefully checking the eyes, gills, smell, body, and storage conditions will make it easier to choose good-quality, fresh fish."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "bn": "বাজার থেকে মাছ কেনার সময় চোখ, ফুলকা, গন্ধ, শরীর, আঁশ ও সংরক্ষণের অবস্থা দেখে মাছের সতেজতা বোঝার ব্যবহারিক নির্দেশিকা।",
+    "en": "A practical guide to assessing fish freshness at the market by checking the eyes, gills, smell, body, scales, skin, and storage conditions."
+  }
+}
