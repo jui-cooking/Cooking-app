@@ -85,3 +85,14 @@ header{padding:0}
 .acc-head .thumb img{width:100%;height:100%;object-fit:cover}
 .acc-head .thumb+span{flex:1;text-align:left}
 .acc.open>.acc-head .thumb{display:none}
+/* v3: AI Chef card keeps its own layout; no arrow on coming-soon chapters */
+.chapter-card.ai-card{padding:12px;align-items:flex-start}
+.ai-card>:first-child{position:static;transform:none}
+.ai-card .soon-badge{white-space:nowrap;padding:3px 8px;font-size:11px}
+.chapter-card strong small{white-space:nowrap}
+.chapter-card:has(strong small) .arr{display:none}
+/* v4: picture fades into the card, like the mockup */
+.chapter-card:not(.ai-card){background-color:#fbf0dd!important;padding:10px 3px 22px 45%}
+.chapter-card:not(.ai-card)::before{width:70%;-webkit-mask-image:linear-gradient(90deg,#000 45%,transparent 96%);mask-image:linear-gradient(90deg,#000 45%,transparent 96%)}
+.chapter-card:not(.ai-card) strong{font-size:13px;text-shadow:0 0 6px #fbf0dd,0 0 6px #fbf0dd,0 0 3px #fbf0dd}
+.chapter-card .arr{width:24px;height:24px;right:6px;bottom:6px}
