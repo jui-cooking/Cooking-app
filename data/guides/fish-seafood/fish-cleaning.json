@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "id": "fish-cleaning",
+  "title": {
+    "bn": "মাছের আঁশ ও পেট পরিষ্কার করার নিয়ম",
+    "en": "How to Remove Fish Scales and Clean the Belly"
+  },
+  "category_id": "fish-seafood",
+  "summary": {
+    "bn": "রুই, কাতলা, তেলাপিয়া ও সিলভার কার্পের মতো আঁশযুক্ত মাছের আঁশ ছাড়ানো, পেটের নাড়িভুঁড়ি ও ফুলকা পরিষ্কার করা এবং রান্নার আগে মাছ পরীক্ষা করার ব্যবহারিক নির্দেশিকা।",
+    "en": "A practical guide to scaling fish such as rohu, catla, tilapia, and silver carp, removing the entrails and gills, and checking the fish before cooking."
+  },
+  "sections": [
+    {
+      "id": "prepare-tools",
+      "title": {
+        "bn": "মাছ পরিষ্কারের আগে যা প্রস্তুত রাখবেন",
+        "en": "Prepare Before Cleaning the Fish"
+      },
+      "points": [
+        {
+          "bn": "মাছ রাখার জন্য একটি পরিষ্কার পাত্র প্রস্তুত রাখুন।",
+          "en": "Keep a clean container ready for the fish."
+        },
+        {
+          "bn": "মাছ কাটার উপযোগী ধারালো ছুরি এবং আঁশ ছাড়ানোর যন্ত্র বা উপযুক্ত ছুরি রাখুন।",
+          "en": "Keep a sharp fish-cutting knife and a fish scaler or suitable knife ready."
+        },
+        {
+          "bn": "পরিষ্কার কাটিং বোর্ড ও নিরাপদ পানি কাছে রাখুন।",
+          "en": "Keep a clean cutting board and safe water nearby."
+        },
+        {
+          "bn": "মাছের বর্জ্য ফেলার জন্য ঢাকনাযুক্ত পাত্র রাখুন।",
+          "en": "Keep a covered container ready for fish waste."
+        },
+        {
+          "bn": "মাছ পরিষ্কারের জন্য ব্যবহৃত কাটিং বোর্ড ও ছুরি অন্য খাবারের প্রস্তুতির আগে ভালোভাবে পরিষ্কার করুন।",
+          "en": "Clean the cutting board and knife thoroughly before using them to prepare other foods."
+        }
+      ]
+    },
+    {
+      "id": "remove-scales",
+      "title": {
+        "bn": "মাছের আঁশ ছাড়ানোর নিয়ম",
+        "en": "How to Remove Fish Scales"
+      },
+      "points": [
+        {
+          "bn": "রুই, কাতলা ও তেলাপিয়ার মতো আঁশযুক্ত মাছের আঁশ পরিষ্কার করতে হয়।",
+          "en": "Scales need to be removed from scaled fish such as rohu, catla, and tilapia."
+        },
+        {
+          "bn": "মাছটি পরিষ্কার কাটিং বোর্ডের ওপর স্থিরভাবে রাখুন।",
+          "en": "Place the fish securely on a clean cutting board."
+        },
+        {
+          "bn": "লেজের দিক থেকে মাথার দিকে আঁশ ছাড়ান।",
+          "en": "Remove the scales by working from the tail toward the head."
+        },
+        {
+          "bn": "ছুরি বা আঁশ ছাড়ানোর যন্ত্র দিয়ে ধীরে ধীরে কাজ করুন।",
+          "en": "Work slowly with a knife or fish scaler."
+        },
+        {
+          "bn": "মাছের পেট, পাখনা ও মাথার আশপাশের ছোট আঁশগুলোও পরিষ্কার করুন।",
+          "en": "Also remove the smaller scales around the belly, fins, and head."
+        },
+        {
+          "bn": "মাছের শরীরের দুই পাশ ভালোভাবে পরীক্ষা করুন, যাতে কোনো আঁশ অবশিষ্ট না থাকে।",
+          "en": "Check both sides of the fish carefully to make sure no scales remain."
+        },
+        {
+          "bn": "আঁশ ছাড়ানোর সময় মাছ যেন হাত থেকে পিছলে না যায়। ছুরি নিজের শরীরের দিকে চালাবেন না।",
+          "en": "Make sure the fish does not slip while scaling it. Never move the knife toward your body."
+        }
+      ]
+    },
+    {
+      "id": "clean-belly",
+      "title": {
+        "bn": "মাছের পেট পরিষ্কার করার নিয়ম",
+        "en": "How to Clean the Fish Belly"
+      },
+      "points": [
+        {
+          "bn": "মাছের পেটের নিচের অংশে মাথার দিক থেকে পায়ুপথের দিকে সাবধানে কাটুন।",
+          "en": "Carefully make an incision along the underside of the fish, from near the head toward the vent."
+        },
+        {
+          "bn": "পেটের ভেতরের নাড়িভুঁড়ি বের করে ফেলুন।",
+          "en": "Remove the entrails from the belly cavity."
+        },
+        {
+          "bn": "পেটের ভেতরে থাকা জমাট রক্ত পরিষ্কার করুন।",
+          "en": "Remove any clotted blood inside the belly cavity."
+        },
+        {
+          "bn": "পেটের ভেতরের কালচে আবরণ থাকলে সাবধানে সরিয়ে ফেলুন।",
+          "en": "Carefully remove the dark membrane inside the belly if present."
+        },
+        {
+          "bn": "পেটের ভেতরে কোনো অবশিষ্ট অংশ রয়ে গেছে কি না পরীক্ষা করুন।",
+          "en": "Check that no unwanted material remains inside the belly cavity."
+        },
+        {
+          "bn": "মাছের পিত্তথলি যেন না ফেটে যায়। এটি ফেটে গেলে পিত্তের কারণে মাছের মাংসে তেতো স্বাদ চলে আসতে পারে।",
+          "en": "Avoid puncturing the gallbladder. If it bursts, bile may give the fish flesh a bitter taste."
+        }
+      ]
+    },
+    {
+      "id": "remove-gills",
+      "title": {
+        "bn": "মাছের ফুলকা পরিষ্কার করার নিয়ম",
+        "en": "How to Remove the Gills"
+      },
+      "points": [
+        {
+          "bn": "মাছের মাথার দুই পাশের ফুলকার ঢাকনা খুলুন।",
+          "en": "Open the gill covers on both sides of the fish's head."
+        },
+        {
+          "bn": "ফুলকার সঙ্গে যুক্ত অংশ সাবধানে আলাদা করুন।",
+          "en": "Carefully loosen the parts connecting the gills."
+        },
+        {
+          "bn": "দুই পাশের ফুলকা সম্পূর্ণ বের করে ফেলুন।",
+          "en": "Remove the gills completely from both sides."
+        },
+        {
+          "bn": "ফুলকার ভেতরে কোনো অংশ অবশিষ্ট আছে কি না দেখে নিন।",
+          "en": "Check that no gill material remains inside."
+        },
+        {
+          "bn": "ফুলকা পরিষ্কার না করলে মাছের গন্ধ ও রান্নার মানে প্রভাব পড়তে পারে।",
+          "en": "Leaving the gills in may affect the fish's smell and the quality of the cooked dish."
+        }
+      ]
+    },
+    {
+      "id": "clean-dark-membrane",
+      "title": {
+        "bn": "মাছের পেটের কালচে আবরণ পরিষ্কার করা",
+        "en": "Clean the Dark Membrane Inside the Belly"
+      },
+      "points": [
+        {
+          "bn": "কিছু মাছের পেটের ভেতরের দিকে কালচে বা গাঢ় রঙের আবরণ দেখা যায়।",
+          "en": "Some fish have a dark or blackish membrane along the inside of the belly."
+        },
+        {
+          "bn": "মাছের পেটের ভেতরে থাকা অস্বাভাবিক জমাট রক্ত ও ময়লা সরিয়ে ফেলুন।",
+          "en": "Remove any unusual clotted blood and debris inside the belly."
+        },
+        {
+          "bn": "কালচে আবরণ থাকলে প্রয়োজন অনুযায়ী আলতোভাবে পরিষ্কার করুন।",
+          "en": "If a dark membrane is present, gently clean it away as needed."
+        },
+        {
+          "bn": "পরিষ্কারের সময় মাছের মাংস যেন অযথা ক্ষতিগ্রস্ত না হয়।",
+          "en": "Avoid damaging the fish flesh unnecessarily while cleaning."
+        }
+      ]
+    },
+    {
+      "id": "trim-fins",
+      "title": {
+        "bn": "মাছের পাখনা ও অপ্রয়োজনীয় অংশ পরিষ্কার করা",
+        "en": "Trim Fins and Unwanted Parts"
+      },
+      "points": [
+        {
+          "bn": "মাছের ধরন ও রান্নার প্রয়োজন অনুযায়ী পাখনা ও লেজের কিছু অংশ ছাঁটাই করা যায়।",
+          "en": "Depending on the type of fish and the recipe, some fins and parts of the tail may be trimmed."
+        },
+        {
+          "bn": "ধারালো ছুরি বা রান্নার কাঁচি ব্যবহার করুন।",
+          "en": "Use a sharp knife or kitchen shears."
+        },
+        {
+          "bn": "পাখনার ধারালো অংশ কাটার সময় সাবধান থাকুন।",
+          "en": "Take care when trimming sharp fin parts."
+        },
+        {
+          "bn": "মাছের মাথা, লেজ বা অন্য অংশ রান্নায় ব্যবহার করতে চাইলে অপ্রয়োজনীয়ভাবে ফেলে দেবেন না।",
+          "en": "If you plan to use the head, tail, or other parts in cooking, do not discard them unnecessarily."
+        },
+        {
+          "bn": "বাংলাদেশের অনেক বাড়িতে মাছের মাথা দিয়ে মুড়িঘণ্ট, ডাল বা বিভিন্ন তরকারি রান্না করা হয়। তাই কোন অংশ ব্যবহার করবেন, তা রান্নার ধরন অনুযায়ী ঠিক করুন।",
+          "en": "In many Bangladeshi homes, fish head is used in dishes such as muri ghonto, lentils, and curries. Decide which parts to keep according to the dish you are preparing."
+        }
+      ]
+    },
+    {
+      "id": "final-check",
+      "title": {
+        "bn": "পরিষ্কারের পর মাছ পরীক্ষা করুন",
+        "en": "Inspect the Fish After Cleaning"
+      },
+      "points": [
+        {
+          "bn": "শরীরে কোনো আঁশ অবশিষ্ট আছে কি না পরীক্ষা করুন।",
+          "en": "Check whether any scales remain on the body."
+        },
+        {
+          "bn": "পেটের ভেতরে নাড়িভুঁড়ি বা রক্ত জমে আছে কি না দেখুন।",
+          "en": "Check for any remaining entrails or pooled blood inside the belly."
+        },
+        {
+          "bn": "ফুলকা সম্পূর্ণ সরানো হয়েছে কি না নিশ্চিত করুন।",
+          "en": "Make sure the gills have been completely removed."
+        },
+        {
+          "bn": "পিত্তথলি ফেটে মাছের কোনো অংশে পিত্ত লেগেছে কি না পরীক্ষা করুন।",
+          "en": "Check whether bile has touched any part of the fish if the gallbladder was punctured."
+        },
+        {
+          "bn": "মাছের শরীরে কোনো ময়লা বা অপ্রয়োজনীয় অংশ রয়ে গেছে কি না দেখে নিন।",
+          "en": "Check whether any dirt or unwanted parts remain on the fish."
+        },
+        {
+          "bn": "পরিষ্কারের পর মাছ ধোয়ার বিস্তারিত পদ্ধতির জন্য “মাছ ধোয়ার সঠিক পদ্ধতি” গাইডটি অনুসরণ করুন।",
+          "en": "For detailed instructions on rinsing the fish after cleaning, follow the separate guide, “The Proper Way to Wash Fish.”"
+        }
+      ]
+    },
+    {
+      "id": "closing-note",
+      "title": {
+        "bn": "শেষ কথা",
+        "en": "Final Note"
+      },
+      "points": [
+        {
+          "bn": "মাছের আঁশ, পেট, ফুলকা ও অন্যান্য অপ্রয়োজনীয় অংশ সঠিকভাবে পরিষ্কার করা ভালো রান্নার একটি গুরুত্বপূর্ণ প্রস্তুতি।",
+          "en": "Properly cleaning the scales, belly, gills, and other unwanted parts is an important step in preparing fish for a good meal."
+        },
+        {
+          "bn": "মাছের ধরন অনুযায়ী পরিষ্কারের পদ্ধতিতে কিছু পার্থক্য থাকতে পারে। একটু যত্ন ও সঠিক পদ্ধতি অনুসরণ করলে মাছ রান্নার জন্য সুন্দরভাবে প্রস্তুত করা যায়।",
+          "en": "Cleaning methods may vary depending on the type of fish. With care and the right method, fish can be prepared properly for cooking."
+        }
+      ]
+    }
+  ]
+}
