@@ -96,3 +96,6 @@ header{padding:0}
 .chapter-card:not(.ai-card)::before{width:70%;-webkit-mask-image:linear-gradient(90deg,#000 45%,transparent 96%);mask-image:linear-gradient(90deg,#000 45%,transparent 96%)}
 .chapter-card:not(.ai-card) strong{font-size:13px;text-shadow:0 0 6px #fbf0dd,0 0 6px #fbf0dd,0 0 3px #fbf0dd}
 .chapter-card .arr{width:24px;height:24px;right:6px;bottom:6px}
+/* v5: smaller text, moved right */
+.chapter-card:not(.ai-card){padding-left:52%}
+.chapter-card:not(.ai-card) strong{font-size:12px}
