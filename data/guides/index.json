@@ -1,13 +1,10 @@
-
 {
   "files": [
     "guide-001.json",
     "guide-002.json",
     "guide-003.json",
-    "fish-seafood/guide-002.json",
     "fish-seafood/fish-freshness.json",
     "fish-seafood/fish-cleaning.json",
     "fish-seafood/fish-washing.json"
   ]
 }
-
