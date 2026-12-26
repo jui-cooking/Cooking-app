@@ -631,3 +631,14 @@ main {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Guide images ---------- */
+.guide-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin: 0 0 14px;
+}
