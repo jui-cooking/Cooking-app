@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "id": "fish-smell",
+  "title": {
+    "bn": "মাছের স্বাভাবিক গন্ধ কমানোর উপায়",
+    "en": "Ways to Reduce the Natural Fishy Smell"
+  },
+  "category_id": "fish-seafood",
+  "summary": {
+    "bn": "মাছের স্বাভাবিক কাঁচা গন্ধ কমাতে লবণ, লেবু, ভিনেগার ও রান্নার মসলা কীভাবে ব্যবহার করবেন, কোন ভুলগুলো এড়াবেন এবং নষ্ট মাছ সম্পর্কে কী সতর্কতা মানবেন তা জানুন।",
+    "en": "Learn how to use salt, lemon, vinegar and cooking spices to reduce the natural raw smell of fish, which mistakes to avoid, and what precautions to take with spoiled fish."
+  },
+  "sections": [
+    {
+      "id": "understand-smell",
+      "title": {
+        "bn": "মাছের গন্ধের কারণ বোঝা",
+        "en": "Understanding Fish Odour"
+      },
+      "points": [
+        {
+          "bn": "মাছের স্বাভাবিক কাঁচা গন্ধ সব সময় নষ্ট হওয়ার লক্ষণ নয়।",
+          "en": "The natural raw smell of fish does not always mean that it has spoiled."
+        },
+        {
+          "bn": "মাছের ধরন, পানি ও সংরক্ষণের অবস্থার কারণে গন্ধের তীব্রতা আলাদা হতে পারে।",
+          "en": "The strength of the smell can vary depending on the fish species, water and storage conditions."
+        },
+        {
+          "bn": "তবে মাছ থেকে পচা, পচা ডিমের মতো বা তীব্র অ্যামোনিয়ার গন্ধ এলে সেটি নষ্ট হওয়ার লক্ষণ হতে পারে।",
+          "en": "However, a rotten, sulphurous or strong ammonia-like smell may indicate that the fish has spoiled."
+        },
+        {
+          "bn": "নষ্ট মাছের গন্ধ কোনো মসলা বা লেবু দিয়ে ঢেকে ব্যবহার করা যাবে না।",
+          "en": "Do not try to mask the smell of spoiled fish with spices or lemon and use it."
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "title": {
+        "bn": "লবণ দিয়ে গন্ধ কমানো",
+        "en": "Reducing Odour with Salt"
+      },
+      "points": [
+        {
+          "bn": "পরিষ্কার করা মাছের টুকরোগুলো একটি পরিষ্কার পাত্রে রাখুন।",
+          "en": "Place the cleaned fish pieces in a clean container."
+        },
+        {
+          "bn": "মাছের পরিমাণ অনুযায়ী অল্প লবণ ছিটিয়ে দিন।",
+          "en": "Sprinkle a small amount of salt according to the quantity of fish."
+        },
+        {
+          "bn": "প্রতিটি টুকরোতে হাত দিয়ে আলতোভাবে লবণ মাখিয়ে দিন।",
+          "en": "Gently rub the salt over each piece by hand."
+        },
+        {
+          "bn": "কয়েক মিনিট রেখে পরিষ্কার পানিতে ধুয়ে নিন।",
+          "en": "Leave for a few minutes, then rinse with clean water."
+        },
+        {
+          "bn": "অতিরিক্ত লবণ ব্যবহার করবেন না। এতে মাছের স্বাভাবিক স্বাদ বদলে যেতে পারে।",
+          "en": "Do not use too much salt, as it can change the fish's natural flavour."
+        }
+      ]
+    },
+    {
+      "id": "lemon",
+      "title": {
+        "bn": "লেবু ব্যবহার",
+        "en": "Using Lemon"
+      },
+      "points": [
+        {
+          "bn": "মাছ পরিষ্কার করার পর টুকরোগুলোর ওপর অল্প লেবুর রস ছড়িয়ে দিন।",
+          "en": "After cleaning the fish, spread a little lemon juice over the pieces."
+        },
+        {
+          "bn": "হাত দিয়ে আলতোভাবে মাখিয়ে নিন।",
+          "en": "Gently rub it over the fish by hand."
+        },
+        {
+          "bn": "অল্প সময় রেখে রান্নার আগে পরিষ্কার পানিতে ধুয়ে নিতে পারেন।",
+          "en": "Leave it briefly and rinse with clean water before cooking, if desired."
+        },
+        {
+          "bn": "বেশি লেবুর রস বা দীর্ঘ সময় ভিজিয়ে রাখবেন না। এতে মাছের স্বাদ ও গঠন বদলে যেতে পারে।",
+          "en": "Do not use too much lemon juice or leave the fish soaking for too long, as this can change its flavour and texture."
+        }
+      ]
+    },
+    {
+      "id": "vinegar",
+      "title": {
+        "bn": "ভিনেগার ব্যবহার",
+        "en": "Using Vinegar"
+      },
+      "points": [
+        {
+          "bn": "প্রয়োজন হলে অল্প খাবার উপযোগী ভিনেগার ব্যবহার করুন।",
+          "en": "If needed, use a small amount of food-grade vinegar."
+        },
+        {
+          "bn": "সামান্য ভিনেগার মাছের গায়ে ছড়িয়ে আলতোভাবে মাখিয়ে দিন।",
+          "en": "Spread a little vinegar over the fish and gently rub it in."
+        },
+        {
+          "bn": "অল্প সময় পর পরিষ্কার পানিতে ধুয়ে নিন।",
+          "en": "After a short time, rinse with clean water."
+        },
+        {
+          "bn": "বেশি ভিনেগার ব্যবহার করলে মাছের স্বাদে টকভাব চলে আসতে পারে।",
+          "en": "Using too much vinegar can make the fish taste sour."
+        },
+        {
+          "bn": "লেবু ও ভিনেগার একসঙ্গে ব্যবহার করার প্রয়োজন নেই।",
+          "en": "There is no need to use lemon and vinegar together."
+        }
+      ]
+    },
+    {
+      "id": "ginger-garlic",
+      "title": {
+        "bn": "আদা ও রসুনের ব্যবহার",
+        "en": "Using Ginger and Garlic"
+      },
+      "points": [
+        {
+          "bn": "আদা ও রসুন বেটে বা পেস্ট করে মাছের সঙ্গে মেশাতে পারেন।",
+          "en": "You can grind or paste ginger and garlic and mix them with the fish."
+        },
+        {
+          "bn": "মাছের ধরন ও রান্নার পরিমাণ অনুযায়ী ব্যবহার করুন।",
+          "en": "Use an amount suitable for the type and quantity of fish being cooked."
+        },
+        {
+          "bn": "রান্নার আগে মসলা মাখিয়ে কিছুক্ষণ রেখে দিলে রান্নার স্বাদ ও সুবাস ভালো হয়।",
+          "en": "Coating the fish with the seasoning and leaving it briefly before cooking can improve its flavour and aroma."
+        },
+        {
+          "bn": "আদা-রসুন রান্নার মসলা; এগুলো দিয়ে নষ্ট মাছ নিরাপদ করা যায় না।",
+          "en": "Ginger and garlic are cooking ingredients; they cannot make spoiled fish safe."
+        }
+      ]
+    },
+    {
+      "id": "spices",
+      "title": {
+        "bn": "হলুদ ও অন্যান্য মসলা",
+        "en": "Turmeric and Other Spices"
+      },
+      "points": [
+        {
+          "bn": "মাছের রান্নার ধরন অনুযায়ী অল্প হলুদ ব্যবহার করতে পারেন।",
+          "en": "You can use a little turmeric according to the type of fish dish."
+        },
+        {
+          "bn": "জিরা, ধনে, মরিচ বা অন্যান্য মসলা রেসিপি অনুযায়ী দিন।",
+          "en": "Add cumin, coriander, chilli or other spices according to the recipe."
+        },
+        {
+          "bn": "কাঁচা মাছের গন্ধ ঢাকতে অতিরিক্ত মসলা ব্যবহার করবেন না।",
+          "en": "Do not use excessive spices to mask the smell of raw fish."
+        },
+        {
+          "bn": "মসলার পরিমাণ এমন রাখুন যাতে মাছের নিজস্ব স্বাদ নষ্ট না হয়।",
+          "en": "Use spices in moderation so the fish's natural flavour is not overwhelmed."
+        }
+      ]
+    },
+    {
+      "id": "before-cooking",
+      "title": {
+        "bn": "রান্নার আগে মাছ প্রস্তুত করা",
+        "en": "Preparing Fish Before Cooking"
+      },
+      "points": [
+        {
+          "bn": "মাছ পরিষ্কারের পর অতিরিক্ত পানি ঝরিয়ে নিন।",
+          "en": "After cleaning the fish, allow excess water to drain off."
+        },
+        {
+          "bn": "মাছের টুকরোতে জমে থাকা পানি পরিষ্কার কাপড় বা কিচেন টিস্যু দিয়ে আলতোভাবে মুছে নিতে পারেন।",
+          "en": "You can gently pat excess water from the fish pieces with a clean cloth or kitchen paper."
+        },
+        {
+          "bn": "রেসিপি অনুযায়ী লবণ ও মসলা মাখান।",
+          "en": "Apply salt and seasonings according to the recipe."
+        },
+        {
+          "bn": "মসলা মাখানো মাছ দীর্ঘ সময় ঘরের তাপমাত্রায় ফেলে রাখবেন না।",
+          "en": "Do not leave seasoned fish at room temperature for a long time."
+        },
+        {
+          "bn": "পরে রান্না করলে ঢেকে ফ্রিজে রাখুন।",
+          "en": "If you will cook it later, cover it and keep it refrigerated."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": {
+        "bn": "যেসব ভুল এড়িয়ে চলবেন",
+        "en": "Mistakes to Avoid"
+      },
+      "points": [
+        {
+          "bn": "বেশি লবণ দিয়ে দীর্ঘ সময় মাছ মাখিয়ে রাখা।",
+          "en": "Coating the fish with too much salt and leaving it for too long."
+        },
+        {
+          "bn": "অতিরিক্ত লেবু বা ভিনেগার ব্যবহার করা।",
+          "en": "Using too much lemon juice or vinegar."
+        },
+        {
+          "bn": "মাছকে দীর্ঘ সময় পানিতে ভিজিয়ে রাখা।",
+          "en": "Leaving the fish soaking in water for a long time."
+        },
+        {
+          "bn": "দুর্গন্ধ ঢাকতে অতিরিক্ত মসলা ব্যবহার করা।",
+          "en": "Using excessive spices to cover an unpleasant smell."
+        },
+        {
+          "bn": "নষ্ট মাছকে লেবু, লবণ বা মসলা দিয়ে ভালো করার চেষ্টা করা।",
+          "en": "Trying to make spoiled fish usable with lemon, salt or spices."
+        },
+        {
+          "bn": "মসলা মাখানো মাছ ঘরের তাপমাত্রায় দীর্ঘ সময় রাখা।",
+          "en": "Leaving seasoned fish at room temperature for a long time."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": {
+        "bn": "গুরুত্বপূর্ণ সতর্কতা",
+        "en": "Important Precautions"
+      },
+      "points": [
+        {
+          "bn": "লবণ, লেবু, ভিনেগার বা মসলা মাছের গন্ধ কমাতে সাহায্য করতে পারে, কিন্তু এগুলো জীবাণুমুক্ত করার পদ্ধতি নয়।",
+          "en": "Salt, lemon, vinegar or spices may help reduce fish odour, but they are not methods of sterilisation or disinfection."
+        },
+        {
+          "bn": "মাছ নষ্ট হয়ে গেলে ধুয়ে বা মসলা মাখিয়ে নিরাপদ করা যায় না।",
+          "en": "Once fish has spoiled, washing or seasoning it cannot make it safe."
+        },
+        {
+          "bn": "সন্দেহজনক মাছ ব্যবহার না করে ফেলে দিন।",
+          "en": "Discard fish if you suspect it has spoiled; do not use it."
+        },
+        {
+          "bn": "মাছের গন্ধ কমানোর পাশাপাশি সঠিকভাবে পরিষ্কার করা, সংরক্ষণ করা এবং ভালোভাবে রান্না করাও জরুরি।",
+          "en": "Along with reducing fish odour, it is important to clean, store and cook fish properly."
+        }
+      ]
+    }
+  ]
+}

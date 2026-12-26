@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cooking App | কুকিং অ্যাপ</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css?v=2">
 </head>
 <body>
 <header>
@@ -724,6 +725,7 @@ location.hash
 );
 }
 
+
 function renderGuideCard(parent,g,c,index){
 const sectionScope="sections:"+c.id+":"+g.id;
 
@@ -734,6 +736,15 @@ g.id,
 index+1,
 loc(g.title),
 guideBody=>{
+
+// Guide image
+if(g.image){
+const img=add(guideBody,"img","","guide-image");
+img.src=g.image;
+img.alt=loc(g.title);
+img.loading="lazy";
+}
+
 const summary=loc(g.summary);
 if(summary){
 add(guideBody,"p",summary,"description");
@@ -765,6 +776,7 @@ renderPoint(guideBody,p,i+1);
 clearSectionAccordionStates
 );
 }
+
 
 /* ---------- recipe categories ---------- */
 function catButton(parent,label,active,onclick){
@@ -1081,5 +1093,6 @@ changeLanguage("en");
 loadAll();
 </script>
 <script src="cooking-mode.js"></script>
+<script src="redesign.js?v=2"></script>
 </body>
 </html>

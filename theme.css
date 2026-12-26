@@ -21,8 +21,8 @@ header{padding:0}
 /* home search + chapter cards */
 .home-search{position:relative;z-index:2;display:flex;align-items:center;gap:8px;margin:-42px 0 16px;padding:0 16px;min-height:48px;background:#fff;border:1px solid var(--accent);border-radius:var(--radius-pill);box-shadow:0 4px 14px rgba(0,0,0,.12)}
 .home-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:15px;color:var(--text-main)}
-.chapter-card{position:relative;min-height:104px;padding:12px 12px 12px 46%;display:flex;align-items:flex-start;overflow:hidden;cursor:pointer;background-color:#E5DCCF;background-size:cover;background-position:left center;background-repeat:no-repeat;box-shadow:0 2px 8px rgba(70,50,30,.08)}
-.chapter-card::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,241,232,0) 30%,rgba(246,241,232,.96) 58%)}
+.chapter-card{position:relative;min-height:190px;padding:128px 40px 12px 12px;display:flex;align-items:flex-start;overflow:hidden;cursor:pointer;background-color:#fff;background-size:0 0!important;background-repeat:no-repeat;box-shadow:0 2px 8px rgba(70,50,30,.08)}
+.chapter-card::before{content:"";position:absolute;left:0;top:0;right:0;height:116px;background-image:inherit;background-size:cover;background-position:center;background-repeat:no-repeat}
 .chapter-card>*{position:relative}
 .chapter-card strong{margin:0;font-size:15px}
 .chapter-card .arr{position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
@@ -65,3 +65,37 @@ header{padding:0}
 #cookingOverlay [style*="245c43"]{border-color:var(--accent)!important}
 #cookingOverlay [style*="e3ebe0"]{border-color:var(--border-soft)!important}
 #ckFloat [style*="245c43"]{background:var(--color-charcoal)!important}
+
+/* v2: picture left, text right */
+.chapter-card{min-height:112px;padding:10px 30px 10px 47%;align-items:center}
+.chapter-card::before{right:auto;bottom:0;height:auto;width:44%}
+.chapter-card strong{font-size:14px;line-height:1.35}
+.chapter-card strong small{display:block;font-weight:400;font-size:11px;opacity:.7}
+.ai-card>:first-child{position:absolute;left:14%;top:50%;transform:translateY(-50%);font-size:32px;margin:0}
+/* full header picture with the title below it */
+.chapter-banner{display:block;height:auto;background-size:0 0!important;background-color:#fff}
+.chapter-banner::before{position:static;display:block;aspect-ratio:16/9;background-image:inherit;background-size:cover;background-position:center}
+.chapter-banner h2{color:var(--text-main)}
+/* recipe categories with pictures */
+.photo-cats{display:grid!important;grid-template-columns:repeat(3,1fr);gap:8px;overflow:visible}
+.photo-cats button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 2px 6px;border-radius:14px;white-space:normal;font-size:12px}
+.photo-cats img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:11px}
+/* recipe list photo space */
+.acc-head .thumb{flex:0 0 72px;height:72px;margin-right:10px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:30px;background:#f6f1e8}
+.acc-head .thumb img{width:100%;height:100%;object-fit:cover}
+.acc-head .thumb+span{flex:1;text-align:left}
+.acc.open>.acc-head .thumb{display:none}
+/* v3: AI Chef card keeps its own layout; no arrow on coming-soon chapters */
+.chapter-card.ai-card{padding:12px;align-items:flex-start}
+.ai-card>:first-child{position:static;transform:none}
+.ai-card .soon-badge{white-space:nowrap;padding:3px 8px;font-size:11px}
+.chapter-card strong small{white-space:nowrap}
+.chapter-card:has(strong small) .arr{display:none}
+/* v4: picture fades into the card, like the mockup */
+.chapter-card:not(.ai-card){background-color:#fbf0dd!important;padding:10px 3px 22px 45%}
+.chapter-card:not(.ai-card)::before{width:70%;-webkit-mask-image:linear-gradient(90deg,#000 45%,transparent 96%);mask-image:linear-gradient(90deg,#000 45%,transparent 96%)}
+.chapter-card:not(.ai-card) strong{font-size:13px;text-shadow:0 0 6px #fbf0dd,0 0 6px #fbf0dd,0 0 3px #fbf0dd}
+.chapter-card .arr{width:24px;height:24px;right:6px;bottom:6px}
+/* v5: smaller text, moved right */
+.chapter-card:not(.ai-card){padding-left:52%}
+.chapter-card:not(.ai-card) strong{font-size:12px}

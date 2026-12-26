@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "id": "fish-washing",
+  "title": {
+    "bn": "মাছ ধোয়ার সঠিক পদ্ধতি",
+    "en": "The Proper Way to Wash Fish"
+  },
+  "category_id": "fish-seafood",
+  "summary": {
+    "bn": "মাছ পরিষ্কার করার পর নিরাপদ পানিতে সঠিকভাবে ধোয়া, প্রতিটি টুকরো পরীক্ষা করা, অতিরিক্ত পানি ঝরানো এবং কাঁচা মাছ ব্যবহারের পর রান্নাঘর পরিচ্ছন্ন রাখার ব্যবহারিক নির্দেশিকা।",
+    "en": "A practical guide to washing fish with safe water, checking each piece, draining excess water, and keeping the kitchen clean after handling raw fish."
+  },
+  "sections": [
+    {
+      "id": "use-clean-water",
+      "title": {
+        "bn": "পরিষ্কার পানির ব্যবহার",
+        "en": "Use Clean Water"
+      },
+      "points": [
+        {
+          "bn": "মাছ ধোয়ার জন্য নিরাপদ, পরিষ্কার পানীয় জল ব্যবহার করুন।",
+          "en": "Use safe, clean drinking water to wash fish."
+        },
+        {
+          "bn": "অপরিষ্কার বা জমে থাকা পানি ব্যবহার করবেন না।",
+          "en": "Do not use dirty or stagnant water."
+        },
+        {
+          "bn": "মাছ ধোয়ার পাত্রটি পরিষ্কার ও খাবারের জন্য নিরাপদ হওয়া উচিত।",
+          "en": "The container used for washing fish should be clean and food-safe."
+        }
+      ]
+    },
+    {
+      "id": "wash-each-piece",
+      "title": {
+        "bn": "মাছের টুকরো আলাদাভাবে ধোয়া",
+        "en": "Wash Each Piece Separately"
+      },
+      "points": [
+        {
+          "bn": "মাছ কেটে টুকরো করার পর প্রতিটি টুকরো আলাদাভাবে পরীক্ষা করুন।",
+          "en": "After cutting the fish into pieces, inspect each piece separately."
+        },
+        {
+          "bn": "টুকরোর গায়ে লেগে থাকা রক্ত, আঁশ বা দৃশ্যমান ময়লা পরিষ্কার পানিতে আলতোভাবে সরিয়ে ফেলুন।",
+          "en": "Gently rinse away blood, scales, or visible dirt from each piece with clean water."
+        },
+        {
+          "bn": "মাছ বেশি ঘষাঘষি করবেন না। এতে মাছের নরম অংশ ভেঙে যেতে পারে।",
+          "en": "Do not scrub the fish too hard, as its delicate flesh may break apart."
+        }
+      ]
+    },
+    {
+      "id": "salt-wash",
+      "title": {
+        "bn": "লবণ দিয়ে মাছ ধোয়ার পদ্ধতি",
+        "en": "Washing Fish with Salt"
+      },
+      "points": [
+        {
+          "bn": "মাছের পিসগুলোতে সামান্য লবণ ছড়িয়ে দিন।",
+          "en": "Sprinkle a small amount of salt over the fish pieces."
+        },
+        {
+          "bn": "হাত দিয়ে হালকাভাবে ঘুরিয়ে ঘুরিয়ে মাছের পিসগুলো কচলে নিন।",
+          "en": "Gently turn and rub the fish pieces by hand."
+        },
+        {
+          "bn": "এরপর পরিষ্কার পানি দিয়ে ভালোভাবে ধুয়ে লবণ ও আলগা ময়লা সরিয়ে ফেলুন।",
+          "en": "Then rinse thoroughly with clean water to remove the salt and loosened dirt."
+        },
+        {
+          "bn": "অতিরিক্ত জোরে ঘষবেন না, এতে মাছের টুকরো ভেঙে যেতে পারে।",
+          "en": "Do not rub too forcefully, as the fish pieces may break apart."
+        }
+      ]
+    },
+    {
+      "id": "optional-lemon-vinegar",
+      "title": {
+        "bn": "লেবু বা ভিনেগার ব্যবহার (ঐচ্ছিক)",
+        "en": "Using Lemon or Vinegar (Optional)"
+      },
+      "points": [
+        {
+          "bn": "মাছের আঁশটে গন্ধ কিছুটা কমাতে অল্প লেবুর রস অথবা ভিনেগার ব্যবহার করতে পারেন।",
+          "en": "You may use a little lemon juice or vinegar to help reduce the fishy smell."
+        },
+        {
+          "bn": "মাছের পিসে আলতোভাবে মাখিয়ে নিন।",
+          "en": "Gently coat the fish pieces with it."
+        },
+        {
+          "bn": "এরপর পরিষ্কার পানি দিয়ে ভালোভাবে ধুয়ে নিন।",
+          "en": "Then rinse the fish thoroughly with clean water."
+        },
+        {
+          "bn": "লেবু ও ভিনেগার ব্যবহার করলেও মাছের সতেজতা বা নিরাপত্তা নিশ্চিত হয় না এবং এগুলো জীবাণুমুক্ত করার বিকল্প নয়।",
+          "en": "Using lemon or vinegar does not guarantee freshness or safety, and neither is a substitute for proper food-safety practices."
+        }
+      ]
+    },
+    {
+      "id": "clean-belly-area",
+      "title": {
+        "bn": "পেটের ভেতরের অংশ পরিষ্কার রাখা",
+        "en": "Clean the Inner Belly Area"
+      },
+      "points": [
+        {
+          "bn": "মাছের পেটের ভেতরে কোনো রক্ত বা ময়লা রয়ে গেছে কি না দেখুন।",
+          "en": "Check whether any blood or dirt remains inside the fish's belly cavity."
+        },
+        {
+          "bn": "কালচে আবরণ বা জমে থাকা রক্ত থাকলে আলতোভাবে পরিষ্কার করুন।",
+          "en": "Gently remove any dark membrane or pooled blood that remains."
+        },
+        {
+          "bn": "পেটের ভেতরে পিত্তথলি ফেটে গেলে সেই অংশ ভালোভাবে পরীক্ষা করে প্রয়োজন অনুযায়ী কেটে ফেলে দিন।",
+          "en": "If the gallbladder has burst inside the belly cavity, inspect the affected area carefully and trim it away as needed."
+        }
+      ]
+    },
+    {
+      "id": "avoid-excess-water",
+      "title": {
+        "bn": "অতিরিক্ত পানি ব্যবহার না করা",
+        "en": "Avoid Excessive Water"
+      },
+      "points": [
+        {
+          "bn": "মাছ বারবার বা দীর্ঘ সময় পানিতে ভিজিয়ে রাখবেন না।",
+          "en": "Do not repeatedly wash fish or leave it soaking in water for a long time."
+        },
+        {
+          "bn": "অপ্রয়োজনীয়ভাবে অনেকক্ষণ পানিতে রাখলে মাছের স্বাভাবিক গঠন ও স্বাদ ক্ষতিগ্রস্ত হতে পারে।",
+          "en": "Unnecessarily soaking fish for too long may affect its natural texture and taste."
+        },
+        {
+          "bn": "মাছ ধোয়ার জন্য লেবু বা ভিনেগার ব্যবহার করলেই জীবাণু দূর হয়ে যায়—এমন ধারণা ঠিক নয়।",
+          "en": "It is incorrect to assume that using lemon or vinegar to wash fish removes harmful microorganisms."
+        }
+      ]
+    },
+    {
+      "id": "drain-water",
+      "title": {
+        "bn": "পানি ঝরিয়ে নেওয়া",
+        "en": "Drain Off Excess Water"
+      },
+      "points": [
+        {
+          "bn": "মাছ ধোয়া শেষ হলে পরিষ্কার ছাঁকনি বা পাত্রে রেখে অতিরিক্ত পানি ঝরিয়ে নিন।",
+          "en": "After washing, place the fish in a clean colander or container and let excess water drain away."
+        },
+        {
+          "bn": "প্রয়োজনে পরিষ্কার কিচেন পেপার দিয়ে আলতোভাবে পানি শুষে নিতে পারেন।",
+          "en": "If needed, gently blot the fish with clean kitchen paper."
+        },
+        {
+          "bn": "মাছ রান্না বা সংরক্ষণের আগে অযথা বাইরে ফেলে রাখবেন না।",
+          "en": "Do not leave the fish sitting out unnecessarily before cooking or storing it."
+        }
+      ]
+    },
+    {
+      "id": "kitchen-hygiene",
+      "title": {
+        "bn": "রান্নাঘরের পরিচ্ছন্নতা বজায় রাখা",
+        "en": "Maintain Kitchen Hygiene"
+      },
+      "points": [
+        {
+          "bn": "মাছ ধোয়ার সময় পানির ছিটা যেন আশপাশের খাবার, থালা-বাসন বা রান্নার উপকরণে না লাগে।",
+          "en": "When washing fish, prevent splashes from reaching nearby food, dishes, or cooking utensils."
+        },
+        {
+          "bn": "মাছ ধোয়ার পর পাত্র, ছুরি, কাটিং বোর্ড ও ব্যবহৃত স্থান সাবান-পানি দিয়ে পরিষ্কার করুন।",
+          "en": "After washing fish, clean the container, knife, cutting board, and used surfaces with soap and water."
+        },
+        {
+          "bn": "কাঁচা মাছ ধরার পর হাত সাবান দিয়ে ভালোভাবে ধুয়ে নিন।",
+          "en": "Wash your hands thoroughly with soap after handling raw fish."
+        },
+        {
+          "bn": "মাছ ধোয়ার পানি অন্য খাবার বা সবজির ওপর ফেলবেন না।",
+          "en": "Do not pour fish-washing water over other foods or vegetables."
+        }
+      ]
+    },
+    {
+      "id": "store-after-washing",
+      "title": {
+        "bn": "ধোয়ার পর মাছ সংরক্ষণ",
+        "en": "Store Fish After Washing"
+      },
+      "points": [
+        {
+          "bn": "মাছ ধোয়ার পর দ্রুত রান্না করুন অথবা ফ্রিজে রাখুন।",
+          "en": "Cook the fish soon after washing, or refrigerate it."
+        },
+        {
+          "bn": "পরে রান্না করার জন্য রাখলে ঢাকনাযুক্ত পরিষ্কার পাত্রে ফ্রিজের ঠান্ডা অংশে সংরক্ষণ করুন।",
+          "en": "If you plan to cook it later, store it in a clean, covered container in the cold part of the refrigerator."
+        },
+        {
+          "bn": "কাঁচা মাছ কখনো দীর্ঘ সময় ঘরের স্বাভাবিক তাপমাত্রায় রাখবেন না।",
+          "en": "Never leave raw fish at room temperature for a long time."
+        }
+      ]
+    },
+    {
+      "id": "important-reminder",
+      "title": {
+        "bn": "মনে রাখবেন",
+        "en": "Important Reminder"
+      },
+      "points": [
+        {
+          "bn": "মাছ পরিষ্কার করার মূল উদ্দেশ্য হলো দৃশ্যমান ময়লা দূর করা এবং নিরাপদভাবে রান্নার প্রস্তুতি নেওয়া।",
+          "en": "The main purpose of cleaning fish is to remove visible dirt and prepare it safely for cooking."
+        },
+        {
+          "bn": "মাছ ধোয়া জীবাণুমুক্ত করার পদ্ধতি নয়; নিরাপদভাবে সংরক্ষণ ও ভালোভাবে রান্না করাও জরুরি।",
+          "en": "Washing fish does not sterilize it; safe storage and thorough cooking are also essential."
+        }
+      ]
+    }
+  ]
+}
