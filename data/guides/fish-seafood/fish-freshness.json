@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0",
   "id": "fish-freshness",
+    "image": "images/fresh-rohu-final.webp",
   "title": {
     "bn": "বাজারে সতেজ মাছ চেনার উপায়",
     "en": "How to Identify Fresh Fish at the Market"
