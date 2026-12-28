@@ -640,6 +640,11 @@ if(openAccordions[scope]===key){
 open(false);
 }
 
+/* if an earlier item of this list is already open, keep this one hidden */
+if(Array.from(parent.children).some(c=>c!==acc&&c.classList.contains("open"))){
+acc.classList.add("hidden");
+}
+
 return acc;
 }
 
@@ -725,7 +730,6 @@ location.hash
 );
 }
 
-
 function renderGuideCard(parent,g,c,index){
 const sectionScope="sections:"+c.id+":"+g.id;
 
@@ -743,6 +747,7 @@ const img=add(guideBody,"img","","guide-image");
 img.src=g.image;
 img.alt=loc(g.title);
 img.loading="lazy";
+img.style.cssText="display:block;width:100%;height:auto;border-radius:12px";
 }
 
 const summary=loc(g.summary);
@@ -776,7 +781,6 @@ renderPoint(guideBody,p,i+1);
 clearSectionAccordionStates
 );
 }
-
 
 /* ---------- recipe categories ---------- */
 function catButton(parent,label,active,onclick){
