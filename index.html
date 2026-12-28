@@ -683,10 +683,32 @@ list,
 x.id,
 i+1,
 loc(x.title),
-body=>{add(body,"p",loc(x.text),"description");}
+body=>{
+addImage(body,x,loc(x.title));
+add(body,"p",loc(x.text),"description");
+}
 );
 });
 }
+}
+
+/* ---------- optional images: "image" in any JSON item ---------- */
+function addImage(parent,item,alt){
+if(!item||!item.image)return;
+const wrap=add(parent,"div","","content-image");
+wrap.style.cssText="margin:10px 0";
+const img=add(wrap,"img","","guide-image");
+img.alt=alt||"";
+img.loading="lazy";
+img.style.cssText="display:block;width:100%;height:auto;border-radius:12px";
+img.onerror=()=>{
+wrap.textContent=loc({bn:"📷 ছবি আসছে",en:"📷 Photo coming soon"});
+wrap.style.cssText="margin:10px 0;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:2px dashed #C6A66B;border-radius:12px";
+};
+img.onload=()=>{
+if(item.image_ai)add(wrap,"div",loc({bn:"AI দিয়ে বানানো ছবি",en:"AI-generated image"}),"meta");
+};
+img.src=item.image;
 }
 
 /* ---------- numbered guide points ---------- */
@@ -702,6 +724,7 @@ add(d,"p",text);
 }else{
 add(d,"p",label+text);
 }
+addImage(d,p,title||text);
 }
 
 /* ---------- three-level guide accordion ---------- */
@@ -741,14 +764,7 @@ index+1,
 loc(g.title),
 guideBody=>{
 
-// Guide image
-if(g.image){
-const img=add(guideBody,"img","","guide-image");
-img.src=g.image;
-img.alt=loc(g.title);
-img.loading="lazy";
-img.style.cssText="display:block;width:100%;height:auto;border-radius:12px";
-}
+addImage(guideBody,g,loc(g.title));
 
 const summary=loc(g.summary);
 if(summary){
@@ -766,6 +782,7 @@ sectionScope,
 i+1,
 loc(sec.title),
 sectionBody=>{
+addImage(sectionBody,sec,loc(sec.title));
 (sec.points||[]).forEach((p,j)=>{
 renderPoint(sectionBody,p,j+1);
 });
@@ -986,6 +1003,8 @@ r.steps.forEach(s=>{
 const li=add(ol,"li");
 
 if(s.title)add(li,"strong",loc(s.title));
+
+addImage(li,s,loc(s.title));
 
 add(li,"div",loc(s.instruction));
 
