@@ -6,6 +6,26 @@
 <title>Cooking App | কুকিং অ্যাপ</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="theme.css?v=2">
+<style>
+/* v6: chapter cards - picture on top, name in a slim strip below */
+.chapter-card:not(.ai-card){display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:0;padding:0;background-color:#fff!important}
+.chapter-card:not(.ai-card)::before{position:static;display:block;width:100%;height:auto;aspect-ratio:4/3;-webkit-mask-image:none;mask-image:none}
+.chapter-card:not(.ai-card) strong{font-size:13px;padding:6px 32px 7px 8px;text-shadow:none;text-align:left}
+.chapter-card:not(.ai-card):has(strong small) strong{padding-right:8px}
+.chapter-card:not(.ai-card) .arr{right:5px;bottom:5px}
+/* ingredient and utensil pictures */
+.icon-list{list-style:none;margin:6px 0;padding:0}
+.icon-list li{display:flex;align-items:center;gap:10px;margin:6px 0}
+.item-icon{flex:0 0 40px;height:40px;border-radius:9px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#f6f1e8;font-size:18px}
+.item-icon img{width:100%;height:100%;object-fit:cover}
+.video-link{display:inline-block;margin:8px 0;padding:8px 16px;border-radius:999px;background:#202321;color:#fff;text-decoration:none}
+.content-image img{cursor:zoom-in}
+/* zoom view */
+.zoom-box{position:fixed;inset:0;z-index:2000;overflow:auto;display:flex;background:rgba(0,0,0,.92)}
+.zoom-box img{margin:auto;max-width:100%;max-height:100%;cursor:zoom-in}
+.zoom-box img.big{max-width:none;max-height:none;width:250%;cursor:zoom-out}
+.zoom-close{position:fixed;top:12px;right:12px;z-index:1;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#202321;font-size:20px}
+</style>
 </head>
 <body>
 <header>
@@ -46,6 +66,7 @@
 <footer class="footer" id="footerText">Made with care ❤️</footer>
 <script>
 let currentLanguage="en",selTime=null,selType=null,query="",chapters=[],content={},recipes=[],loadFailed=[],loaded=false;
+let catView=null,icons={};
 let openAccordions=Object.create(null),activeRecipeChapterId=null;
 const $=id=>document.getElementById(id);
 const RECIPE_EMOJI="🍽️";
@@ -257,7 +278,7 @@ return e;
 /* cover image if the recipe has one in RECIPE_IMAGES, otherwise the emoji */
 function setVisual(el,r){
 el.textContent="";
-const src=RECIPE_IMAGES[r.id];
+const src=r.image||RECIPE_IMAGES[r.id];
 if(!src){
 el.textContent=RECIPE_EMOJI;
 return;
@@ -348,6 +369,11 @@ c=>c&&c.id&&c.type&&c.path&&c.title
 }catch(e){
 loadFailed.push("data/chapters.json");
 }
+
+try{
+const m=await getJson("data/icons.json");
+Object.keys(m).forEach(k=>{icons[k.normalize("NFC").trim()]=m[k];});
+}catch(e){/* optional file */}
 
 await Promise.all(chapters.map(async c=>{
 content[c.id]=await loadChapter(c);
@@ -512,6 +538,10 @@ const rid=h.slice(7);
 const rc=visibleChapters().find(x=>x.type==="recipes");
 
 if(rc&&recipes.some(x=>x.id===rid)){
+catView="all";
+selTime=null;
+selType=null;
+query="";
 openAccordions["recipes:"+rc.id]="r:"+rid;
 showView("chapter");
 renderChapter(rc);
@@ -519,7 +549,13 @@ return;
 }
 }
 
-const c=visibleChapters().find(x=>x.id===h);
+const parts=h.split("/");
+const c=visibleChapters().find(x=>x.id===parts[0]);
+const sub=(c&&c.type==="recipes"&&(parts[1]==="all"||catEntry(parts[1])))?parts[1]:null;
+catView=sub;
+selTime=TIME_CATS.some(x=>x.id===sub)?sub:null;
+selType=TYPE_CATS.some(x=>x.id===sub)?sub:null;
+if(sub)query="";
 
 if(c){
 showView("chapter");
@@ -657,14 +693,16 @@ const items=content[c.id]||[];
 box.innerHTML="";
 box.classList.remove("focus");
 
-const b=add(box,"button",t.back,"back-button");
+const b=add(box,"button",(c.type==="recipes"&&catView)?backText():t.back,"back-button");
 b.type="button";
 b.addEventListener("click",()=>goBack("home"));
 
 add(
 box,
 "h2",
-(c.icon?c.icon+" ":"")+loc(c.title),
+(c.type==="recipes"&&catView)
+?(catView==="all"?t.allRecipes:catLabel(catView))
+:(c.icon?c.icon+" ":"")+loc(c.title),
 "section-title"
 );
 
@@ -683,10 +721,89 @@ list,
 x.id,
 i+1,
 loc(x.title),
-body=>{add(body,"p",loc(x.text),"description");}
+body=>{
+addImage(body,x,loc(x.title));
+add(body,"p",loc(x.text),"description");
+}
 );
 });
 }
+}
+
+/* ---------- optional media: "image", "video", "video_link" ---------- */
+function addImage(parent,item,alt){
+if(!item)return;
+if(item.image){
+const wrap=add(parent,"div","","content-image");
+wrap.style.cssText="margin:10px 0";
+const img=add(wrap,"img","","guide-image");
+img.alt=alt||"";
+img.loading="lazy";
+img.style.cssText="display:block;width:100%;height:auto;border-radius:12px";
+img.onerror=()=>{
+wrap.textContent=loc({bn:"📷 ছবি আসছে",en:"📷 Photo coming soon"});
+wrap.style.cssText="margin:10px 0;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:2px dashed #C6A66B;border-radius:12px";
+};
+img.onload=()=>{
+if(item.image_ai)add(wrap,"div",loc({bn:"AI দিয়ে বানানো ছবি",en:"AI-generated image"}),"meta");
+};
+img.addEventListener("click",()=>openZoom(img.src,img.alt));
+img.src=item.image;
+}
+addVideo(parent,item);
+}
+
+/* nothing is shown when an item has no video */
+function addVideo(parent,item){
+if(item.video){
+const v=add(parent,"video");
+v.controls=true;
+v.playsInline=true;
+v.preload="metadata";
+v.style.cssText="display:block;width:100%;max-height:70vh;margin:10px 0;border-radius:12px";
+v.onerror=()=>v.remove();
+v.src=item.video;
+if(item.video_ai)add(parent,"div",loc({bn:"AI দিয়ে বানানো ভিডিও",en:"AI-generated video"}),"meta");
+}
+if(/^https:\/\//.test(item.video_link||"")){
+const a=add(parent,"a",loc({bn:"▶️ ভিডিও দেখুন",en:"▶️ Watch video"}),"video-link");
+a.href=item.video_link;
+a.target="_blank";
+a.rel="noopener";
+}
+}
+
+/* ---------- small ingredient / utensil pictures ---------- */
+function iconRow(list,label,name,fallback){
+const li=add(list,"li");
+const box=add(li,"span",fallback,"item-icon");
+const src=icons[(name||"").normalize("NFC").trim()];
+if(src){
+const img=document.createElement("img");
+img.alt=name;
+img.loading="lazy";
+img.onload=()=>box.addEventListener("click",()=>openZoom(img.src,name));
+img.onerror=()=>{box.textContent=fallback;};
+box.textContent="";
+box.appendChild(img);
+img.src=src;
+}
+add(li,"span",label);
+}
+
+/* tap a picture to see it big; tap again to zoom; phone Back closes it */
+function openZoom(src,alt){
+if($("zoomBox"))return;
+const z=add(document.body,"div","","zoom-box");
+z.id="zoomBox";
+const x=add(z,"button","✕","zoom-close");
+x.type="button";
+x.addEventListener("click",()=>history.back());
+const img=add(z,"img");
+img.alt=alt||"";
+img.src=src;
+img.addEventListener("click",()=>img.classList.toggle("big"));
+history.pushState({...history.state,zoom:true},"",location.hash);
 }
 
 /* ---------- numbered guide points ---------- */
@@ -702,6 +819,7 @@ add(d,"p",text);
 }else{
 add(d,"p",label+text);
 }
+addImage(d,p,title||text);
 }
 
 /* ---------- three-level guide accordion ---------- */
@@ -741,14 +859,7 @@ index+1,
 loc(g.title),
 guideBody=>{
 
-// Guide image
-if(g.image){
-const img=add(guideBody,"img","","guide-image");
-img.src=g.image;
-img.alt=loc(g.title);
-img.loading="lazy";
-img.style.cssText="display:block;width:100%;height:auto;border-radius:12px";
-}
+addImage(guideBody,g,loc(g.title));
 
 const summary=loc(g.summary);
 if(summary){
@@ -766,6 +877,7 @@ sectionScope,
 i+1,
 loc(sec.title),
 sectionBody=>{
+addImage(sectionBody,sec,loc(sec.title));
 (sec.points||[]).forEach((p,j)=>{
 renderPoint(sectionBody,p,j+1);
 });
@@ -797,66 +909,27 @@ return b;
 
 function renderRecipesChapter(box){
 const t=T();
+const open=v=>go(activeRecipeChapterId+"/"+v);
 
+if(!catView){
 const inp=add(box,"input","","search-box");
 inp.type="search";
 inp.placeholder=t.search;
 inp.value=query;
-
 inp.addEventListener("input",()=>{
 query=inp.value;
 renderRecipeList();
 });
 
-const all=add(box,"div","","categories");
-
-catButton(
-all,
-t.allRecipes,
-!selTime&&!selType,
-()=>{
-selTime=null;
-selType=null;
-query="";
-route();
-}
-);
-
-add(box,"h3",t.groupTime,"group-label");
-
-const g1=add(box,"div","","categories");
-
-TIME_CATS.forEach(c=>{
-catButton(
-g1,
-c[currentLanguage],
-selTime===c.id,
-()=>{
-selTime=(selTime===c.id)?null:c.id;
- selType=null; 
-query="";
-route();
-}
-);
+const area=add(box,"div");
+area.id="catArea";
+catButton(add(area,"div","","categories"),t.allRecipes,false,()=>open("all"));
+[[t.groupTime,TIME_CATS],[t.groupType,TYPE_CATS]].forEach(([label,cats])=>{
+add(area,"h3",label,"group-label");
+const g=add(area,"div","","categories");
+cats.forEach(c=>catButton(g,c[currentLanguage],false,()=>open(c.id)));
 });
-
-add(box,"h3",t.groupType,"group-label");
-
-const g2=add(box,"div","","categories");
-
-TYPE_CATS.forEach(c=>{
-catButton(
-g2,
-c[currentLanguage],
-selType===c.id,
-()=>{
-selType=(selType===c.id)?null:c.id;
-  selTime=null;
-query="";
-route();
 }
-);
-});
 
 const list=add(box,"div","","acc-list");
 list.id="recipeList";
@@ -880,10 +953,8 @@ const q=query.trim().toLocaleLowerCase();
    category buttons filter when search is empty. */
 const list=recipes.filter(r=>{
 if(q)return r._search.includes(q);
-
-const tg=tags(r);
-return (!selTime||tg.includes(selTime))&&
-(!selType||tg.includes(selType));
+if(!catView)return false;
+return catView==="all"||tags(r).includes(catView);
 });
 
 list.forEach((r,i)=>{
@@ -897,7 +968,9 @@ body=>renderRecipeBody(body,r)
 );
 });
 
-$("noResults").classList.toggle("hidden",list.length>0);
+$("noResults").classList.toggle("hidden",list.length>0||(!q&&!catView));
+const area=$("catArea");
+if(area)area.classList.toggle("hidden",!!q);
 }
 
 /* ---------- recipe details ---------- */
@@ -912,6 +985,8 @@ function renderRecipeBody(body,r){
 const t=T();
 
 setVisual(add(body,"div","","recipe-visual"),r);
+
+addVideo(body,r);
 
 const tg=tags(r);
 if(tg.length){
@@ -947,19 +1022,30 @@ items.forEach(x=>add(l,"li",x));
 
 const eq=r.equipment||{};
 
-const eqLines=[
+const kinds=[
 ["cookware",t.cookware],
 ["tools",t.tools],
 ["special_tools",t.specialTools]
-].map(p=>{
-return loc(eq[p[0]])?p[1]+": "+loc(eq[p[0]]):"";
-}).filter(Boolean);
+].filter(p=>loc(eq[p[0]]));
 
-if(eqLines.length){
-list(sec(t.equipmentTitle),eqLines);
+if(kinds.length){
+const es=sec(t.equipmentTitle);
+kinds.forEach(([key,label])=>{
+add(es,"h4",label,"group-title");
+const ul=add(es,"ul","","icon-list");
+const bn=(eq[key].bn||"").split(/[,،]/);
+const shown=loc(eq[key]).split(/[,،]/);
+shown.forEach((x,i)=>{
+if(x.trim())iconRow(ul,x.trim(),shown.length===bn.length?bn[i]:x,"🍳");
+});
+});
 }
 
 const ing=sec(t.ingredientsTitle);
+const ingList=items=>{
+const ul=add(ing,"ul","","icon-list");
+items.forEach(i=>iconRow(ul,ingLine(i),i.name&&i.name.bn,"🥄"));
+};
 const ids=(r.ingredient_groups||[]).map(g=>g.id);
 
 const loose=r.ingredients.filter(
@@ -967,7 +1053,7 @@ i=>!i.group_id||!ids.includes(i.group_id)
 );
 
 if(loose.length){
-list(ing,loose.map(ingLine));
+ingList(loose);
 }
 
 (r.ingredient_groups||[]).forEach(g=>{
@@ -975,7 +1061,7 @@ const items=r.ingredients.filter(i=>i.group_id===g.id);
 
 if(items.length){
 add(ing,"h4",loc(g.name),"group-title");
-list(ing,items.map(ingLine));
+ingList(items);
 }
 });
 
@@ -986,6 +1072,8 @@ r.steps.forEach(s=>{
 const li=add(ol,"li");
 
 if(s.title)add(li,"strong",loc(s.title));
+
+addImage(li,s,loc(s.title));
 
 add(li,"div",loc(s.instruction));
 
@@ -1058,6 +1146,11 @@ alert(T()[key]);
 }
 
 window.addEventListener("popstate",event=>{
+const z=$("zoomBox");
+if(z){
+z.remove();
+return;
+}
 if(pendingHome){
 pendingHome=false;
 finishHome();
@@ -1098,5 +1191,11 @@ loadAll();
 </script>
 <script src="cooking-mode.js"></script>
 <script src="redesign.js?v=2"></script>
+<script>
+/* keep the Recipes tab highlighted on category pages */
+addEventListener("hashchange",tabMark);addEventListener("popstate",tabMark);document.addEventListener("click",tabMark);
+function tabMark(){setTimeout(()=>{if(curHash().indexOf("recipes/")===0){const b=document.querySelectorAll(".bottom-nav button")[1];if(b)b.classList.add("active");}},0);}
+tabMark();
+</script>
 </body>
 </html>
