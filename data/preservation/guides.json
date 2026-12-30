@@ -1,0 +1,452 @@
+{
+  "guides": [
+    {
+      "id": "importance-of-food-storage",
+      "title": {
+        "bn": "খাবার সংরক্ষণের গুরুত্ব",
+        "en": "Importance of Food Storage"
+      },
+      "summary": {
+        "bn": "খাবার সঠিকভাবে সংরক্ষণ করলে তা দ্রুত নষ্ট হওয়া থেকে রক্ষা পায় এবং খাবারের স্বাদ, গন্ধ, গঠন ও পুষ্টিগুণ যতটা সম্ভব বজায় থাকে। ভুলভাবে সংরক্ষণ করলে খাবারে ক্ষতিকর জীবাণু বৃদ্ধি পেতে পারে, খাবার দূষিত হতে পারে এবং খাদ্যে বিষক্রিয়ার ঝুঁকি তৈরি হতে পারে।",
+        "en": "Proper food storage helps prevent food from spoiling quickly and preserves its taste, smell, texture and nutritional quality as much as possible. Improper storage can allow harmful microorganisms to grow, contaminate food and increase the risk of foodborne illness."
+      },
+      "image": "images/preservation/importance-of-food-storage.webp",
+      "sections": [
+        {
+          "title": {
+            "bn": "সুবিধা",
+            "en": "Benefits"
+          },
+          "points": [
+            {
+              "title": {
+                "bn": "খাবার নষ্ট হওয়া রোধ",
+                "en": "Preventing spoilage"
+              },
+              "text": {
+                "bn": "সঠিক তাপমাত্রা, পরিষ্কার পাত্র ও উপযুক্ত পরিবেশে সংরক্ষণ করলে খাবার দ্রুত নষ্ট হয় না।",
+                "en": "Food is less likely to spoil quickly when stored at the correct temperature, in clean containers and under suitable conditions."
+              }
+            },
+            {
+              "title": {
+                "bn": "জীবাণু ও দূষণ থেকে রক্ষা",
+                "en": "Preventing germs and contamination"
+              },
+              "text": {
+                "bn": "খাবার ঢেকে রাখা, পরিষ্কার পাত্র ব্যবহার এবং কাঁচা ও রান্না করা খাবার আলাদা রাখার মাধ্যমে দূষণের ঝুঁকি কমানো যায়।",
+                "en": "Covering food, using clean containers and separating raw and cooked foods help reduce the risk of contamination."
+              }
+            },
+            {
+              "title": {
+                "bn": "পুষ্টিগুণ বজায় রাখা",
+                "en": "Maintaining nutritional quality"
+              },
+              "text": {
+                "bn": "উপযুক্ত তাপমাত্রা ও পদ্ধতিতে সংরক্ষণ করলে খাবারের পুষ্টিগুণের অবনতি ধীর হয়।",
+                "en": "Suitable storage temperatures and methods slow the loss of nutritional quality."
+              }
+            },
+            {
+              "title": {
+                "bn": "খাবারের অপচয় কমানো",
+                "en": "Reducing food waste"
+              },
+              "text": {
+                "bn": "সঠিকভাবে সংরক্ষণ করলে খাবার অপ্রয়োজনে নষ্ট হয় না এবং পরিকল্পনা অনুযায়ী ব্যবহার করা যায়।",
+                "en": "Proper storage prevents unnecessary spoilage and makes planned use of food easier."
+              }
+            },
+            {
+              "title": {
+                "bn": "খাবারের নিরাপত্তা নিশ্চিত করা",
+                "en": "Keeping food safe"
+              },
+              "text": {
+                "bn": "নির্ধারিত তাপমাত্রায় খাবার সংরক্ষণ করলে ক্ষতিকর জীবাণুর বৃদ্ধি নিয়ন্ত্রণে থাকে এবং খাদ্যে বিষক্রিয়ার ঝুঁকি কমে।",
+                "en": "Storing food at recommended temperatures helps control the growth of harmful microorganisms and reduces the risk of foodborne illness."
+              }
+            },
+            {
+              "title": {
+                "bn": "স্বাদ ও গন্ধ বজায় রাখা",
+                "en": "Preserving taste and smell"
+              },
+              "text": {
+                "bn": "খাবার ঢেকে বা বায়ুরোধী পাত্রে রাখলে বাইরের গন্ধ খাবারে প্রবেশ করতে পারে না এবং খাবারের নিজস্ব গন্ধও অন্য খাবারে ছড়িয়ে পড়ে না। বিশেষ করে মাছ, মাংস, পেঁয়াজ ও বেশি মসলাযুক্ত খাবার আলাদাভাবে ভালোভাবে ঢেকে রাখতে হবে।",
+                "en": "Covered food and airtight containers help prevent outside odours from entering food and strong food odours from spreading. Fish, meat, onions and strongly spiced foods should be covered separately."
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "মূল নিয়ম",
+            "en": "Key Rules"
+          },
+          "points": [
+            {
+              "bn": "ফ্রিজের তাপমাত্রা ৪° সেলসিয়াস বা তার নিচে রাখতে হবে।",
+              "en": "Keep the refrigerator at 4°C or below."
+            },
+            {
+              "bn": "ফ্রিজারের তাপমাত্রা −১৮° সেলসিয়াস বা তার নিচে রাখতে হবে।",
+              "en": "Keep the freezer at −18°C or below."
+            },
+            {
+              "bn": "পচনশীল খাবার সাধারণ তাপমাত্রায় ২ ঘণ্টার বেশি রাখা যাবে না।",
+              "en": "Do not leave perishable food at room temperature for more than 2 hours."
+            },
+            {
+              "bn": "পরিবেশের তাপমাত্রা ৩২° সেলসিয়াসের বেশি হলে পচনশীল খাবার ১ ঘণ্টার বেশি বাইরে রাখা যাবে না।",
+              "en": "If the ambient temperature is above 32°C, do not leave perishable food out for more than 1 hour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintaining-cleanliness",
+      "title": {
+        "bn": "পরিষ্কার-পরিচ্ছন্নতা বজায় রাখা",
+        "en": "Maintaining Cleanliness"
+      },
+      "summary": {
+        "bn": "খাবার সংরক্ষণের আগে হাত, পাত্র, রান্নাঘরের জায়গা এবং প্রয়োজনীয় সরঞ্জাম পরিষ্কার রাখা অত্যন্ত জরুরি। অপরিষ্কার হাত, ছুরি, কাটিং বোর্ড, পাত্র বা রান্নাঘরের পৃষ্ঠ থেকে খাবারে জীবাণু ছড়াতে পারে।",
+        "en": "Hands, containers, kitchen surfaces and equipment must be clean before food is stored. Germs can spread to food from unclean hands, knives, cutting boards, containers and kitchen surfaces."
+      },
+      "image": "images/preservation/maintaining-cleanliness.webp",
+      "sections": [
+        {
+          "title": {
+            "bn": "খাবার ধরার আগে হাত পরিষ্কার করা",
+            "en": "Washing hands before handling food"
+          },
+          "points": [
+            {
+              "bn": "পরিষ্কার পানিতে হাত ভিজিয়ে সাবান ব্যবহার করতে হবে।",
+              "en": "Wet hands with clean water and apply soap."
+            },
+            {
+              "bn": "দুই হাতের তালু, হাতের পিঠ, আঙুলের ফাঁক, বুড়ো আঙুল এবং নখের নিচে ভালোভাবে ঘষে পরিষ্কার করতে হবে।",
+              "en": "Rub palms, backs of hands, between fingers, thumbs and under nails thoroughly."
+            },
+            {
+              "bn": "কমপক্ষে ২০ সেকেন্ড ধরে হাত ধুতে হবে।",
+              "en": "Wash for at least 20 seconds."
+            },
+            {
+              "bn": "প্রবাহমান পরিষ্কার পানি দিয়ে সাবান ধুয়ে ফেলতে হবে।",
+              "en": "Rinse with clean running water."
+            },
+            {
+              "bn": "পরিষ্কার তোয়ালে বা উপযুক্ত ব্যবস্থা ব্যবহার করে হাত শুকাতে হবে।",
+              "en": "Dry with a clean towel or a suitable hand-drying method."
+            },
+            {
+              "bn": "কাঁচা মাছ, মাংস বা ডিম ধরার পর অন্য খাবার ধরার আগে আবার হাত ধুতে হবে।",
+              "en": "Wash hands again after handling raw fish, meat or eggs and before touching other food."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "রান্নাঘরের পৃষ্ঠ পরিষ্কার করা",
+            "en": "Cleaning kitchen surfaces"
+          },
+          "points": [
+            {
+              "bn": "খাবারের টুকরা, ময়লা ও অবশিষ্টাংশ সরিয়ে ফেলতে হবে।",
+              "en": "Remove food pieces, dirt and residue."
+            },
+            {
+              "bn": "ডিশওয়াশিং সাবান ও পানি দিয়ে রান্নাঘরের টেবিল, কাউন্টার এবং খাবার প্রস্তুতের জায়গা পরিষ্কার করতে হবে।",
+              "en": "Clean counters, tables and food-preparation surfaces with dish soap and water."
+            },
+            {
+              "bn": "পরিষ্কার পানি দিয়ে সাবানের অবশিষ্টাংশ মুছে ফেলতে হবে।",
+              "en": "Wipe away soap residue with clean water."
+            },
+            {
+              "bn": "প্রয়োজন অনুযায়ী খাবারের সংস্পর্শে ব্যবহারের উপযোগী স্যানিটাইজার ব্যবহার করতে হবে। পণ্যের নির্দেশনা অনুসরণ করতে হবে।",
+              "en": "When needed, use a food-contact-safe sanitiser according to its label."
+            },
+            {
+              "bn": "কাঁচা মাছ বা মাংসের রস পড়ে গেলে সঙ্গে সঙ্গে জায়গাটি পরিষ্কার ও জীবাণুমুক্ত করতে হবে।",
+              "en": "Immediately clean and sanitise surfaces contaminated by raw fish or meat juices."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "সংরক্ষণের পাত্র পরিষ্কার করা",
+            "en": "Cleaning storage containers"
+          },
+          "points": [
+            {
+              "bn": "পাত্রের ভেতরে বা ঢাকনায় লেগে থাকা খাবারের অবশিষ্টাংশ সরিয়ে ফেলতে হবে।",
+              "en": "Remove food residue from the container and lid."
+            },
+            {
+              "bn": "ডিশওয়াশিং সাবান ও পানি দিয়ে পাত্রের ভেতর-বাইর, কোণা এবং ঢাকনা ভালোভাবে ধুতে হবে।",
+              "en": "Wash the inside, outside, corners and lid thoroughly with dish soap and water."
+            },
+            {
+              "bn": "পরিষ্কার পানি দিয়ে সাবান ধুয়ে ফেলতে হবে।",
+              "en": "Rinse away the soap."
+            },
+            {
+              "bn": "ব্যবহারের আগে পাত্র ও ঢাকনা সম্পূর্ণ শুকাতে হবে।",
+              "en": "Dry the container and lid completely before use."
+            },
+            {
+              "bn": "ফাটা, ভাঙা, অতিরিক্ত আঁচড়যুক্ত বা দুর্গন্ধযুক্ত পাত্র ব্যবহার করা যাবে না।",
+              "en": "Do not use cracked, broken, heavily scratched or foul-smelling containers."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "ফ্রিজ পরিষ্কার রাখা",
+            "en": "Keeping the refrigerator clean"
+          },
+          "points": [
+            {
+              "bn": "ফ্রিজ পরিষ্কার করার আগে খাবারগুলো নিরাপদ ঠান্ডা পরিবেশে রাখার ব্যবস্থা করতে হবে।",
+              "en": "Before cleaning, arrange safe cold storage for the food."
+            },
+            {
+              "bn": "প্রয়োজনে তাক ও ড্রয়ার খুলে সাবান-পানি দিয়ে ধুতে হবে।",
+              "en": "Remove shelves and drawers if needed and wash them with soap and water."
+            },
+            {
+              "bn": "ফ্রিজের ভেতরের দেয়াল, তাক বসানোর জায়গা ও খাবার রাখার অংশ পরিষ্কার করতে হবে।",
+              "en": "Clean the inner walls, shelf supports and food-storage areas."
+            },
+            {
+              "bn": "সাবানের অবশিষ্টাংশ মুছে শুকিয়ে তাক ও ড্রয়ার পুনরায় বসাতে হবে।",
+              "en": "Wipe away soap residue, dry the parts and replace them."
+            },
+            {
+              "bn": "কোনো খাবার পড়ে গেলে বা তরল ছড়িয়ে পড়লে দ্রুত পরিষ্কার করতে হবে।",
+              "en": "Clean spills promptly."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "ছুরি, কাটিং বোর্ড ও অন্যান্য সরঞ্জাম পরিষ্কার করা",
+            "en": "Cleaning knives, cutting boards and utensils"
+          },
+          "points": [
+            {
+              "bn": "ব্যবহারের পর ছুরি, কাটিং বোর্ড, চামচ ও অন্যান্য সরঞ্জাম থেকে খাবারের অবশিষ্টাংশ সরিয়ে ফেলতে হবে।",
+              "en": "Remove food residue after use."
+            },
+            {
+              "bn": "ডিশওয়াশিং সাবান ও পানি দিয়ে ভালোভাবে ধুতে হবে।",
+              "en": "Wash thoroughly with dish soap and water."
+            },
+            {
+              "bn": "কাঁচা মাছ বা মাংস কাটার পর সরঞ্জাম পরিষ্কার করে উপযুক্তভাবে স্যানিটাইজ করতে হবে।",
+              "en": "After cutting raw fish or meat, clean and appropriately sanitise the equipment."
+            },
+            {
+              "bn": "সম্ভব হলে কাঁচা মাছ-মাংস এবং ফল-সবজির জন্য আলাদা কাটিং বোর্ড ব্যবহার করতে হবে।",
+              "en": "Use separate cutting boards for raw meat and fish and for produce when possible."
+            },
+            {
+              "bn": "ধোয়ার পর পরিষ্কার জায়গায় বাতাসে শুকাতে দিতে হবে।",
+              "en": "Allow washed items to air-dry in a clean place."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "পোকামাকড়, ধুলাবালি ও ময়লা থেকে খাবার রক্ষা করা",
+            "en": "Protecting food from pests, dust and dirt"
+          },
+          "points": [
+            {
+              "bn": "খাবার সবসময় ঢেকে বা উপযুক্ত পাত্রে রাখতে হবে।",
+              "en": "Keep food covered or in suitable containers."
+            },
+            {
+              "bn": "খাবার রাখার তাক ও ড্রয়ার পরিষ্কার রাখতে হবে।",
+              "en": "Keep food-storage shelves and drawers clean."
+            },
+            {
+              "bn": "খাবারের আশপাশে পড়ে থাকা কণা ও ময়লা সরিয়ে ফেলতে হবে।",
+              "en": "Remove crumbs and dirt around food."
+            },
+            {
+              "bn": "পাত্রের ঢাকনা ঠিকভাবে বন্ধ হয়েছে কি না পরীক্ষা করতে হবে।",
+              "en": "Check that container lids are properly closed."
+            },
+            {
+              "bn": "পরিষ্কারক রাসায়নিক, কীটনাশক ও অন্যান্য ক্ষতিকর পদার্থ খাবার থেকে আলাদা জায়গায় রাখতে হবে।",
+              "en": "Keep cleaning chemicals, pesticides and other harmful substances away from food."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "বিকল্প উপায়",
+            "en": "Alternatives"
+          },
+          "points": [
+            {
+              "bn": "পরিষ্কারের জন্য শুধু শুকনো কাপড় ব্যবহার যথেষ্ট নয়; প্রয়োজন অনুযায়ী সাবান ও পানি দিয়ে পরিষ্কার করতে হবে।",
+              "en": "A dry cloth alone is not enough; clean with soap and water when appropriate."
+            },
+            {
+              "bn": "পরিষ্কারের কাপড়, স্পঞ্জ ও ব্রাশ নিয়মিত ধুয়ে শুকনো ও পরিষ্কার রাখতে হবে।",
+              "en": "Wash cleaning cloths, sponges and brushes regularly and keep them clean and dry."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "সতর্কতা",
+            "en": "Cautions"
+          },
+          "points": [
+            {
+              "bn": "কাঁচা মাছ-মাংসের রস যেন অন্য খাবার বা পরিষ্কার পাত্রে না লাগে, সেদিকে খেয়াল রাখতে হবে।",
+              "en": "Prevent raw fish or meat juices from touching other food or clean containers."
+            },
+            {
+              "bn": "খাবারের সংস্পর্শে আসা পৃষ্ঠে স্যানিটাইজার ব্যবহারের সময় পণ্যের নির্দেশনা অনুসরণ করতে হবে।",
+              "en": "Follow the product label when using sanitiser on food-contact surfaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "separating-raw-and-cooked-food",
+      "title": {
+        "bn": "কাঁচা ও রান্না করা খাবার আলাদা রাখা",
+        "en": "Separating Raw and Cooked Food"
+      },
+      "summary": {
+        "bn": "কাঁচা মাছ, মাংস, মুরগি ও ডিমে থাকা ক্ষতিকর জীবাণু রান্না করা খাবার বা সরাসরি খাওয়ার উপযোগী খাবারে ছড়িয়ে পড়তে পারে। একে পারস্পরিক দূষণ বা ক্রস-কন্টামিনেশন বলা হয়।",
+        "en": "Harmful microorganisms on raw fish, meat, poultry and eggs can spread to cooked or ready-to-eat food. This is called cross-contamination."
+      },
+      "image": "images/preservation/separating-raw-and-cooked-food.webp",
+      "sections": [
+        {
+          "title": {
+            "bn": "নিয়ম",
+            "en": "Rules"
+          },
+          "points": [
+            {
+              "bn": "কাঁচা মাছ, মাংস ও মুরগি আলাদা পাত্রে রাখতে হবে।",
+              "en": "Store raw fish, meat and poultry in separate containers."
+            },
+            {
+              "bn": "ফ্রিজে কাঁচা মাছ-মাংস নিচের তাকে লিকপ্রুফ ও ঢাকনাযুক্ত পাত্রে রাখতে হবে, যাতে এর রস অন্য খাবারের ওপর না পড়ে।",
+              "en": "Keep raw fish and meat on the refrigerator’s bottom shelf in covered, leakproof containers so their juices cannot drip onto other food."
+            },
+            {
+              "bn": "রান্না করা খাবার ও সরাসরি খাওয়ার উপযোগী খাবার ওপরের তাকে আলাদা পাত্রে রাখতে হবে।",
+              "en": "Keep cooked and ready-to-eat foods on higher shelves in separate containers."
+            },
+            {
+              "bn": "কাঁচা মাছ-মাংস কাটার জন্য আলাদা ছুরি ও কাটিং বোর্ড ব্যবহার করতে হবে।",
+              "en": "Use separate knives and cutting boards for raw fish and meat."
+            },
+            {
+              "bn": "আলাদা বোর্ড না থাকলে এক ধরনের খাবার কাটার পর সাবান-পানি দিয়ে ভালোভাবে ধুয়ে প্রয়োজনমতো স্যানিটাইজ করে শুকিয়ে অন্য খাবারের কাজে ব্যবহার করতে হবে।",
+              "en": "If separate boards are unavailable, wash the board thoroughly with soap and water, sanitise it when appropriate, and dry it before using it for another food."
+            },
+            {
+              "bn": "কাঁচা খাবার ধরার পর হাত ভালোভাবে ধুয়ে তারপর রান্না করা খাবার ধরতে হবে।",
+              "en": "Wash hands thoroughly after handling raw food and before touching cooked food."
+            },
+            {
+              "bn": "বাজার থেকে আনার সময় কাঁচা মাছ-মাংস অন্য খাবার থেকে আলাদা ব্যাগে অথবা ভালোভাবে বন্ধ প্যাকেটে রাখতে হবে।",
+              "en": "When shopping, carry raw fish and meat in separate bags or securely sealed packages away from other foods."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "বিকল্প উপায়",
+            "en": "Alternatives"
+          },
+          "points": [
+            {
+              "bn": "আলাদা পাত্র না থাকলে পরিষ্কার, খাবার-উপযোগী ও লিকপ্রুফ ব্যাগ ব্যবহার করা যায়।",
+              "en": "If separate containers are unavailable, use clean, food-safe, leakproof bags."
+            },
+            {
+              "bn": "ফ্রিজে জায়গা কম থাকলে কাঁচা খাবার ভালোভাবে বন্ধ পাত্রে নিচের তাকে রাখতে হবে।",
+              "en": "If refrigerator space is limited, keep raw food in a securely closed container on the bottom shelf."
+            },
+            {
+              "bn": "রান্না করা খাবার ঢাকনাযুক্ত আলাদা পাত্রে ভাগ করে রাখতে হবে।",
+              "en": "Divide cooked food into separate covered containers."
+            }
+          ]
+        },
+        {
+          "title": {
+            "bn": "সতর্কতা",
+            "en": "Cautions"
+          },
+          "points": [
+            {
+              "bn": "কাঁচা মাছ-মাংস রান্না করা খাবারের পাশে খোলা অবস্থায় রাখা যাবে না।",
+              "en": "Do not leave raw fish or meat uncovered beside cooked food."
+            },
+            {
+              "bn": "কাঁচা মাছ-মাংসের জন্য ব্যবহৃত প্লেট না ধুয়ে রান্না করা খাবার রাখা যাবে না।",
+              "en": "Do not place cooked food on a plate that held raw fish or meat unless it has been washed."
+            },
+            {
+              "bn": "শুধু পানি দিয়ে ছুরি বা কাটিং বোর্ড ধুয়ে অন্য খাবারের কাজে ব্যবহার করা যাবে না।",
+              "en": "Rinsing a knife or cutting board with water alone is not sufficient before using it for another food."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choosing-storage-containers",
+      "title": {
+        "bn": "সঠিক পাত্র নির্বাচন",
+        "en": "Choosing Suitable Food Storage Containers"
+      },
+      "summary": {
+        "bn": "খাবার সংরক্ষণের জন্য এমন পাত্র ব্যবহার করতে হবে, যা খাবারের সংস্পর্শে ব্যবহারের উপযোগী, পরিষ্কার করা সহজ এবং খাবারের ধরন অনুযায়ী উপযুক্ত।",
+        "en": "Choose containers that are suitable for food contact, easy to clean and appropriate for the type of food being stored."
+      },
+      "image": "images/preservation/choosing-storage-containers.webp",
+      "sections": [
+        {
+          "title": {
+            "bn": "পাত্রের ধরন",
+            "en": "Container Types"
+          },
+          "points": [
+            {
+              "title": {
+                "bn": "কাচের পাত্র",
+                "en": "Glass containers"
+              },
+              "text": {
+                "bn": "খাবার সংরক্ষণের জন্য ভালো। গন্ধ ও দাগ সহজে ধরে না। তবে ফাটল বা ভাঙা অংশ থাকলে ব্যবহার করা যাবে না।",
+                "en": "Suitable for food storage and do not easily retain odours or stains. Do not use cracked or chipped glass."
+              }
+            },
+            {
+              "title": {
+                "bn": "ফুড-গ্রেড প্লাস্টিকের পাত্র",
+                "en": "Food-grade plastic containers"
+              },
+              "text": {
+                "bn": "হালকা ও ব্যবহার সহজ। তবে পাত্রটি খাবার সংরক্ষণ, ফ্রিজার বা মাইক্রোওয়েভে ব্যবহারের উপযোগী কি না, তা দেখে নিতে হবে। অতিরিক্ত আঁচড়যুক্ত, ফাটা বা বিকৃত পাত্র পরিবর্তন করতে হবে।",
+                "en": "Lightweight and convenie
